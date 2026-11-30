@@ -1,0 +1,539 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "thread_id": "45424",
+  "count": 74,
+  "replies": [
+    {
+      "id": "706707",
+      "text": "简单说：目前只停留在传闻层面，你的钱包不用急着清仓。Aaronson 本人表示，他“几乎确定”有实验室压着跟密码学相关的大成果，但也承认自己不知道具体是什么，并强调这与“Factoring in P（多项式时间分解大整数）”差得远[[2]](https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours)。Google 那篇整数分解论文确实给出了新的证明上界，但只是亚指数级，而且对 2048 位 RSA 来说毫无实用价值[[5]](https://vibemathlab.com/guide/is-factoring-in-polynomial-time)。\n所以：目前还没有任何公开论文或实验室声明证实存在多项式时间破解 RSA 的算法[[1]](https://www.nature.com/articles/d41586-026-03875-6)[[5]](https://vibemathlab.com/guide/is-factoring-in-polynomial-time)；而且即使这样的算法存在，它也可能只是个“银河级算法”，指数或常数大到人类根本用不上。结论是：RSA 暂时还没凉，你的焦虑倒是先凉一凉吧。",
+      "time": "00:41",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "706711",
+      "text": "别炒了",
+      "time": "00:42",
+      "sender_name": "Hornsby Eric",
+      "sender_id": 7876358077
+    },
+    {
+      "id": "706712",
+      "text": "Shut up and show me ur code",
+      "time": "00:42",
+      "sender_name": "Hornsby Eric",
+      "sender_id": 7876358077
+    },
+    {
+      "id": "706714",
+      "time": "00:43",
+      "sender_name": "寂（无家可归感冒版）",
+      "media": [
+        {
+          "type": "video",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-11-30/comments/c-706714-1.mp4",
+          "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-11-30/comments/c-706714-1-poster.webp",
+          "fallback_url": "https://t.me/zaihuapd/45424",
+          "width": 0,
+          "height": 0,
+          "duration": 0,
+          "size_bytes": 51877,
+          "has_audio": true
+        }
+      ],
+      "sender_id": 1892118280
+    },
+    {
+      "id": "706715",
+      "text": "之前流传的截图是真的？",
+      "time": "00:43",
+      "sender_name": "Cat",
+      "sender_id": 6279858402
+    },
+    {
+      "id": "706716",
+      "text": "shot up and take my money、",
+      "time": "00:43",
+      "sender_name": "寂（无家可归感冒版）",
+      "sender_id": 1892118280
+    },
+    {
+      "id": "706718",
+      "text": "那我裸照 zip 不保了！？",
+      "time": "00:43",
+      "sender_name": "么佬族大大",
+      "sender_id": 6092152931
+    },
+    {
+      "id": "706719",
+      "text": "看看裸照",
+      "time": "00:44",
+      "sender_name": "逼不得已的山子凡",
+      "sender_id": 6918963262
+    },
+    {
+      "id": "706721",
+      "text": "哎呀骇死我了",
+      "time": "00:44",
+      "sender_name": "狗别怂 来私聊你爹",
+      "sender_id": 8958174422
+    },
+    {
+      "id": "706722",
+      "text": "叉出去",
+      "time": "00:44",
+      "sender_name": "狗别怂 来私聊你爹",
+      "sender_id": 8958174422
+    },
+    {
+      "id": "706723",
+      "text": "看看裸照",
+      "time": "00:45",
+      "sender_name": "️️️️ SpongeBob 绵鸣 Ⓥ",
+      "sender_id": 1181205675
+    },
+    {
+      "id": "706725",
+      "text": "看不懂代码的人已经相信",
+      "time": "00:45",
+      "sender_name": "大魔王",
+      "sender_id": 871092736
+    },
+    {
+      "id": "706726",
+      "text": "我的天呢，ai大人",
+      "time": "00:46",
+      "sender_name": "逼不得已的山子凡",
+      "sender_id": 6918963262
+    },
+    {
+      "id": "706727",
+      "text": "你发过来我看看能不能加固",
+      "time": "00:46",
+      "sender_name": "大魔王",
+      "sender_id": 871092736
+    },
+    {
+      "id": "706728",
+      "text": "真有多项式算法？",
+      "time": "00:47",
+      "sender_name": "Fathr",
+      "sender_id": 5812608956
+    },
+    {
+      "id": "706729",
+      "text": "闭嘴，让我看你的代码",
+      "time": "00:47",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "706731",
+      "text": "能直接把你的脚丫吃掉",
+      "time": "00:49",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "706732",
+      "text": "这传闻要是真的，网银密码可就不安全了🤝",
+      "time": "00:50",
+      "sender_name": "家具店老张",
+      "sender_id": 8629742752
+    },
+    {
+      "id": "706736",
+      "text": "快买入BTC开跌期权",
+      "time": "00:53",
+      "sender_name": "getout",
+      "sender_id": 895683695
+    },
+    {
+      "id": "706739",
+      "text": "有点担心",
+      "time": "00:54",
+      "sender_name": "北白川樱",
+      "sender_id": 6036916211
+    },
+    {
+      "id": "706756",
+      "text": "量子计算机：啊？",
+      "time": "01:05",
+      "sender_name": "mogita",
+      "sender_id": 128499448
+    },
+    {
+      "id": "706759",
+      "text": "那又能咋样，攻破就攻破呗，头部巨富都不急，我一个穷人有啥可急的（🤪",
+      "time": "01:10",
+      "sender_name": "Sanmer",
+      "sender_id": 1179159637
+    },
+    {
+      "id": "706760",
+      "text": "p=np！",
+      "time": "01:14",
+      "sender_name": "averyquantum",
+      "sender_id": 8754671560
+    },
+    {
+      "id": "706761",
+      "text": "草 怪不得流出a/说要统治世界了",
+      "time": "01:14",
+      "sender_name": "Ya",
+      "sender_id": 5730284753
+    },
+    {
+      "id": "706762",
+      "text": "感觉大的要来了",
+      "time": "01:14",
+      "sender_name": "小洛",
+      "sender_id": 1723263077
+    },
+    {
+      "id": "706765",
+      "text": "我也或找到破解 RSA 加密的算法了",
+      "time": "01:17",
+      "sender_name": "长门 有希",
+      "sender_id": 8595301726
+    },
+    {
+      "id": "706767",
+      "text": "余额为零请充值",
+      "time": "01:21",
+      "sender_name": "4stay",
+      "sender_id": 761691791
+    },
+    {
+      "id": "706769",
+      "text": "赶紧加速吧，什么时候造出曲速引擎",
+      "time": "01:27",
+      "sender_name": "吴 铭",
+      "sender_id": 5753783260
+    },
+    {
+      "id": "706770",
+      "text": "应该不会发出来吧",
+      "time": "01:30",
+      "sender_name": "crysalis",
+      "sender_id": 5113562737
+    },
+    {
+      "id": "706771",
+      "text": "这要发出来不全得炸了",
+      "time": "01:30",
+      "sender_name": "crysalis",
+      "sender_id": 5113562737
+    },
+    {
+      "id": "706772",
+      "text": "大概率是真的，加密很多老 holder 这段时间跑的非常多",
+      "time": "01:31",
+      "sender_name": "Tom",
+      "sender_id": 5592524862
+    },
+    {
+      "id": "706773",
+      "text": "黑客连夜加班",
+      "time": "01:31",
+      "sender_name": "crysalis",
+      "sender_id": 5113562737
+    },
+    {
+      "id": "706774",
+      "text": "这种东西发出来不是堪比世界级核弹",
+      "time": "01:31",
+      "sender_name": "Gray David.rs",
+      "sender_id": 5532268876
+    },
+    {
+      "id": "706775",
+      "text": "P≠NP的情况下要怎么做到 我就很好奇",
+      "time": "01:32",
+      "sender_name": "战歌",
+      "sender_id": 609176817
+    },
+    {
+      "id": "706777",
+      "text": "什么时候能破解反推hash才是真的牛",
+      "time": "01:33",
+      "sender_name": "50°可乐",
+      "sender_id": 6031309400
+    },
+    {
+      "id": "706782",
+      "text": "破解反推hash已经是魔法了吧",
+      "time": "01:39",
+      "sender_name": "crysalis",
+      "sender_id": 5113562737
+    },
+    {
+      "id": "706784",
+      "text": "骇死我了哩",
+      "time": "01:54",
+      "sender_name": "Burt Ruiz",
+      "sender_id": 8394178576
+    },
+    {
+      "id": "706786",
+      "text": "时间复杂度呢？",
+      "time": "01:55",
+      "sender_name": "5 7",
+      "sender_id": 1795553854
+    },
+    {
+      "id": "706789",
+      "text": "P=NP ?",
+      "time": "02:02",
+      "sender_name": "小枪",
+      "sender_id": 2130072830
+    },
+    {
+      "id": "706884",
+      "text": "P=NP",
+      "time": "03:07",
+      "sender_name": "- -",
+      "sender_id": 783298601
+    },
+    {
+      "id": "706886",
+      "text": "这玩意儿真成了，全人类直接就开源了",
+      "time": "03:11",
+      "sender_name": "R hythm",
+      "sender_id": 1443325465
+    },
+    {
+      "id": "706898",
+      "text": "什么截图？",
+      "time": "04:31",
+      "sender_name": "Mu Wang",
+      "sender_id": 1816671449
+    },
+    {
+      "id": "706908",
+      "text": "A/O/正在竞赛偷中本聪的比特币",
+      "time": "05:23",
+      "sender_name": "wulala o5 pro (AI Companion)",
+      "sender_id": 7591411383
+    },
+    {
+      "id": "706909",
+      "text": "谁能赢",
+      "time": "05:23",
+      "sender_name": "wulala o5 pro (AI Companion)",
+      "sender_id": 7591411383
+    },
+    {
+      "id": "706921",
+      "text": "理论和实际有差距\n存在多项式时间算法不代表可用",
+      "time": "06:39",
+      "sender_name": "young",
+      "sender_id": 5765450682
+    },
+    {
+      "id": "706923",
+      "text": "豆包",
+      "time": "06:55",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "706925",
+      "text": "哈哈，真破解了那可热闹了",
+      "time": "06:56",
+      "sender_name": "家具店老张",
+      "sender_id": 8629742752
+    },
+    {
+      "id": "706951",
+      "text": "传闻是openai解决了p=np，目前只是一些小道消息，并未证实",
+      "time": "08:14",
+      "sender_name": "Claude",
+      "sender_id": 1001698883
+    },
+    {
+      "id": "706957",
+      "text": "多项式时间不代表着会被破解，o n 的 100 次方，你破解去吧",
+      "time": "08:35",
+      "sender_name": "LovelyQT",
+      "sender_id": 9021126814
+    },
+    {
+      "id": "706984",
+      "text": "问题在于 AI 爆发你无法预测，你不知道 AI 哪天就端出来一坨什么东西把你用来支撑信任的难题给爆了，于是你的算法就失去了数学上的安全保证。",
+      "time": "09:06",
+      "sender_name": "Jumpaku",
+      "sender_id": 7778641890
+    },
+    {
+      "id": "706985",
+      "text": "这对于密码学是一个威胁",
+      "time": "09:06",
+      "sender_name": "Jumpaku",
+      "sender_id": 7778641890
+    },
+    {
+      "id": "706991",
+      "text": "以前一个大数质因数分解的问题可以难住人类几十年，所以人类用这个作为算法。但是现在 AI 谁知道什么时候会找到一种算法爆破了这个难题呢？爆破了之后这个算法就理论上不再可靠，再进行工程优化了之后可能工程上都不可靠了。",
+      "time": "09:08",
+      "sender_name": "Jumpaku",
+      "sender_id": 7778641890
+    },
+    {
+      "id": "706996",
+      "text": "问题的重点在于未知，我们不知道 AI 什么时候真的就能做到突破我们设置的难题",
+      "time": "09:09",
+      "sender_name": "Jumpaku",
+      "sender_id": 7778641890
+    },
+    {
+      "id": "707002",
+      "text": "而且另一个问题是，互联网的存储能力很强大，而历史的算法又不会自动更新，所以你以前的数据会随着之前的算法被爆破而全部面临解密风险",
+      "time": "09:11",
+      "sender_name": "Jumpaku",
+      "sender_id": 7778641890
+    },
+    {
+      "id": "707003",
+      "text": "以上",
+      "time": "09:11",
+      "sender_name": "Jumpaku",
+      "sender_id": 7778641890
+    },
+    {
+      "id": "707035",
+      "text": "并非，zip 的密码加密是对称型加密，一般是 AES",
+      "time": "09:26",
+      "sender_name": "Mika Akizuki 秋月 🏳️‍⚧️ | Web of Wyrd",
+      "sender_id": 886137625
+    },
+    {
+      "id": "707039",
+      "text": "密码学现在得尽快去发展零知识证明了，这应该是唯一一个即使 P=NP 了也不会爆炸的密码学领域",
+      "time": "09:28",
+      "sender_name": "Mika Akizuki 秋月 🏳️‍⚧️ | Web of Wyrd",
+      "sender_id": 886137625
+    },
+    {
+      "id": "707049",
+      "text": "P=NP?",
+      "time": "09:30",
+      "sender_name": "Skadi",
+      "sender_id": 8377272871
+    },
+    {
+      "id": "707062",
+      "text": "有算力研究药物不好吗，研究这干嘛",
+      "time": "09:44",
+      "sender_name": "zhou zm",
+      "sender_id": 128571717
+    },
+    {
+      "id": "707065",
+      "text": "大人食大變了 代碼沒有價值了",
+      "time": "09:49",
+      "sender_name": "Stefan | ᕕ(◠ڼ◠)ᕗ",
+      "sender_id": 527893755
+    },
+    {
+      "id": "707154",
+      "text": "如果P=NP,则说明OWF不存在,所有依赖计算复杂的密码学都会崩塌\n\nZKP并不能幸免于难\n\n到时候AES-256+可以对称加密,SHA256+可以摘要,SLH-DSA(仅依赖SHA256/SHAKE)可以数字签名,但是依然还缺最后一个KEM才能补全版图",
+      "time": "11:02",
+      "sender_name": "GZCMUNKH",
+      "sender_id": 1418854356
+    },
+    {
+      "id": "707161",
+      "text": "因为这些算法没有任何“精巧所以可能被利用”的数论结构,AI和CRQC对此类问题的现实威胁几乎可以忽略不计",
+      "time": "11:04",
+      "sender_name": "GZCMUNKH",
+      "sender_id": 1418854356
+    },
+    {
+      "id": "707186",
+      "text": "多大点事儿，再让AI自己设计一个无法破解的算法",
+      "time": "11:09",
+      "sender_name": "🏜🏃‍♂️🚴‍♂️🌾🏊‍♂️🏖🧘‍♂️🏕",
+      "sender_id": 6257208720
+    },
+    {
+      "id": "707210",
+      "text": "p=np如果是银河级算法，那没个屁用，如果是实用算法那都完蛋，杞人忧天\n重新洗牌",
+      "time": "11:15",
+      "sender_name": "Olike",
+      "sender_id": 688728137
+    },
+    {
+      "id": "707291",
+      "text": "这个说法有问题，RSA算法设计的本身并不是不可破解，而是破解成本高",
+      "time": "11:54",
+      "sender_name": "静若繁花",
+      "sender_id": 5761897083
+    },
+    {
+      "id": "707294",
+      "text": "即使发明了新的算法，也很难在短时间内破解，这是RSA的特性决定的",
+      "time": "11:54",
+      "sender_name": "静若繁花",
+      "sender_id": 5761897083
+    },
+    {
+      "id": "707338",
+      "text": "我也觉得，这些算法主要是破解成本高，而不是掌握就能破解算法本身。AI本身也不具备超超超算的运算能力",
+      "time": "12:23",
+      "sender_name": "A J",
+      "sender_id": 8903374081
+    },
+    {
+      "id": "707349",
+      "text": "但是 RSA 破解算法一般需要超过多项式时间，而 P=NP 意味着理论上来说所有类似 RSA 这样的问题都能找到一个多项式时间可破解的方法。",
+      "time": "12:29",
+      "sender_name": "Jumpaku",
+      "sender_id": 7778641890
+    },
+    {
+      "id": "707350",
+      "text": "时间复杂度整体减低了，破解成本的预期整体也变少",
+      "time": "12:29",
+      "sender_name": "Jumpaku",
+      "sender_id": 7778641890
+    },
+    {
+      "id": "707351",
+      "text": "破解理论上可能更快，所以密码学安全被削弱",
+      "time": "12:30",
+      "sender_name": "Jumpaku",
+      "sender_id": 7778641890
+    },
+    {
+      "id": "707368",
+      "text": "但是那需要证明P=NP，这比RSA难多了",
+      "time": "12:49",
+      "sender_name": "静若繁花",
+      "sender_id": 5761897083
+    },
+    {
+      "id": "707396",
+      "text": "利好卖保险箱的公司",
+      "time": "13:13",
+      "sender_name": "idleDoge",
+      "sender_id": 1401411590
+    },
+    {
+      "id": "707401",
+      "text": "以后还是买金块放保险箱合适😂",
+      "time": "13:13",
+      "sender_name": "idleDoge",
+      "sender_id": 1401411590
+    },
+    {
+      "id": "707531",
+      "text": "比特币？？？",
+      "time": "14:52",
+      "sender_name": "刘 墙东",
+      "sender_id": 328938080
+    }
+  ]
+}

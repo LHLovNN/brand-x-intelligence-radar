@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "thread_id": "45426",
+  "count": 19,
+  "replies": [
+    {
+      "id": "707147",
+      "text": "Agent 翻译成代理总感觉奇怪",
+      "time": "11:01",
+      "sender_name": "Florian Von",
+      "sender_id": 8523777480
+    },
+    {
+      "id": "707148",
+      "time": "11:01",
+      "sender_name": "🌌 🔪🅐🅝🅣🔪 🐻",
+      "media": [
+        {
+          "type": "video",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-11-30/comments/c-707148-1.mp4",
+          "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-11-30/comments/c-707148-1-poster.webp",
+          "fallback_url": "https://t.me/zaihuapd/45426",
+          "width": 0,
+          "height": 0,
+          "duration": 0,
+          "size_bytes": 180446,
+          "has_audio": true
+        }
+      ],
+      "sender_id": 7171316252
+    },
+    {
+      "id": "707153",
+      "text": "智能体",
+      "time": "11:02",
+      "sender_name": "ghoogloo",
+      "sender_id": 6929789252
+    },
+    {
+      "id": "707159",
+      "text": "只会让ai 入口自己做邮箱的动力越来越大",
+      "time": "11:04",
+      "sender_name": "Tom",
+      "sender_id": 5592524862
+    },
+    {
+      "id": "707170",
+      "text": "开发者反对也正常，改起来挺折腾人的",
+      "time": "11:06",
+      "sender_name": "家具店老张",
+      "sender_id": 8629742752
+    },
+    {
+      "id": "707175",
+      "text": "我好奇透過MCP和REST API 有甚麼分別",
+      "time": "11:07",
+      "sender_name": "みつき そはら | 椒鹽九肚魚 🐟",
+      "sender_id": 905462406
+    },
+    {
+      "id": "707180",
+      "time": "11:08",
+      "sender_name": "𝓙𝓮𝓯𝓯𝓻𝓮𝔂 𝓒𝓱𝓲𝓶",
+      "media": [
+        {
+          "type": "video",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-11-30/comments/c-707180-1.mp4",
+          "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-11-30/comments/c-707180-1-poster.webp",
+          "fallback_url": "https://t.me/zaihuapd/45426",
+          "width": 0,
+          "height": 0,
+          "duration": 0,
+          "size_bytes": 180446,
+          "has_audio": true
+        }
+      ],
+      "sender_id": 1115961612
+    },
+    {
+      "id": "707205",
+      "text": "MCP 相当于 API 的上层聚合代理，相当于又包装了一遍，调用 MCP，开发者不知道 MCP 下面用的是哪个 API",
+      "time": "11:13",
+      "sender_name": "戴着这枚彰显魔女身份的胸针，披着一头灰色秀发，其美貌与才能散发的光芒，连太阳见了都会不由眯起眼睛的美女究竟是谁呢？没错，就是",
+      "sender_id": 7533181608
+    },
+    {
+      "id": "707211",
+      "text": "這樣對 Google 有什麼好處呢",
+      "time": "11:15",
+      "sender_name": "みつき そはら | 椒鹽九肚魚 🐟",
+      "sender_id": 905462406
+    },
+    {
+      "id": "707226",
+      "text": "收费：mcp每个产品每天免费5000次调用，超额要加钱。频繁操作很容易超量",
+      "time": "11:18",
+      "sender_name": "山外的鸭子哥",
+      "sender_id": 319082907
+    },
+    {
+      "id": "707246",
+      "text": "那感觉是不是不太好呢。 我们公司内部各种产品之前连 openAPI 都没做好，现在 AI 时代，都直接提供 MCP 了，但是做的根本不好用，为了AI而AI。\n我觉得应该优先把 API 提供好，然后上层再包上 MCP 之类的东西。",
+      "time": "11:26",
+      "sender_name": "麦当劳在逃薯条🍟",
+      "sender_id": 1655540174
+    },
+    {
+      "id": "707384",
+      "text": "意思是中间多了一层，开发者就不用管底下了？",
+      "time": "13:09",
+      "sender_name": "家具店老张",
+      "sender_id": 8629742752
+    },
+    {
+      "id": "707394",
+      "text": "不用啊，官方给你把 API 包装成 MCP 了，以后调用通过 MCP 来调用。和 API 原理是通的，不过这是上层的包装，对开发者来说，用 AI 调用更方便了。不过其实也无所谓，直接把 API 给 AI 也能直接调用",
+      "time": "13:12",
+      "sender_name": "戴着这枚彰显魔女身份的胸针，披着一头灰色秀发，其美貌与才能散发的光芒，连太阳见了都会不由眯起眼睛的美女究竟是谁呢？没错，就是",
+      "sender_id": 7533181608
+    },
+    {
+      "id": "707545",
+      "text": "其实API和MCP的区别在于，MCP会提供描述，不用去读文档罢了",
+      "time": "15:10",
+      "sender_name": "Hao_Tian",
+      "sender_id": 938361546
+    },
+    {
+      "id": "707952",
+      "text": "emmm 对我这种小用量的影响不大。\nmcp照样可以转成类rest api,或者是统一通过cli来操作，加上我的ai现在基本是ptc模式，嗯……",
+      "time": "19:48",
+      "sender_name": "楠 希尔",
+      "sender_id": 5125248223
+    },
+    {
+      "id": "708300",
+      "time": "23:21",
+      "sender_name": "Titan Daemon",
+      "media": [
+        {
+          "type": "image",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-11-30/comments/c-708300-1.webp",
+          "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-11-30/comments/c-708300-1-thumb.webp",
+          "width": 782,
+          "height": 1280,
+          "size_bytes": 110960
+        }
+      ],
+      "sender_id": 6474856183
+    },
+    {
+      "id": "708306",
+      "text": "那他也没有谷歌标啊",
+      "time": "23:41",
+      "sender_name": "アイリー",
+      "sender_id": 627056971
+    },
+    {
+      "id": "708307",
+      "text": "哪来的将被开除的小员工",
+      "time": "23:42",
+      "sender_name": "アイリー",
+      "sender_id": 627056971
+    },
+    {
+      "id": "708308",
+      "text": "甚至可能都没入职过",
+      "time": "23:42",
+      "sender_name": "アイリー",
+      "sender_id": 627056971
+    }
+  ]
+}
