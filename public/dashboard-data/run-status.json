@@ -1,20 +1,20 @@
 {
   "status": "ok",
-  "generated_at": "2026-11-27T01:24:14Z",
-  "window_start": "2026-11-26T00:00:00Z",
-  "window_end": "2026-11-27T00:00:00Z",
-  "window_label": "2026-11-26 08:00 BJT - 2026-11-27 08:00 BJT",
-  "raw_posts": 68,
-  "normalized_posts": 68,
-  "primary_signals": 6,
+  "generated_at": "2026-11-30T01:21:10Z",
+  "window_start": "2026-11-29T00:00:00Z",
+  "window_end": "2026-11-30T00:00:00Z",
+  "window_label": "2026-11-29 08:00 BJT - 2026-11-30 08:00 BJT",
+  "raw_posts": 55,
+  "normalized_posts": 55,
+  "primary_signals": 5,
   "collection_status": {
     "status": "complete",
     "warnings": [],
     "translation": {
       "configured": true,
       "counts": {
-        "translated": 57,
-        "source_chinese": 11
+        "translated": 45,
+        "source_chinese": 10
       },
       "missing_count": 0,
       "fallback_original_count": 0
@@ -22,17 +22,17 @@
   },
   "platform_trends": {
     "status": "complete",
-    "accepted": 42,
-    "candidates_inspected": 281,
+    "accepted": 35,
+    "candidates_inspected": 231,
     "warnings": []
   },
   "dashboard_metrics": {
-    "effective_intelligence": 6,
+    "effective_intelligence": 5,
     "high_risk": 0,
     "needs_review": 0,
-    "primary_volume": 40,
-    "primary_candidate_volume": 49,
+    "primary_volume": 25,
+    "primary_candidate_volume": 36,
     "competitor_volume": 18,
-    "negative_share": 33
+    "negative_share": 20
   }
 }
