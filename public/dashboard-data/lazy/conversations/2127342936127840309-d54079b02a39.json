@@ -1,0 +1,147 @@
+{
+  "conversation_id": "2127342936127840309",
+  "anchor_post_id": "2127342936127840309",
+  "summary_zh": "前文即收录帖，围绕“小红书交给AI”整理4个开源工具，按做图、改写、发布、数据能力比较，并强调账号登录、授权和封号风险；未涉及价格或配送。后续评论认可选型思路，也补充“交cookie”带来风控，倾向只自动化做图改写。上下文显示信息源来自README整理，情绪偏理性，传播价值在工具选型与风险提醒。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2127342936127840309",
+      "url": "https://x.com/JackyPengcnm/status/2127342936127840309",
+      "created_at": "2026-11-30T10:04:14Z",
+      "text": "小红书交给 AI：4 个开源工具怎么选\nGitHub API 11 月 30 日傍晚读：4 个仓库合计 29,953 星，今年都还在更新。\n做图、改写、发布、看数据，以后不用拿一个工具硬扛全流程。\n\n先回答 3 个问题：你缺的是图、是内容形态，还是发布和数据？能不能接受把账号登录态交给自动化？平时用的是 Claude Code / Codex，还是别的 MCP 客户端？答完基本能筛掉一半。\n\n先说清楚：这 4 个我都没跑过，下面按各仓库 README 整理，功能以你装到的版本为准。\n\n一、30 秒速选\n· 文案有了，缺好看的 3:4 图文和公众号封面：guizang-social-card-skill\n· 手里是一篇长文或一条视频，想一次出小红书卡片、长图、公众号排版、口播视频：article2media\n· 想让 AI 助理直接搜笔记、看详情和评论、帮你发图文：xiaohongshu-mcp\n· 在 Windows 上，想用命令行发布并导出笔记数据表：XiaohongshuSkills\n\n二、逐个看\n1️⃣ guizang-social-card-skill（op7418，⭐8,320，AGPL-3.0）\n→ 干什么：从文章、截图、照片或你自己的视频，生成小红书 3:4 组图、Live Photo 动态卡、公众号 21:9 + 1:1 封面对\n→ 亮点：电子杂志风、瑞士风两套视觉，28 个版式骨架，自带溢出和字号校验脚本\n→ 门槛：Claude Code / Codex 这类能跑命令的助手，npx skills add 一条命令装\n→ 注意：没给图时它会去 Unsplash、Pexels、Wallhaven 等处找图并记来源，商用前自己核授权\n\n2️⃣ article2media（threerocks，⭐602，MIT，v2.3.1）\n→ 干什么：一篇文章或一条视频（先转逐字稿），出小红书卡片、手机长图、公众号排版、竖屏口播视频\n→ 亮点：原文、总结、翻译三条路，每种产出自动验收；发出去后还能记数据，对比哪种封面效果更好\n→ 门槛：Node.js 22 + Chrome；装成 Claude Code 插件一次装好 11 个 skill\n→ 注意：别人的文章和视频先拿授权再改；成片首帧和文件里都带 AI 生成标识\n\n3️⃣ xiaohongshu-mcp（xpzouying，⭐17,393，Apache-2.0）\n→ 干什么：一个 MCP 服务，登录后让 Claude Code、Cursor、Gemini CLI 等搜索笔记、读详情和评论、发图文和视频\n→ 亮点：有预编译版本和 Docker；不想部署的，作者另有浏览器插件版 x-mcp\n→ 注意：作者写明同一账号不能在多个网页端同时登录，否则会被挤下线；新号会被要求实名；引流和纯搬运是平台重点打击对象\n\n4️⃣ XiaohongshuSkills（white0dew，⭐3,638，MIT）\n→ 干什么：命令行自动发布图文和视频，抓创作者中心的笔记数据导出 CSV\n→ 门槛：Python 3.10+、Chrome，作者目前只在 Windows 上测过\n→ 注意：README 第一段就是风险提示：自动化有被风控、限流、封号的可能，建议先用测试号、控制频率、发前人工复核\n\n三、横着比\n· 出图：1 专做版式最强，2 能出卡片和长图，3、4 不管\n· 改写：2 最全，1 只排版，3、4 不管\n· 发布：3、4 能发，1、2 只出成品\n· 数据：4 导出笔记数据表，2 记发布数据做对比，3 能读笔记互动数\n· 账号风险：1、2 不碰账号；3、4 要登录，风险自担\n\n四、常见问题\n· 要花钱吗？4 个仓库都免费，模型调用费自己出\n· 能全自动起号吗？发布能自动，内容质量和合规还得人看\n· 新手先装哪个？只缺图选 1，一稿多发选 2\n· 怕封号？只用 1、2 出成品，发布自己手动\n· 能商用吗？1 是 AGPL-3.0，改了再分发要守开源义务；另外三个是 MIT / Apache-2.0\n\n做图和发布，你会先把哪一步交给 AI？\n\n仓库：\nhttps://t.co/TuRFRKWp4L\nhttps://t.co/lNVbG71slF\nhttps://t.co/vNBvXXYZ1c\nhttps://t.co/8P8mx4NDU5",
+      "original_text": "小红书交给 AI：4 个开源工具怎么选\nGitHub API 11 月 30 日傍晚读：4 个仓库合计 29,953 星，今年都还在更新。\n做图、改写、发布、看数据，以后不用拿一个工具硬扛全流程。\n\n先回答 3 个问题：你缺的是图、是内容形态，还是发布和数据？能不能接受把账号登录态交给自动化？平时用的是 Claude Code / Codex，还是别的 MCP 客户端？答完基本能筛掉一半。\n\n先说清楚：这 4 个我都没跑过，下面按各仓库 README 整理，功能以你装到的版本为准。\n\n一、30 秒速选\n· 文案有了，缺好看的 3:4 图文和公众号封面：guizang-social-card-skill\n· 手里是一篇长文或一条视频，想一次出小红书卡片、长图、公众号排版、口播视频：article2media\n· 想让 AI 助理直接搜笔记、看详情和评论、帮你发图文：xiaohongshu-mcp\n· 在 Windows 上，想用命令行发布并导出笔记数据表：XiaohongshuSkills\n\n二、逐个看\n1️⃣ guizang-social-card-skill（op7418，⭐8,320，AGPL-3.0）\n→ 干什么：从文章、截图、照片或你自己的视频，生成小红书 3:4 组图、Live Photo 动态卡、公众号 21:9 + 1:1 封面对\n→ 亮点：电子杂志风、瑞士风两套视觉，28 个版式骨架，自带溢出和字号校验脚本\n→ 门槛：Claude Code / Codex 这类能跑命令的助手，npx skills add 一条命令装\n→ 注意：没给图时它会去 Unsplash、Pexels、Wallhaven 等处找图并记来源，商用前自己核授权\n\n2️⃣ article2media（threerocks，⭐602，MIT，v2.3.1）\n→ 干什么：一篇文章或一条视频（先转逐字稿），出小红书卡片、手机长图、公众号排版、竖屏口播视频\n→ 亮点：原文、总结、翻译三条路，每种产出自动验收；发出去后还能记数据，对比哪种封面效果更好\n→ 门槛：Node.js 22 + Chrome；装成 Claude Code 插件一次装好 11 个 skill\n→ 注意：别人的文章和视频先拿授权再改；成片首帧和文件里都带 AI 生成标识\n\n3️⃣ xiaohongshu-mcp（xpzouying，⭐17,393，Apache-2.0）\n→ 干什么：一个 MCP 服务，登录后让 Claude Code、Cursor、Gemini CLI 等搜索笔记、读详情和评论、发图文和视频\n→ 亮点：有预编译版本和 Docker；不想部署的，作者另有浏览器插件版 x-mcp\n→ 注意：作者写明同一账号不能在多个网页端同时登录，否则会被挤下线；新号会被要求实名；引流和纯搬运是平台重点打击对象\n\n4️⃣ XiaohongshuSkills（white0dew，⭐3,638，MIT）\n→ 干什么：命令行自动发布图文和视频，抓创作者中心的笔记数据导出 CSV\n→ 门槛：Python 3.10+、Chrome，作者目前只在 Windows 上测过\n→ 注意：README 第一段就是风险提示：自动化有被风控、限流、封号的可能，建议先用测试号、控制频率、发前人工复核\n\n三、横着比\n· 出图：1 专做版式最强，2 能出卡片和长图，3、4 不管\n· 改写：2 最全，1 只排版，3、4 不管\n· 发布：3、4 能发，1、2 只出成品\n· 数据：4 导出笔记数据表，2 记发布数据做对比，3 能读笔记互动数\n· 账号风险：1、2 不碰账号；3、4 要登录，风险自担\n\n四、常见问题\n· 要花钱吗？4 个仓库都免费，模型调用费自己出\n· 能全自动起号吗？发布能自动，内容质量和合规还得人看\n· 新手先装哪个？只缺图选 1，一稿多发选 2\n· 怕封号？只用 1、2 出成品，发布自己手动\n· 能商用吗？1 是 AGPL-3.0，改了再分发要守开源义务；另外三个是 MIT / Apache-2.0\n\n做图和发布，你会先把哪一步交给 AI？\n\n仓库：\nhttps://t.co/TuRFRKWp4L\nhttps://t.co/lNVbG71slF\nhttps://t.co/vNBvXXYZ1c\nhttps://t.co/8P8mx4NDU5",
+      "translation_zh": "小红书交给 AI：4 个开源工具怎么选\nGitHub API 11 月 30 日傍晚读：4 个仓库合计 29,953 星，今年都还在更新。\n做图、改写、发布、看数据，以后不用拿一个工具硬扛全流程。\n\n先回答 3 个问题：你缺的是图、是内容形态，还是发布和数据？能不能接受把账号登录态交给自动化？平时用的是 Claude Code / Codex，还是别的 MCP 客户端？答完基本能筛掉一半。\n\n先说清楚：这 4 个我都没跑过，下面按各仓库 README 整理，功能以你装到的版本为准。\n\n一、30 秒速选\n· 文案有了，缺好看的 3:4 图文和公众号封面：guizang-social-card-skill\n· 手里是一篇长文或一条视频，想一次出小红书卡片、长图、公众号排版、口播视频：article2media\n· 想让 AI 助理直接搜笔记、看详情和评论、帮你发图文：xiaohongshu-mcp\n· 在 Windows 上，想用命令行发布并导出笔记数据表：XiaohongshuSkills\n\n二、逐个看\n1️⃣ guizang-social-card-skill（op7418，⭐8,320，AGPL-3.0）\n→ 干什么：从文章、截图、照片或你自己的视频，生成小红书 3:4 组图、Live Photo 动态卡、公众号 21:9 + 1:1 封面对\n→ 亮点：电子杂志风、瑞士风两套视觉，28 个版式骨架，自带溢出和字号校验脚本\n→ 门槛：Claude Code / Codex 这类能跑命令的助手，npx skills add 一条命令装\n→ 注意：没给图时它会去 Unsplash、Pexels、Wallhaven 等处找图并记来源，商用前自己核授权\n\n2️⃣ article2media（threerocks，⭐602，MIT，v2.3.1）\n→ 干什么：一篇文章或一条视频（先转逐字稿），出小红书卡片、手机长图、公众号排版、竖屏口播视频\n→ 亮点：原文、总结、翻译三条路，每种产出自动验收；发出去后还能记数据，对比哪种封面效果更好\n→ 门槛：Node.js 22 + Chrome；装成 Claude Code 插件一次装好 11 个 skill\n→ 注意：别人的文章和视频先拿授权再改；成片首帧和文件里都带 AI 生成标识\n\n3️⃣ xiaohongshu-mcp（xpzouying，⭐17,393，Apache-2.0）\n→ 干什么：一个 MCP 服务，登录后让 Claude Code、Cursor、Gemini CLI 等搜索笔记、读详情和评论、发图文和视频\n→ 亮点：有预编译版本和 Docker；不想部署的，作者另有浏览器插件版 x-mcp\n→ 注意：作者写明同一账号不能在多个网页端同时登录，否则会被挤下线；新号会被要求实名；引流和纯搬运是平台重点打击对象\n\n4️⃣ XiaohongshuSkills（white0dew，⭐3,638，MIT）\n→ 干什么：命令行自动发布图文和视频，抓创作者中心的笔记数据导出 CSV\n→ 门槛：Python 3.10+、Chrome，作者目前只在 Windows 上测过\n→ 注意：README 第一段就是风险提示：自动化有被风控、限流、封号的可能，建议先用测试号、控制频率、发前人工复核\n\n三、横着比\n· 出图：1 专做版式最强，2 能出卡片和长图，3、4 不管\n· 改写：2 最全，1 只排版，3、4 不管\n· 发布：3、4 能发，1、2 只出成品\n· 数据：4 导出笔记数据表，2 记发布数据做对比，3 能读笔记互动数\n· 账号风险：1、2 不碰账号；3、4 要登录，风险自担\n\n四、常见问题\n· 要花钱吗？4 个仓库都免费，模型调用费自己出\n· 能全自动起号吗？发布能自动，内容质量和合规还得人看\n· 新手先装哪个？只缺图选 1，一稿多发选 2\n· 怕封号？只用 1、2 出成品，发布自己手动\n· 能商用吗？1 是 AGPL-3.0，改了再分发要守开源义务；另外三个是 MIT / Apache-2.0\n\n做图和发布，你会先把哪一步交给 AI？\n\n仓库：\nhttps://t.co/TuRFRKWp4L\nhttps://t.co/lNVbG71slF\nhttps://t.co/vNBvXXYZ1c\nhttps://t.co/8P8mx4NDU5",
+      "translation_status": "source_chinese",
+      "author_name": "JackyPeng杰克彭",
+      "author_handle": "JackyPengcnm",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2119279126574170112/7-zdiFTG_normal.jpg",
+      "author_followers": 75,
+      "author_following": 137,
+      "author_bio": "做点AI来玩玩",
+      "author_location": null,
+      "author_joined_at": "2026-08-05T06:41:27Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/op7418/guizang-social-card-skill",
+        "https://github.com/threerocks/article2media",
+        "https://github.com/xpzouying/xiaohongshu-mcp",
+        "https://github.com/white0dew/XiaohongshuSkills"
+      ],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYXXIDMXgAAqxRU.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HYXXIDMXgAAqxRU.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HYXXIDMXgAAqxRU.jpg",
+          "expanded_url": "https://x.com/JackyPengcnm/status/2127342936127840309/photo/1"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYXXIDGW0AAZ_3G.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HYXXIDGW0AAZ_3G.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HYXXIDGW0AAZ_3G.jpg",
+          "expanded_url": "https://x.com/JackyPengcnm/status/2127342936127840309/photo/2"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYXXICsXEAA5D9U.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HYXXICsXEAA5D9U.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HYXXICsXEAA5D9U.jpg",
+          "expanded_url": "https://x.com/JackyPengcnm/status/2127342936127840309/photo/3"
+        }
+      ],
+      "metrics": {
+        "likes": 2,
+        "reposts": 1,
+        "replies": 5,
+        "quotes": 1,
+        "bookmarks": 2,
+        "views": 343
+      }
+    },
+    {
+      "post_id": "2127343479244337537",
+      "url": "https://x.com/Taogso/status/2127343479244337537",
+      "created_at": "2026-11-30T10:06:24Z",
+      "text": "@JackyPengcnm 先分清缺图还是缺发布和数据，再决定用哪个工具，这个选型思路比直接堆工具靠谱。",
+      "original_text": "@JackyPengcnm 先分清缺图还是缺发布和数据，再决定用哪个工具，这个选型思路比直接堆工具靠谱。",
+      "translation_zh": "@JackyPengcnm 先分清缺图还是缺发布和数据，再决定用哪个工具，这个选型思路比直接堆工具靠谱。",
+      "translation_status": "source_chinese",
+      "author_name": "TaoGSO",
+      "author_handle": "Taogso",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2104987834084216833/edlw7EDc_normal.jpg",
+      "author_followers": 3912,
+      "author_following": 3981,
+      "author_bio": "Ai 实战应用",
+      "author_location": "广州",
+      "author_joined_at": "2026-09-28T13:20:04Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 3
+      }
+    },
+    {
+      "post_id": "2127344686771937782",
+      "url": "https://x.com/lkckytm/status/2127344686771937782",
+      "created_at": "2026-11-30T10:11:12Z",
+      "text": "@JackyPengcnm 4 个工具 3 万星，真正卡住人的不是工具是登录态。发布自动化一旦要交 cookie，风险就从技术转到封号。我的做法是只自动化做图和改写，发布手点。",
+      "original_text": "@JackyPengcnm 4 个工具 3 万星，真正卡住人的不是工具是登录态。发布自动化一旦要交 cookie，风险就从技术转到封号。我的做法是只自动化做图和改写，发布手点。",
+      "translation_zh": "@JackyPengcnm 4 个工具 3 万星，真正卡住人的不是工具是登录态。发布自动化一旦要交 cookie，风险就从技术转到封号。我的做法是只自动化做图和改写，发布手点。",
+      "translation_status": "source_chinese",
+      "author_name": "Jason | 日常吹水 & 科技生活",
+      "author_handle": "lkckytm",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2125949016311549953/vS8Uyw7w_normal.jpg",
+      "author_followers": 1790,
+      "author_following": 1776,
+      "author_bio": "2 kids, 1 home lab, and too many random thoughts.\n\n两个娃的奶爸｜野生科技折腾党｜互联网冲浪选手。日常分享生活碎碎念、无厘头脑洞，偶尔聊聊 AI 和家庭机房。不端着，欢迎随时来评论区吹水！",
+      "author_location": "California, USA",
+      "author_joined_at": "2014-06-29T09:04:39Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 6
+      }
+    },
+    {
+      "post_id": "2127346249900704210",
+      "url": "https://x.com/Youzheng931127/status/2127346249900704210",
+      "created_at": "2026-11-30T10:17:24Z",
+      "text": "@JackyPengcnm 29,953 星都啃完了 已关",
+      "original_text": "@JackyPengcnm 29,953 星都啃完了 已关",
+      "translation_zh": "@JackyPengcnm 29,953 颗星都啃完了，已关",
+      "translation_status": "translated",
+      "author_name": "Youzheng Joy",
+      "author_handle": "Youzheng931127",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1888153552071340032/O_DcQTxH_normal.jpg",
+      "author_followers": 1564,
+      "author_following": 906,
+      "author_bio": "边学 AI 边做自媒体\n 🤖 记录我用 AI 创作的每一步：工具实测、提示词、踩坑和作品，和你一起从零成长。",
+      "author_location": null,
+      "author_joined_at": "2025-02-08T09:11:01Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 2
+      }
+    }
+  ]
+}

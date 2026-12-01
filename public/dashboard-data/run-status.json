@@ -1,20 +1,22 @@
 {
   "status": "ok",
-  "generated_at": "2026-11-30T01:21:10Z",
-  "window_start": "2026-11-29T00:00:00Z",
-  "window_end": "2026-11-30T00:00:00Z",
-  "window_label": "2026-11-29 08:00 BJT - 2026-11-30 08:00 BJT",
-  "raw_posts": 55,
-  "normalized_posts": 55,
-  "primary_signals": 5,
+  "generated_at": "2026-12-01T00:20:57Z",
+  "window_start": "2026-11-30T00:00:00Z",
+  "window_end": "2026-12-01T00:00:00Z",
+  "window_label": "2026-11-30 08:00 BJT - 2026-12-01 08:00 BJT",
+  "raw_posts": 66,
+  "normalized_posts": 66,
+  "primary_signals": 7,
   "collection_status": {
     "status": "complete",
-    "warnings": [],
+    "warnings": [
+      "部分对话上下文暂未补齐；主帖和已取得的上下文仍会展示。"
+    ],
     "translation": {
       "configured": true,
       "counts": {
-        "translated": 45,
-        "source_chinese": 10
+        "translated": 55,
+        "source_chinese": 11
       },
       "missing_count": 0,
       "fallback_original_count": 0
@@ -22,17 +24,17 @@
   },
   "platform_trends": {
     "status": "complete",
-    "accepted": 35,
-    "candidates_inspected": 231,
+    "accepted": 34,
+    "candidates_inspected": 163,
     "warnings": []
   },
   "dashboard_metrics": {
-    "effective_intelligence": 5,
-    "high_risk": 0,
+    "effective_intelligence": 7,
+    "high_risk": 1,
     "needs_review": 0,
-    "primary_volume": 25,
-    "primary_candidate_volume": 36,
-    "competitor_volume": 18,
-    "negative_share": 20
+    "primary_volume": 34,
+    "primary_candidate_volume": 46,
+    "competitor_volume": 19,
+    "negative_share": 43
   }
 }

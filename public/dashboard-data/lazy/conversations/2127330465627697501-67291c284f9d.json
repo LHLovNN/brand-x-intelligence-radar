@@ -1,0 +1,94 @@
+{
+  "conversation_id": "2127330465627697501",
+  "anchor_post_id": "2127330465627697501",
+  "summary_zh": "前文介绍开源视频切片工具 AutoClip，称其类似 OpusClip，支持本地剪辑、离线模型、风格克隆、直播回放与 OBS/MCP 工作流，但作者尚未实测。话题转向“零订阅、本地运行”的工具体验。后续有人追问 OBS 是否跑通、担心卡死并称会试，说明信息主要来自 README，情绪偏好奇正面，真实性仍待验证。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2127330465627697501",
+      "url": "https://x.com/GreatSage2026/status/2127330465627697501",
+      "created_at": "2026-11-30T09:14:41Z",
+      "text": "牛逼！开源版 OpusClip 已经干到 1.85 万星了，光今天就涨了 559 星，重点是零订阅全本地运行，还内置了 MCP。\n\n项目叫 AutoClip，25 年 7 月建的库，MIT 协议开源。看 README 介绍，把视频链接、本地文件或者直播回放丢进去，它会自动挑出高光片段，顺带把人像追踪裁剪、字幕、封面和发布文案一起生成出来，适配抖音、小红书、B站、TikTok 和 Shorts 这些平台。\n\n比较省心的是剪辑和渲染都在本地电脑完成，不用传到云端排队，也不用交月费。不想花钱买外部接口，可以用 Ollama 或 LM Studio 配合 Whisper、SenseVoice 跑纯离线流程。\n\n最近 v1.6 刚加了风格克隆功能。按说明，丢一个你喜欢的爆款短视频进去，大约 60 秒能把字体、配色、动效和 3D 景深扒下来，存成 zip 模板反复套用。模板库现在有 36 套，还带了 5 个本地 ONNX 的 3 层 3D 景深模板，就是那种大字从说话人背后穿过去的特效，官方写的在 CPU 上能跑到 119 FPS。\n\n另外它对直播和 Agent 工作流也留了口子。直播回放支持 OBS、Twitch、YouTube 等 6 个来源，连上 OBS WebSocket 4455 端口下播就能自动无损粗剪入队。项目里还内置了 MCP server，标签里也带了 Claude Code，后面想让 Agent 直接调它跑剪辑流水线也有基础。\n\n我还没在本地装起来实测，成片稳定度和电脑占用还得自己跑一遍才知道。\n\nGitHub 仓库：https://t.co/chJaYdFtTj\n\n平时做播客切片或者长视频二创的朋友，你们现在一般用什么工具解决？",
+      "original_text": "牛逼！开源版 OpusClip 已经干到 1.85 万星了，光今天就涨了 559 星，重点是零订阅全本地运行，还内置了 MCP。\n\n项目叫 AutoClip，25 年 7 月建的库，MIT 协议开源。看 README 介绍，把视频链接、本地文件或者直播回放丢进去，它会自动挑出高光片段，顺带把人像追踪裁剪、字幕、封面和发布文案一起生成出来，适配抖音、小红书、B站、TikTok 和 Shorts 这些平台。\n\n比较省心的是剪辑和渲染都在本地电脑完成，不用传到云端排队，也不用交月费。不想花钱买外部接口，可以用 Ollama 或 LM Studio 配合 Whisper、SenseVoice 跑纯离线流程。\n\n最近 v1.6 刚加了风格克隆功能。按说明，丢一个你喜欢的爆款短视频进去，大约 60 秒能把字体、配色、动效和 3D 景深扒下来，存成 zip 模板反复套用。模板库现在有 36 套，还带了 5 个本地 ONNX 的 3 层 3D 景深模板，就是那种大字从说话人背后穿过去的特效，官方写的在 CPU 上能跑到 119 FPS。\n\n另外它对直播和 Agent 工作流也留了口子。直播回放支持 OBS、Twitch、YouTube 等 6 个来源，连上 OBS WebSocket 4455 端口下播就能自动无损粗剪入队。项目里还内置了 MCP server，标签里也带了 Claude Code，后面想让 Agent 直接调它跑剪辑流水线也有基础。\n\n我还没在本地装起来实测，成片稳定度和电脑占用还得自己跑一遍才知道。\n\nGitHub 仓库：https://t.co/chJaYdFtTj\n\n平时做播客切片或者长视频二创的朋友，你们现在一般用什么工具解决？",
+      "translation_zh": "牛逼！开源版 OpusClip 已经干到 1.85 万星了，光今天就涨了 559 星，重点是零订阅全本地运行，还内置了 MCP。\n\n项目叫 AutoClip，25 年 7 月建的库，MIT 协议开源。看 README 介绍，把视频链接、本地文件或者直播回放丢进去，它会自动挑出高光片段，顺带把人像追踪裁剪、字幕、封面和发布文案一起生成出来，适配抖音、小红书、B站、TikTok 和 Shorts 这些平台。\n\n比较省心的是剪辑和渲染都在本地电脑完成，不用传到云端排队，也不用交月费。不想花钱买外部接口，可以用 Ollama 或 LM Studio 配合 Whisper、SenseVoice 跑纯离线流程。\n\n最近 v1.6 刚加了风格克隆功能。按说明，丢一个你喜欢的爆款短视频进去，大约 60 秒能把字体、配色、动效和 3D 景深扒下来，存成 zip 模板反复套用。模板库现在有 36 套，还带了 5 个本地 ONNX 的 3 层 3D 景深模板，就是那种大字从说话人背后穿过去的特效，官方写的在 CPU 上能跑到 119 FPS。\n\n另外它对直播和 Agent 工作流也留了口子。直播回放支持 OBS、Twitch、YouTube 等 6 个来源，连上 OBS WebSocket 4455 端口下播就能自动无损粗剪入队。项目里还内置了 MCP server，标签里也带了 Claude Code，后面想让 Agent 直接调它跑剪辑流水线也有基础。\n\n我还没在本地装起来实测，成片稳定度和电脑占用还得自己跑一遍才知道。\n\nGitHub 仓库：https://t.co/chJaYdFtTj\n\n平时做播客切片或者长视频二创的朋友，你们现在一般用什么工具解决？",
+      "translation_status": "source_chinese",
+      "author_name": "大圣",
+      "author_handle": "GreatSage2026",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2111629210821554176/4Hf3Fd7J_normal.jpg",
+      "author_followers": 806,
+      "author_following": 757,
+      "author_bio": "程序员｜杭州奶爸｜独立开发者\nAI Coding / Agent 实战派 / 海外 SEO 出海站\n分享教程、工具和 AI 资讯",
+      "author_location": "杭州",
+      "author_joined_at": "2026-10-17T23:25:48Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/zhouxiaoka/autoclip"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 135
+      }
+    },
+    {
+      "post_id": "2127331264172822952",
+      "url": "https://x.com/limulus6/status/2127331264172822952",
+      "created_at": "2026-11-30T09:17:51Z",
+      "text": "@GreatSage2026 直播那块接 OBS 真能跑通吗",
+      "original_text": "@GreatSage2026 直播那块接 OBS 真能跑通吗",
+      "translation_zh": "@GreatSage2026 直播那块接 OBS 真能跑通吗",
+      "translation_status": "source_chinese",
+      "author_name": "limulus",
+      "author_handle": "limulus6",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1872245749741965312/UGmctSM0_normal.jpg",
+      "author_followers": 9217,
+      "author_following": 7991,
+      "author_bio": "LLM Agent开发者，专注AI智能体开发，一起探索AI落地与变现机会",
+      "author_location": null,
+      "author_joined_at": "2012-02-18T04:34:31Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 4
+      }
+    },
+    {
+      "post_id": "2127334941344268353",
+      "url": "https://x.com/Lui366/status/2127334941344268353",
+      "created_at": "2026-11-30T09:32:28Z",
+      "text": "@GreatSage2026 我看这项目还在更，不知道把直播流喂进去会不会直接卡死，回头试下",
+      "original_text": "@GreatSage2026 我看这项目还在更，不知道把直播流喂进去会不会直接卡死，回头试下",
+      "translation_zh": "@GreatSage2026 我看这项目还在更，不知道把直播流喂进去会不会直接卡死，回头试下",
+      "translation_status": "source_chinese",
+      "author_name": "你的蓝朋友（爱串门）",
+      "author_handle": "Lui366",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2113302805943336960/DpDyg3ZS_normal.jpg",
+      "author_followers": 5284,
+      "author_following": 5063,
+      "author_bio": "研究X平台赚钱的各种方法\n记录从0到500K开通创作者收益的完整过程\n挑战30-60天开通创作者收益",
+      "author_location": null,
+      "author_joined_at": "2026-09-27T06:23:06Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 6
+      }
+    }
+  ]
+}
