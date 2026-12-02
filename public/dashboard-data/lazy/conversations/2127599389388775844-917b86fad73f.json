@@ -1,0 +1,108 @@
+{
+  "conversation_id": "2127599389388775844",
+  "anchor_post_id": "2127599389388775844",
+  "summary_zh": "前文无其他铺垫，收录帖直接介绍 CreatorHub v0.7.0：本地运行、提取字幕、结合高赞评论拆解、11个平台群发，并强调免费、开源、数据留本地等体验与成本优势。随后作者补充 GitHub 安装包和在线预览链接，便于核验，整体更像产品发布/推广，传播价值在于功能完整和可试用性。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2127599389388775844",
+      "url": "https://x.com/w3441293738/status/2127599389388775844",
+      "created_at": "2026-12-01T03:03:17Z",
+      "text": "刷到一个爆款视频，想拆解复盘并改写发全平台，以前要折腾半小时、交好几份订阅费。\n\n我把整套流程直接写进了 100% 本地运行的 CreatorHub（v0.7.0）：\n点一下提取逐字稿 → 自动结合高赞评论 AI 拆解 → 一键带入 11 个平台群发。\n\n这次更新到底解决了什么痛点：\n\n1️⃣ 全平台 + 本地素材通吃，尽量不花冤枉钱\n覆盖抖音 / 小红书 / TikTok / YouTube / B站 / X / IG 等 11 平台及本地音视频：\n• 有原生字幕直接 0 成本秒提\n• 无字幕自动切片转写（支持硅基流动 / Groq / OpenAI，也可本地免 Key 跑 Faster-Whisper）\n• 纯图文和无声视频自动抽帧视觉识图兜底\n\n2️⃣ 不只是转文字，还能读懂评论区为什么爆\nAI 拆解会自动融合「作品标题 + Top 15 高赞评论」上下文，内置 4 套模板：\n「口播精校纯文案」「爆款结构拆解」「分镜逐字脚本表」「跨平台二创改写」\n换模板重拆 0 语音成本，不满意还能直接手工精修。\n\n3️⃣ 拆完直接发，顺便打通了本地 MCP\n一键带入 11 平台错峰群发，也支持导出 Markdown / SRT / Excel；本地素材旁会自动落盘 .transcript.md 和 .srt，Claude / Cursor 等工具可直接通过本地 MCP 检索你的爆款库。\n\n数据、Cookie 和素材全部留在自己电脑，不经任何第三方云端中转。\nWindows 一键安装（macOS / Linux 支持源码运行），源码公开，个人完全免费。\n\nGitHub 仓库和免安装在线预览放评论区 👇 建议先收藏备用！",
+      "original_text": "刷到一个爆款视频，想拆解复盘并改写发全平台，以前要折腾半小时、交好几份订阅费。\n\n我把整套流程直接写进了 100% 本地运行的 CreatorHub（v0.7.0）：\n点一下提取逐字稿 → 自动结合高赞评论 AI 拆解 → 一键带入 11 个平台群发。\n\n这次更新到底解决了什么痛点：\n\n1️⃣ 全平台 + 本地素材通吃，尽量不花冤枉钱\n覆盖抖音 / 小红书 / TikTok / YouTube / B站 / X / IG 等 11 平台及本地音视频：\n• 有原生字幕直接 0 成本秒提\n• 无字幕自动切片转写（支持硅基流动 / Groq / OpenAI，也可本地免 Key 跑 Faster-Whisper）\n• 纯图文和无声视频自动抽帧视觉识图兜底\n\n2️⃣ 不只是转文字，还能读懂评论区为什么爆\nAI 拆解会自动融合「作品标题 + Top 15 高赞评论」上下文，内置 4 套模板：\n「口播精校纯文案」「爆款结构拆解」「分镜逐字脚本表」「跨平台二创改写」\n换模板重拆 0 语音成本，不满意还能直接手工精修。\n\n3️⃣ 拆完直接发，顺便打通了本地 MCP\n一键带入 11 平台错峰群发，也支持导出 Markdown / SRT / Excel；本地素材旁会自动落盘 .transcript.md 和 .srt，Claude / Cursor 等工具可直接通过本地 MCP 检索你的爆款库。\n\n数据、Cookie 和素材全部留在自己电脑，不经任何第三方云端中转。\nWindows 一键安装（macOS / Linux 支持源码运行），源码公开，个人完全免费。\n\nGitHub 仓库和免安装在线预览放评论区 👇 建议先收藏备用！",
+      "translation_zh": "刷到一个爆款视频，想拆解复盘并改写发全平台，以前要折腾半小时、交好几份订阅费。\n\n我把整套流程直接写进了 100% 本地运行的 CreatorHub（v0.7.0）：\n点一下提取逐字稿 → 自动结合高赞评论 AI 拆解 → 一键带入 11 个平台群发。\n\n这次更新到底解决了什么痛点：\n\n1️⃣ 全平台 + 本地素材通吃，尽量不花冤枉钱\n覆盖抖音 / 小红书 / TikTok / YouTube / B站 / X / IG 等 11 平台及本地音视频：\n• 有原生字幕直接 0 成本秒提\n• 无字幕自动切片转写（支持硅基流动 / Groq / OpenAI，也可本地免 Key 跑 Faster-Whisper）\n• 纯图文和无声视频自动抽帧视觉识图兜底\n\n2️⃣ 不只是转文字，还能读懂评论区为什么爆\nAI 拆解会自动融合「作品标题 + Top 15 高赞评论」上下文，内置 4 套模板：\n「口播精校纯文案」「爆款结构拆解」「分镜逐字脚本表」「跨平台二创改写」\n换模板重拆 0 语音成本，不满意还能直接手工精修。\n\n3️⃣ 拆完直接发，顺便打通了本地 MCP\n一键带入 11 平台错峰群发，也支持导出 Markdown / SRT / Excel；本地素材旁会自动落盘 .transcript.md 和 .srt，Claude / Cursor 等工具可直接通过本地 MCP 检索你的爆款库。\n\n数据、Cookie 和素材全部留在自己电脑，不经任何第三方云端中转。\nWindows 一键安装（macOS / Linux 支持源码运行），源码公开，个人完全免费。\n\nGitHub 仓库和免安装在线预览放评论区 👇 建议先收藏备用！",
+      "translation_status": "source_chinese",
+      "author_name": "creatorhub开源项目作者",
+      "author_handle": "w3441293738",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2126329960487137280/T8z8K10Y_normal.jpg",
+      "author_followers": 29,
+      "author_following": 0,
+      "author_bio": "https://t.co/UtVW9Qj5mU",
+      "author_location": null,
+      "author_joined_at": "2026-07-29T06:03:04Z",
+      "author_verified": false,
+      "links": [],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127599173629575169/img/uATujFVFaAOOzc51.jpg",
+          "type": "video",
+          "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127599173629575169/img/uATujFVFaAOOzc51.jpg",
+          "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2127599173629575169/img/uATujFVFaAOOzc51.jpg",
+          "video_info": {
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration_millis": 24000,
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video-s.twimg.com/amplify_video/2127599173629575169/pl/1oWaKhQedFn_854r.m3u8?tag=29"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2127599173629575169/vid/avc1/480x270/_t3IO-WgMHaLFxEa.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2127599173629575169/vid/avc1/640x360/BaHAGf4UX78fTfCF.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2127599173629575169/vid/avc1/1280x720/yIaSpjacy3awRqr6.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2127599173629575169/vid/avc1/1920x1080/ejTYKhbLuQev_d80.mp4?tag=29"
+              }
+            ]
+          },
+          "expanded_url": "https://x.com/w3441293738/status/2127599389388775844/video/1"
+        }
+      ],
+      "metrics": {
+        "likes": 52,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1385
+      }
+    },
+    {
+      "post_id": "2127599558628978850",
+      "url": "https://x.com/w3441293738/status/2127599558628978850",
+      "created_at": "2026-12-01T03:03:58Z",
+      "text": "GitHub 仓库（含 Windows 一键安装包）：\nhttps://t.co/u3EhEQcoD6\n\n免安装在线预览（脱敏演示数据，打开就能点）：\nhttps://t.co/ayz4EQGh4O",
+      "original_text": "GitHub 仓库（含 Windows 一键安装包）：\nhttps://t.co/u3EhEQcoD6\n\n免安装在线预览（脱敏演示数据，打开就能点）：\nhttps://t.co/ayz4EQGh4O",
+      "translation_zh": "GitHub 仓库（含 Windows 一键安装包）：\nhttps://t.co/u3EhEQcoD6\n\n免安装在线预览（脱敏演示数据，打开就能点）：\nhttps://t.co/ayz4EQGh4O",
+      "translation_status": "source_chinese",
+      "author_name": "creatorhub开源项目作者",
+      "author_handle": "w3441293738",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2126329960487137280/T8z8K10Y_normal.jpg",
+      "author_followers": 29,
+      "author_following": 0,
+      "author_bio": "https://t.co/UtVW9Qj5mU",
+      "author_location": null,
+      "author_joined_at": "2026-07-29T06:03:04Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/3441293738/creatorhub",
+        "https://3441293738.github.io/creatorhub/"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 41
+      }
+    }
+  ]
+}
