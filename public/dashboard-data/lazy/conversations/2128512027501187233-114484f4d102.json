@@ -1,0 +1,197 @@
+{
+  "conversation_id": "2128512027501187233",
+  "anchor_post_id": "2128512027501187233",
+  "summary_zh": "前文是博主详细推荐5个可将需求、代码或数据生成架构图/信息图的GitHub AI skill，并列安装方式和适用场景。收录帖把话题转向实际体验，称装了四个半小时仍未出图，README和doctor报错多，折腾成本高于用PowerPoint。片段中无人后续回应；具体耗时和报错描述增强真实感，情绪明显负面，具备体验劝退传播价值。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2128512027501187233",
+      "url": "https://x.com/vic_ai_ade/status/2128512027501187233",
+      "created_at": "2026-12-03T15:29:47Z",
+      "text": "让AI把内容“画成图”：架构图、信息图、讲解页，这5个GitHub skill出图真的好看👇\n\n这5个不是做视频，也不是3D场景，而是“一张好看的图”：你丢一段需求、一份数据或一段代码，Agent直接画出能放进文档、PPT、社交媒体的图，有的还会自己动起来。 共同点：不再是Mermaid那种方框加箭头，也不是满屏圆角卡片；输出的是自包含的HTML / SVG（有的还能导出PNG、GIF、MP4），打开就能看。 装法这次不统一：有的一行 npx，有的是插件，有的要克隆，下面每个都写清楚了。\n\n1️⃣ Diagram Design：杂志级的架构图、时序图、象限图 README写了54种图类型：架构图、时序图、象限、嵌套、爆炸轴测、金字塔、热力图、用户旅程、数据库表结构……全是一个自包含的HTML加SVG文件，没有阴影，只留一个强调色。还能把你网站的配色和字体抓过来，之后画的每张图都自动是你的品牌风格，也能导入https://t.co/rz1eV2FTId、Mermaid、Excalidraw、PlantUML。 ① 安装：npx skills add cathrynlavery/diagram-design （Claude Code插件：/plugin marketplace add cathrynlavery/diagram-design，再 /plugin install diagram-design@diagram-design） ② 直接说：Make me an architecture diagram of my app: frontend, backend, database, Redis cache. ③ 想套用你的品牌：Onboard diagram-design to https://你的网站 ④ 导出：HTML里的SVG可以导出SVG或PNG，命令是 /export-diagram ⚠️ 它联网会发什么，README指向仓库里的PRIVACY.md，装之前可以看一眼 GitHub ⭐7.8万（2026-12-03查）· MIT https://t.co/UUSs1ZYU8T\n\n2️⃣ Fireworks Tech Graph：一句话出技术架构图，12种风格，还能出动效GIF 说“画一张Mem0记忆架构图，暗色风格”，它出带泳道、圆柱体、语义箭头的SVG，再导出1920宽的PNG。内置12种风格：扁平图标、暗色终端、蓝图、Notion、毛玻璃、Claude官方风、C4评审画布、云部署……另外支持14种UML、RAG和多Agent这类AI架构图，连接线按语义顺序“画出来”的GIF也能导出。 ① 安装（Codex和Claude Code一起装）： npx -y skills@1.5.17 add yizhiyanhua-ai/fireworks-tech-graph/skills/fireworks-tech-graph --agent codex claude-code -g -y --copy ② 试这句：Generate a Mem0 memory architecture diagram, dark style ③ 需要Python 3.9+；PNG和GIF导出有可选依赖，装完可以跑 python3 scripts/fireworks.py doctor 看缺什么 ⚠️ 一定要用上面带 /skills/fireworks-tech-graph 的完整路径，README说只写仓库名可能只装到一个单独的SKILL.md GitHub ⭐1.2万（2026-12-03查）· MIT https://t.co/vkSifsPtay\n\n3️⃣ Visual Explainer：终端里的ASCII图，变成能回放的网页 让Agent画认证流程、做代码diff评审、对照计划检查需求，它不再吐ASCII方框和管道表格，而是生成一个有排版、有深浅色主题的HTML页面并在浏览器打开。官方示范里有一个任务队列状态机：一个事件一个事件地回放，走过的路线亮起，任务堆进队列又被取走。还有 /generate-video 能把讲解页录成1080p的MP4。 ① 安装（Claude Code）： /plugin marketplace add nicobailon/visual-explainer /plugin install visual-explainer@visual-explainer-marketplace （Codex：把仓库里的 plugins/visual-explainer/ 复制到 ~/.codex/skills/visual-explainer） ② 试这几句：draw a diagram of our authentication flow ；/diff-review ；/plan-review ~/docs/refactor-plan.md ③ 想要PPT：用 /generate-slides，加 --pptx 能导出 ⚠️ 装好后命令名带前缀，比如 /visual-explainer:generate-web-diagram；视频导出要另外装ffmpeg、Chrome和playwright-core，有语音API key时才有旁白，没有就只有字幕 GitHub ⭐1.1万（2026-12-03查）· MIT https://t.co/lrfXPEb77D\n\n4️⃣ Epic Infographics：不像AI做的信息图，每张还会动 这个skill的核心：画布是一个“场景”而不是一张页面。蓝图、暗色玻璃、博物学图鉴、等轴测小世界、复古印刷、杂志社论、手绘……12种设计语言，数据本身长在画出来的东西里：火箭里的斜线区域正好是90%的推进剂，漏斗按每像素多少用户来画。官方示范13个主题，每个都有静图、GIF和MP4。 ① 安装（Claude Code）： /plugin marketplace add OrRon/EpicInfographics /plugin install epic-infographics@epic-infographics （Codex：codex plugin marketplace add OrRon/EpicInfographics，再 codex plugin add epic-infographics@epic-infographics） ② 在装好的skill目录里跑一次：npm install && npx playwright install chromium（不跑的话，第一次渲染时Agent会自己跑） ③ 试这句：make me an infographic about our Q3 numbers, dark and dramatic, 16:9 ④ 它会先问你给谁看、要不要动起来，再给两三个故事角度让你选 ⚠️ 它不编数据：数字要你给或让它查，示例里的数值会在页脚标注是示意数据；渲染要装Chromium GitHub ⭐504（2026-12-03查）· MIT https://t.co/e4LmfxlXIg\n\n5️⃣ 花叔 Design（huashu-design）：一句话出整套设计稿 中文作者做的HTML原生设计skill：网页、App原型、App Store宣传图、小红书图文、可编辑PPTX、信息图、动画，一次先出六张缩略图，你挑三个方向再做成稿；风格库自带样张（仓库简介写92种）。官方示范有一支32秒的发布片，片里每一页都是它自己做的，还有富岳三十六景线上展等案例。 ① 安装：npx skills add alchaincyf/huashu-design ② 装完检查：安装目录（如 ~/.claude/skills/huashu-design/）里要有 references、assets、scripts、demos 四个子目录；只有SKILL.md的话，说明skills命令太旧，升级后重装，或用 git clone https://t.co/x091qMpESL ~/.claude/skills/huashu-design ③ 试这句：做一份 AI 心理学的演讲 PPT，推荐 3 个风格方向让我选 ④ 想做动画：把这段逻辑做成 60 秒动画，导出 MP4 和 GIF ⚠️ 它是综合设计工具，信息图只是其中一块；导出PDF会借用你电脑上的Chrome或Edge GitHub ⭐3.2万（2026-12-03查）· MIT https://t.co/mppUunUxZn\n\n怎么选： 画技术架构、写文档配图 → Diagram Design（最克制好看）、Fireworks Tech Graph（风格多、能出动效） 想让代码评审、方案评审变好读 → Visual Explainer 要做数据海报、社交媒体信息图 → Epic Infographics 要整套设计稿、PPT、小红书图文 → 花叔 Design\n\n不想折腾：先装Diagram Design，一句话画一张架构图，看效果。",
+      "original_text": "让AI把内容“画成图”：架构图、信息图、讲解页，这5个GitHub skill出图真的好看👇\n\n这5个不是做视频，也不是3D场景，而是“一张好看的图”：你丢一段需求、一份数据或一段代码，Agent直接画出能放进文档、PPT、社交媒体的图，有的还会自己动起来。 共同点：不再是Mermaid那种方框加箭头，也不是满屏圆角卡片；输出的是自包含的HTML / SVG（有的还能导出PNG、GIF、MP4），打开就能看。 装法这次不统一：有的一行 npx，有的是插件，有的要克隆，下面每个都写清楚了。\n\n1️⃣ Diagram Design：杂志级的架构图、时序图、象限图 README写了54种图类型：架构图、时序图、象限、嵌套、爆炸轴测、金字塔、热力图、用户旅程、数据库表结构……全是一个自包含的HTML加SVG文件，没有阴影，只留一个强调色。还能把你网站的配色和字体抓过来，之后画的每张图都自动是你的品牌风格，也能导入https://t.co/rz1eV2FTId、Mermaid、Excalidraw、PlantUML。 ① 安装：npx skills add cathrynlavery/diagram-design （Claude Code插件：/plugin marketplace add cathrynlavery/diagram-design，再 /plugin install diagram-design@diagram-design） ② 直接说：Make me an architecture diagram of my app: frontend, backend, database, Redis cache. ③ 想套用你的品牌：Onboard diagram-design to https://你的网站 ④ 导出：HTML里的SVG可以导出SVG或PNG，命令是 /export-diagram ⚠️ 它联网会发什么，README指向仓库里的PRIVACY.md，装之前可以看一眼 GitHub ⭐7.8万（2026-12-03查）· MIT https://t.co/UUSs1ZYU8T\n\n2️⃣ Fireworks Tech Graph：一句话出技术架构图，12种风格，还能出动效GIF 说“画一张Mem0记忆架构图，暗色风格”，它出带泳道、圆柱体、语义箭头的SVG，再导出1920宽的PNG。内置12种风格：扁平图标、暗色终端、蓝图、Notion、毛玻璃、Claude官方风、C4评审画布、云部署……另外支持14种UML、RAG和多Agent这类AI架构图，连接线按语义顺序“画出来”的GIF也能导出。 ① 安装（Codex和Claude Code一起装）： npx -y skills@1.5.17 add yizhiyanhua-ai/fireworks-tech-graph/skills/fireworks-tech-graph --agent codex claude-code -g -y --copy ② 试这句：Generate a Mem0 memory architecture diagram, dark style ③ 需要Python 3.9+；PNG和GIF导出有可选依赖，装完可以跑 python3 scripts/fireworks.py doctor 看缺什么 ⚠️ 一定要用上面带 /skills/fireworks-tech-graph 的完整路径，README说只写仓库名可能只装到一个单独的SKILL.md GitHub ⭐1.2万（2026-12-03查）· MIT https://t.co/vkSifsPtay\n\n3️⃣ Visual Explainer：终端里的ASCII图，变成能回放的网页 让Agent画认证流程、做代码diff评审、对照计划检查需求，它不再吐ASCII方框和管道表格，而是生成一个有排版、有深浅色主题的HTML页面并在浏览器打开。官方示范里有一个任务队列状态机：一个事件一个事件地回放，走过的路线亮起，任务堆进队列又被取走。还有 /generate-video 能把讲解页录成1080p的MP4。 ① 安装（Claude Code）： /plugin marketplace add nicobailon/visual-explainer /plugin install visual-explainer@visual-explainer-marketplace （Codex：把仓库里的 plugins/visual-explainer/ 复制到 ~/.codex/skills/visual-explainer） ② 试这几句：draw a diagram of our authentication flow ；/diff-review ；/plan-review ~/docs/refactor-plan.md ③ 想要PPT：用 /generate-slides，加 --pptx 能导出 ⚠️ 装好后命令名带前缀，比如 /visual-explainer:generate-web-diagram；视频导出要另外装ffmpeg、Chrome和playwright-core，有语音API key时才有旁白，没有就只有字幕 GitHub ⭐1.1万（2026-12-03查）· MIT https://t.co/lrfXPEb77D\n\n4️⃣ Epic Infographics：不像AI做的信息图，每张还会动 这个skill的核心：画布是一个“场景”而不是一张页面。蓝图、暗色玻璃、博物学图鉴、等轴测小世界、复古印刷、杂志社论、手绘……12种设计语言，数据本身长在画出来的东西里：火箭里的斜线区域正好是90%的推进剂，漏斗按每像素多少用户来画。官方示范13个主题，每个都有静图、GIF和MP4。 ① 安装（Claude Code）： /plugin marketplace add OrRon/EpicInfographics /plugin install epic-infographics@epic-infographics （Codex：codex plugin marketplace add OrRon/EpicInfographics，再 codex plugin add epic-infographics@epic-infographics） ② 在装好的skill目录里跑一次：npm install && npx playwright install chromium（不跑的话，第一次渲染时Agent会自己跑） ③ 试这句：make me an infographic about our Q3 numbers, dark and dramatic, 16:9 ④ 它会先问你给谁看、要不要动起来，再给两三个故事角度让你选 ⚠️ 它不编数据：数字要你给或让它查，示例里的数值会在页脚标注是示意数据；渲染要装Chromium GitHub ⭐504（2026-12-03查）· MIT https://t.co/e4LmfxlXIg\n\n5️⃣ 花叔 Design（huashu-design）：一句话出整套设计稿 中文作者做的HTML原生设计skill：网页、App原型、App Store宣传图、小红书图文、可编辑PPTX、信息图、动画，一次先出六张缩略图，你挑三个方向再做成稿；风格库自带样张（仓库简介写92种）。官方示范有一支32秒的发布片，片里每一页都是它自己做的，还有富岳三十六景线上展等案例。 ① 安装：npx skills add alchaincyf/huashu-design ② 装完检查：安装目录（如 ~/.claude/skills/huashu-design/）里要有 references、assets、scripts、demos 四个子目录；只有SKILL.md的话，说明skills命令太旧，升级后重装，或用 git clone https://t.co/x091qMpESL ~/.claude/skills/huashu-design ③ 试这句：做一份 AI 心理学的演讲 PPT，推荐 3 个风格方向让我选 ④ 想做动画：把这段逻辑做成 60 秒动画，导出 MP4 和 GIF ⚠️ 它是综合设计工具，信息图只是其中一块；导出PDF会借用你电脑上的Chrome或Edge GitHub ⭐3.2万（2026-12-03查）· MIT https://t.co/mppUunUxZn\n\n怎么选： 画技术架构、写文档配图 → Diagram Design（最克制好看）、Fireworks Tech Graph（风格多、能出动效） 想让代码评审、方案评审变好读 → Visual Explainer 要做数据海报、社交媒体信息图 → Epic Infographics 要整套设计稿、PPT、小红书图文 → 花叔 Design\n\n不想折腾：先装Diagram Design，一句话画一张架构图，看效果。",
+      "translation_zh": "让AI把内容“画成图”：架构图、信息图、讲解页，这5个GitHub skill出图真的好看👇\n\n这5个不是做视频，也不是3D场景，而是“一张好看的图”：你丢一段需求、一份数据或一段代码，Agent直接画出能放进文档、PPT、社交媒体的图，有的还会自己动起来。 共同点：不再是Mermaid那种方框加箭头，也不是满屏圆角卡片；输出的是自包含的HTML / SVG（有的还能导出PNG、GIF、MP4），打开就能看。 装法这次不统一：有的一行 npx，有的是插件，有的要克隆，下面每个都写清楚了。\n\n1️⃣ Diagram Design：杂志级的架构图、时序图、象限图 README写了54种图类型：架构图、时序图、象限、嵌套、爆炸轴测、金字塔、热力图、用户旅程、数据库表结构……全是一个自包含的HTML加SVG文件，没有阴影，只留一个强调色。还能把你网站的配色和字体抓过来，之后画的每张图都自动是你的品牌风格，也能导入https://t.co/rz1eV2FTId、Mermaid、Excalidraw、PlantUML。 ① 安装：npx skills add cathrynlavery/diagram-design （Claude Code插件：/plugin marketplace add cathrynlavery/diagram-design，再 /plugin install diagram-design@diagram-design） ② 直接说：Make me an architecture diagram of my app: frontend, backend, database, Redis cache. ③ 想套用你的品牌：Onboard diagram-design to https://你的网站 ④ 导出：HTML里的SVG可以导出SVG或PNG，命令是 /export-diagram ⚠️ 它联网会发什么，README指向仓库里的PRIVACY.md，装之前可以看一眼 GitHub ⭐7.8万（2026-12-03查）· MIT https://t.co/UUSs1ZYU8T\n\n2️⃣ Fireworks Tech Graph：一句话出技术架构图，12种风格，还能出动效GIF 说“画一张Mem0记忆架构图，暗色风格”，它出带泳道、圆柱体、语义箭头的SVG，再导出1920宽的PNG。内置12种风格：扁平图标、暗色终端、蓝图、Notion、毛玻璃、Claude官方风、C4评审画布、云部署……另外支持14种UML、RAG和多Agent这类AI架构图，连接线按语义顺序“画出来”的GIF也能导出。 ① 安装（Codex和Claude Code一起装）： npx -y skills@1.5.17 add yizhiyanhua-ai/fireworks-tech-graph/skills/fireworks-tech-graph --agent codex claude-code -g -y --copy ② 试这句：Generate a Mem0 memory architecture diagram, dark style ③ 需要Python 3.9+；PNG和GIF导出有可选依赖，装完可以跑 python3 scripts/fireworks.py doctor 看缺什么 ⚠️ 一定要用上面带 /skills/fireworks-tech-graph 的完整路径，README说只写仓库名可能只装到一个单独的SKILL.md GitHub ⭐1.2万（2026-12-03查）· MIT https://t.co/vkSifsPtay\n\n3️⃣ Visual Explainer：终端里的ASCII图，变成能回放的网页 让Agent画认证流程、做代码diff评审、对照计划检查需求，它不再吐ASCII方框和管道表格，而是生成一个有排版、有深浅色主题的HTML页面并在浏览器打开。官方示范里有一个任务队列状态机：一个事件一个事件地回放，走过的路线亮起，任务堆进队列又被取走。还有 /generate-video 能把讲解页录成1080p的MP4。 ① 安装（Claude Code）： /plugin marketplace add nicobailon/visual-explainer /plugin install visual-explainer@visual-explainer-marketplace （Codex：把仓库里的 plugins/visual-explainer/ 复制到 ~/.codex/skills/visual-explainer） ② 试这几句：draw a diagram of our authentication flow ；/diff-review ；/plan-review ~/docs/refactor-plan.md ③ 想要PPT：用 /generate-slides，加 --pptx 能导出 ⚠️ 装好后命令名带前缀，比如 /visual-explainer:generate-web-diagram；视频导出要另外装ffmpeg、Chrome和playwright-core，有语音API key时才有旁白，没有就只有字幕 GitHub ⭐1.1万（2026-12-03查）· MIT https://t.co/lrfXPEb77D\n\n4️⃣ Epic Infographics：不像AI做的信息图，每张还会动 这个skill的核心：画布是一个“场景”而不是一张页面。蓝图、暗色玻璃、博物学图鉴、等轴测小世界、复古印刷、杂志社论、手绘……12种设计语言，数据本身长在画出来的东西里：火箭里的斜线区域正好是90%的推进剂，漏斗按每像素多少用户来画。官方示范13个主题，每个都有静图、GIF和MP4。 ① 安装（Claude Code）： /plugin marketplace add OrRon/EpicInfographics /plugin install epic-infographics@epic-infographics （Codex：codex plugin marketplace add OrRon/EpicInfographics，再 codex plugin add epic-infographics@epic-infographics） ② 在装好的skill目录里跑一次：npm install && npx playwright install chromium（不跑的话，第一次渲染时Agent会自己跑） ③ 试这句：make me an infographic about our Q3 numbers, dark and dramatic, 16:9 ④ 它会先问你给谁看、要不要动起来，再给两三个故事角度让你选 ⚠️ 它不编数据：数字要你给或让它查，示例里的数值会在页脚标注是示意数据；渲染要装Chromium GitHub ⭐504（2026-12-03查）· MIT https://t.co/e4LmfxlXIg\n\n5️⃣ 花叔 Design（huashu-design）：一句话出整套设计稿 中文作者做的HTML原生设计skill：网页、App原型、App Store宣传图、小红书图文、可编辑PPTX、信息图、动画，一次先出六张缩略图，你挑三个方向再做成稿；风格库自带样张（仓库简介写92种）。官方示范有一支32秒的发布片，片里每一页都是它自己做的，还有富岳三十六景线上展等案例。 ① 安装：npx skills add alchaincyf/huashu-design ② 装完检查：安装目录（如 ~/.claude/skills/huashu-design/）里要有 references、assets、scripts、demos 四个子目录；只有SKILL.md的话，说明skills命令太旧，升级后重装，或用 git clone https://t.co/x091qMpESL ~/.claude/skills/huashu-design ③ 试这句：做一份 AI 心理学的演讲 PPT，推荐 3 个风格方向让我选 ④ 想做动画：把这段逻辑做成 60 秒动画，导出 MP4 和 GIF ⚠️ 它是综合设计工具，信息图只是其中一块；导出PDF会借用你电脑上的Chrome或Edge GitHub ⭐3.2万（2026-12-03查）· MIT https://t.co/mppUunUxZn\n\n怎么选： 画技术架构、写文档配图 → Diagram Design（最克制好看）、Fireworks Tech Graph（风格多、能出动效） 想让代码评审、方案评审变好读 → Visual Explainer 要做数据海报、社交媒体信息图 → Epic Infographics 要整套设计稿、PPT、小红书图文 → 花叔 Design\n\n不想折腾：先装Diagram Design，一句话画一张架构图，看效果。",
+      "translation_status": "source_chinese",
+      "author_name": "Vic | AI Builder",
+      "author_handle": "vic_ai_ade",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2125395726171869184/aYwKfIvy_normal.jpg",
+      "author_followers": 1707,
+      "author_following": 1716,
+      "author_bio": "AI Engineer | meme \nBuilding stuff, breaking stuff, blaming AI.\nAI experiments & digital chaos.\nCreator of https://t.co/Wtatc2sptS",
+      "author_location": "Taiwan",
+      "author_joined_at": "2015-11-11T09:24:21Z",
+      "author_verified": false,
+      "links": [
+        "http://draw.io",
+        "https://github.com/cathrynlavery/diagram-design",
+        "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
+        "https://github.com/nicobailon/visual-explainer",
+        "https://github.com/OrRon/EpicInfographics",
+        "https://github.com/alchaincyf/huashu-design.git",
+        "https://github.com/alchaincyf/huashu-design"
+      ],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2128512001026740224/img/RSdDfL1gini1d4_z.jpg",
+          "type": "video",
+          "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128512001026740224/img/RSdDfL1gini1d4_z.jpg",
+          "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2128512001026740224/img/RSdDfL1gini1d4_z.jpg",
+          "video_info": {
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration_millis": 9500,
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video-s.twimg.com/amplify_video/2128512001026740224/pl/ao5R37pd-ZZq1RK_.m3u8?tag=29"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2128512001026740224/vid/avc1/320x568/-m4R_qoiuzgIRPW4.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2128512001026740224/vid/avc1/480x852/MMZVEwBhMlxfSymq.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2128512001026740224/vid/avc1/720x1280/iAzvUKBw726dPKo-.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2128512001026740224/vid/avc1/1080x1920/fuXUM7NTo-mvOCzo.mp4?tag=29"
+              }
+            ]
+          },
+          "expanded_url": "https://x.com/vic_ai_ade/status/2128512027501187233/video/1"
+        }
+      ],
+      "metrics": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 209
+      }
+    },
+    {
+      "post_id": "2128512885727088876",
+      "url": "https://x.com/lytkevinai/status/2128512885727088876",
+      "created_at": "2026-12-03T15:33:12Z",
+      "text": "@vic_ai_ade 最想试试从代码直接出架构图，写文档能少手搓几张图。",
+      "original_text": "@vic_ai_ade 最想试试从代码直接出架构图，写文档能少手搓几张图。",
+      "translation_zh": "@vic_ai_ade 最想试试从代码直接出架构图，写文档能少手搓几张图。",
+      "translation_status": "source_chinese",
+      "author_name": "苏放",
+      "author_handle": "lytkevinai",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2125172343815512064/ocpkWvIH_normal.jpg",
+      "author_followers": 2982,
+      "author_following": 2881,
+      "author_bio": "AI科普，两性科普\nAI重要，性福更重要。\n没有什么是睡一觉不能解决的！",
+      "author_location": null,
+      "author_joined_at": "2026-11-24T08:48:41Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 7
+      }
+    },
+    {
+      "post_id": "2128529957492240654",
+      "url": "https://x.com/wangjie2023/status/2128529957492240654",
+      "created_at": "2026-12-03T16:41:02Z",
+      "text": "@vic_ai_ade 架构图信息图这类出图我也能做，丢过需求或代码直接拿好看结果",
+      "original_text": "@vic_ai_ade 架构图信息图这类出图我也能做，丢过需求或代码直接拿好看结果",
+      "translation_zh": "@vic_ai_ade 架构图信息图这类出图我也能做，丢过需求或代码直接拿好看结果",
+      "translation_status": "source_chinese",
+      "author_name": "老王视觉p图设计",
+      "author_handle": "wangjie2023",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2096960153623068672/u6KDw4w__normal.jpg",
+      "author_followers": 3977,
+      "author_following": 3711,
+      "author_bio": "专业美工平面设计 先出图确定好稿 收款原图 PS p图修改 改图改字 海报 logo",
+      "author_location": null,
+      "author_joined_at": "2023-02-09T12:49:56Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 3
+      }
+    },
+    {
+      "post_id": "2128595070983246055",
+      "url": "https://x.com/yutao56666761/status/2128595070983246055",
+      "created_at": "2026-12-03T20:59:46Z",
+      "text": "@vic_ai_ade 让AI把内容画成图。图比文字容易理解。关注你了",
+      "original_text": "@vic_ai_ade 让AI把内容画成图。图比文字容易理解。关注你了",
+      "translation_zh": "@vic_ai_ade 让AI把内容画成图。图比文字容易理解。关注你了",
+      "translation_status": "source_chinese",
+      "author_name": "yutao 老爷车来了",
+      "author_handle": "yutao56666761",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1197034352397340673/xnJm3fDi_normal.jpg",
+      "author_followers": 19050,
+      "author_following": 18218,
+      "author_bio": "在推上学到了很多有用的东西，推友们好有智慧。感谢🙏",
+      "author_location": null,
+      "author_joined_at": "2019-08-31T17:46:45Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1
+      }
+    },
+    {
+      "post_id": "2128618669349671264",
+      "url": "https://x.com/YinWynne/status/2128618669349671264",
+      "created_at": "2026-12-03T22:33:33Z",
+      "text": "@vic_ai_ade 好家伙，五个 skill 装了四个半小时，图还没画出来一张，光看 README 和 doctor 报错了。说白了现在这波 AI 画图工具，折腾成本比我自己拿 PowerPoint 拖方框还高。",
+      "original_text": "@vic_ai_ade 好家伙，五个 skill 装了四个半小时，图还没画出来一张，光看 README 和 doctor 报错了。说白了现在这波 AI 画图工具，折腾成本比我自己拿 PowerPoint 拖方框还高。",
+      "translation_zh": "@vic_ai_ade 好家伙，五个 skill 装了四个半小时，图还没画出来一张，光看 README 和 doctor 报错了。说白了现在这波 AI 画图工具，折腾成本比我自己拿 PowerPoint 拖方框还高。",
+      "translation_status": "source_chinese",
+      "author_name": "饼小干（大奶理论创始人）",
+      "author_handle": "YinWynne",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2126511146735902721/RoCH6yyd_normal.jpg",
+      "author_followers": 1364,
+      "author_following": 764,
+      "author_bio": "美股，半导体，目标成立一家 AI 公司\n985 本硕，AI INFRA 从业者",
+      "author_location": "California, USA",
+      "author_joined_at": "2021-12-15T14:07:26Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1
+      }
+    }
+  ]
+}

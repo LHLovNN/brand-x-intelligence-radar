@@ -1,0 +1,204 @@
+{
+  "conversation_id": "2128314832781025576",
+  "anchor_post_id": "2128314832781025576",
+  "summary_zh": "对话从AI做PPT模板味、整页生图不可编辑的痛点展开，收录帖以本地实测介绍 Oil Slide：可把生图设计稿还原为可编辑HTML/PPTX，并提到开源、网页版和新号积分。作者随后补充环境依赖、核验盲区、4积分/张等限制；评论有人问中文字体错位，也有人认同痛点想试。详实测试增强真实性，情绪偏正面但带谨慎，传播价值集中在开发者/内容创作者圈层。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2128314832781025576",
+      "url": "https://x.com/achromaticqod6/status/2128314832781025576",
+      "created_at": "2026-12-03T02:26:12Z",
+      "text": "让 AI 做 PPT 一直卡在一个死结里：直接写代码排 HTML/PPTX，出来的全是「灰白圆角卡片 + 三列图标」的浓浓模板味；让生图模型整页画设计稿，画面倒是惊艳了，但文字全死在图片里一个字都改不了。\n\n刚在本地全链路实测了 oil-oil 刚开源 6 天的新项目 Oil Slide（https://t.co/BaMbymYHGS，Python + Node，MIT，189 Stars，v0.10.0，和之前的 oil-cover 同作者）：它的解法非常硬核——「先让生图模型像独立设计工作室一样画完整套设计稿，确认方向后，再用本地工程脚本量测像素坐标、拆素材、还原成逐字可编辑的 HTML 和原生 .pptx」。\n\n1️⃣ 直接看本机实测跑通的「三阶段真实案例」（图 1）：\n· 阶段一（AI 整页设计稿）：按它内置的 6 段正向 Brief + 设计基线生成 16:9 冷白编辑插画封面 s1.png\n· 阶段二（像素量测 → 可编辑 HTML 还原）：本地 measure_slide_layout.py 仅用 38.7 ms 就量出底色 #F4F9FB、主色 #2A6EF4、分栏坐标 split_x=1100 与估算标题字高 116 px；经 crop_asset.py 裁出插画、deck_shell.py 组装出 53 KB 零构建单文件 HTML，verify_deck.py 1.91 秒跑完并排核验，实测画面与原设计稿高度贴合（diff >12 仅 11.62%）\n· 阶段三（编译 100% 原生可编辑 .pptx）：html_to_pptx.py 仅用 1.23 秒编出 90 KB 的 deck.pptx；再用 extract_pptx.py 和 XML 反解验证，确认里面是 11 个原生可编辑文本框 <p:sp> + 1 张独立插图 <p:pic>，每个中英文字都能在 PowerPoint/Keynote 里直接选中修改，绝不是整页贴图\n\n2️⃣ 仓库里最值钱的不是壳子，而是 68 KB 设计方法论 + 600 KB 级本地还原工程：\n· 用 75 张图对照实验磨出的设计规范：内置 11 套具名流派（UPA 现代主义卡通、蓝晒、银盐黑白、双色调网点、日系赛璐璐等）+ 明确「显土清单」禁用毛毡小人与紫蓝赛博光球；封面定稿后作为母图并行派生后续页、按页换镜头，不链式接力防止画风漂移；还定了「代码测试」——5 分钟能用纯 CSS 排出来的空白文字页直接判不合格\n· 四路素材路由 + 0.5 pt/px 原生编译：满版氛围底图锁成原生 <p:bg>、角色物件走 asset_sheet.py 重绘透明图、照片截图走 crop_asset.py（带 --matte-bg 防 Keynote 阴影色边）、文字与图表原生 DOM 重建，甚至支持 HTML FLIP 与 PowerPoint 一镜到底（Morph）双端动效\n· 自带单测、工作区 MCP 与 3:4 小红书模式：实测隔离环境 95/95 项单测全绿通过；零依赖 Node 脚本 oiloil-connect.mjs 实测 --mcp-stdio 握手即通（5 个工作区文件工具），且直接拦截了对 .env 与 .git 的读取；做 3:4 小红书图文还支持一键走「只要图片」导出 dist/images.zip\n\n使用前：AI 写代码排出的 PPT 像千篇一律的企业模板；AI 画出来的精美图片又改不了字、没法上会汇报。\n使用后：先画整套高审美母图定风格，再 1 秒还原成能改字的网页幻灯片和原生 .pptx，同时兼容 3:4 小红书图文直出。\n\n做产品发布会、读书分享、教学课件、旧 PPT 翻新或小红书图文的开发者和博主，非常值得拉下来细看（不想折腾环境也可以直接试网页版 https://t.co/rFQ3DzZDEz，新号送 100 积分）。\n\n仓库：https://t.co/BaMbymYHGS",
+      "original_text": "让 AI 做 PPT 一直卡在一个死结里：直接写代码排 HTML/PPTX，出来的全是「灰白圆角卡片 + 三列图标」的浓浓模板味；让生图模型整页画设计稿，画面倒是惊艳了，但文字全死在图片里一个字都改不了。\n\n刚在本地全链路实测了 oil-oil 刚开源 6 天的新项目 Oil Slide（https://t.co/BaMbymYHGS，Python + Node，MIT，189 Stars，v0.10.0，和之前的 oil-cover 同作者）：它的解法非常硬核——「先让生图模型像独立设计工作室一样画完整套设计稿，确认方向后，再用本地工程脚本量测像素坐标、拆素材、还原成逐字可编辑的 HTML 和原生 .pptx」。\n\n1️⃣ 直接看本机实测跑通的「三阶段真实案例」（图 1）：\n· 阶段一（AI 整页设计稿）：按它内置的 6 段正向 Brief + 设计基线生成 16:9 冷白编辑插画封面 s1.png\n· 阶段二（像素量测 → 可编辑 HTML 还原）：本地 measure_slide_layout.py 仅用 38.7 ms 就量出底色 #F4F9FB、主色 #2A6EF4、分栏坐标 split_x=1100 与估算标题字高 116 px；经 crop_asset.py 裁出插画、deck_shell.py 组装出 53 KB 零构建单文件 HTML，verify_deck.py 1.91 秒跑完并排核验，实测画面与原设计稿高度贴合（diff >12 仅 11.62%）\n· 阶段三（编译 100% 原生可编辑 .pptx）：html_to_pptx.py 仅用 1.23 秒编出 90 KB 的 deck.pptx；再用 extract_pptx.py 和 XML 反解验证，确认里面是 11 个原生可编辑文本框 <p:sp> + 1 张独立插图 <p:pic>，每个中英文字都能在 PowerPoint/Keynote 里直接选中修改，绝不是整页贴图\n\n2️⃣ 仓库里最值钱的不是壳子，而是 68 KB 设计方法论 + 600 KB 级本地还原工程：\n· 用 75 张图对照实验磨出的设计规范：内置 11 套具名流派（UPA 现代主义卡通、蓝晒、银盐黑白、双色调网点、日系赛璐璐等）+ 明确「显土清单」禁用毛毡小人与紫蓝赛博光球；封面定稿后作为母图并行派生后续页、按页换镜头，不链式接力防止画风漂移；还定了「代码测试」——5 分钟能用纯 CSS 排出来的空白文字页直接判不合格\n· 四路素材路由 + 0.5 pt/px 原生编译：满版氛围底图锁成原生 <p:bg>、角色物件走 asset_sheet.py 重绘透明图、照片截图走 crop_asset.py（带 --matte-bg 防 Keynote 阴影色边）、文字与图表原生 DOM 重建，甚至支持 HTML FLIP 与 PowerPoint 一镜到底（Morph）双端动效\n· 自带单测、工作区 MCP 与 3:4 小红书模式：实测隔离环境 95/95 项单测全绿通过；零依赖 Node 脚本 oiloil-connect.mjs 实测 --mcp-stdio 握手即通（5 个工作区文件工具），且直接拦截了对 .env 与 .git 的读取；做 3:4 小红书图文还支持一键走「只要图片」导出 dist/images.zip\n\n使用前：AI 写代码排出的 PPT 像千篇一律的企业模板；AI 画出来的精美图片又改不了字、没法上会汇报。\n使用后：先画整套高审美母图定风格，再 1 秒还原成能改字的网页幻灯片和原生 .pptx，同时兼容 3:4 小红书图文直出。\n\n做产品发布会、读书分享、教学课件、旧 PPT 翻新或小红书图文的开发者和博主，非常值得拉下来细看（不想折腾环境也可以直接试网页版 https://t.co/rFQ3DzZDEz，新号送 100 积分）。\n\n仓库：https://t.co/BaMbymYHGS",
+      "translation_zh": "让 AI 做 PPT 一直卡在一个死结里：直接写代码排 HTML/PPTX，出来的全是「灰白圆角卡片 + 三列图标」的浓浓模板味；让生图模型整页画设计稿，画面倒是惊艳了，但文字全死在图片里一个字都改不了。\n\n刚在本地全链路实测了 oil-oil 刚开源 6 天的新项目 Oil Slide（https://t.co/BaMbymYHGS，Python + Node，MIT，189 Stars，v0.10.0，和之前的 oil-cover 同作者）：它的解法非常硬核——「先让生图模型像独立设计工作室一样画完整套设计稿，确认方向后，再用本地工程脚本量测像素坐标、拆素材、还原成逐字可编辑的 HTML 和原生 .pptx」。\n\n1️⃣ 直接看本机实测跑通的「三阶段真实案例」（图 1）：\n· 阶段一（AI 整页设计稿）：按它内置的 6 段正向 Brief + 设计基线生成 16:9 冷白编辑插画封面 s1.png\n· 阶段二（像素量测 → 可编辑 HTML 还原）：本地 measure_slide_layout.py 仅用 38.7 ms 就量出底色 #F4F9FB、主色 #2A6EF4、分栏坐标 split_x=1100 与估算标题字高 116 px；经 crop_asset.py 裁出插画、deck_shell.py 组装出 53 KB 零构建单文件 HTML，verify_deck.py 1.91 秒跑完并排核验，实测画面与原设计稿高度贴合（diff >12 仅 11.62%）\n· 阶段三（编译 100% 原生可编辑 .pptx）：html_to_pptx.py 仅用 1.23 秒编出 90 KB 的 deck.pptx；再用 extract_pptx.py 和 XML 反解验证，确认里面是 11 个原生可编辑文本框 <p:sp> + 1 张独立插图 <p:pic>，每个中英文字都能在 PowerPoint/Keynote 里直接选中修改，绝不是整页贴图\n\n2️⃣ 仓库里最值钱的不是壳子，而是 68 KB 设计方法论 + 600 KB 级本地还原工程：\n· 用 75 张图对照实验磨出的设计规范：内置 11 套具名流派（UPA 现代主义卡通、蓝晒、银盐黑白、双色调网点、日系赛璐璐等）+ 明确「显土清单」禁用毛毡小人与紫蓝赛博光球；封面定稿后作为母图并行派生后续页、按页换镜头，不链式接力防止画风漂移；还定了「代码测试」——5 分钟能用纯 CSS 排出来的空白文字页直接判不合格\n· 四路素材路由 + 0.5 pt/px 原生编译：满版氛围底图锁成原生 <p:bg>、角色物件走 asset_sheet.py 重绘透明图、照片截图走 crop_asset.py（带 --matte-bg 防 Keynote 阴影色边）、文字与图表原生 DOM 重建，甚至支持 HTML FLIP 与 PowerPoint 一镜到底（Morph）双端动效\n· 自带单测、工作区 MCP 与 3:4 小红书模式：实测隔离环境 95/95 项单测全绿通过；零依赖 Node 脚本 oiloil-connect.mjs 实测 --mcp-stdio 握手即通（5 个工作区文件工具），且直接拦截了对 .env 与 .git 的读取；做 3:4 小红书图文还支持一键走「只要图片」导出 dist/images.zip\n\n使用前：AI 写代码排出的 PPT 像千篇一律的企业模板；AI 画出来的精美图片又改不了字、没法上会汇报。\n使用后：先画整套高审美母图定风格，再 1 秒还原成能改字的网页幻灯片和原生 .pptx，同时兼容 3:4 小红书图文直出。\n\n做产品发布会、读书分享、教学课件、旧 PPT 翻新或小红书图文的开发者和博主，非常值得拉下来细看（不想折腾环境也可以直接试网页版 https://t.co/rFQ3DzZDEz，新号送 100 积分）。\n\n仓库：https://t.co/BaMbymYHGS",
+      "translation_status": "source_chinese",
+      "author_name": "symphonyice",
+      "author_handle": "achromaticqod6",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2124400685194387456/Cj8VgfLS_normal.jpg",
+      "author_followers": 1391,
+      "author_following": 1066,
+      "author_bio": "独立开发者 ice｜专注拆解 AI 小产品、出海 SEO 与独立站增长数据。\n写真实经历，聊技术选型，每晚 10 点准时睡觉。",
+      "author_location": null,
+      "author_joined_at": "2026-11-14T08:46:40Z",
+      "author_verified": false,
+      "links": [
+        "http://github.com/oil-oil/oil-slide",
+        "http://slide.oiloil.org",
+        "http://github.com/oil-oil/oil-slide"
+      ],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYlLBuHb0AAM5sB.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HYlLBuHb0AAM5sB.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HYlLBuHb0AAM5sB.jpg",
+          "expanded_url": "https://x.com/achromaticqod6/status/2128314832781025576/photo/1"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYlLCVWbMAA5t1j.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HYlLCVWbMAA5t1j.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HYlLCVWbMAA5t1j.jpg",
+          "expanded_url": "https://x.com/achromaticqod6/status/2128314832781025576/photo/2"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYlLDG-bkAAUhb1.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HYlLDG-bkAAUhb1.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HYlLDG-bkAAUhb1.jpg",
+          "expanded_url": "https://x.com/achromaticqod6/status/2128314832781025576/photo/3"
+        }
+      ],
+      "metrics": {
+        "likes": 6,
+        "reposts": 0,
+        "replies": 7,
+        "quotes": 0,
+        "bookmarks": 3,
+        "views": 290
+      }
+    },
+    {
+      "post_id": "2128314889563512947",
+      "url": "https://x.com/achromaticqod6/status/2128314889563512947",
+      "created_at": "2026-12-03T02:26:26Z",
+      "text": "本地跑完 95 个单测、MCP 握手和一页完整「设计图 → HTML → 原生 PPTX」闭环，补充 4 个实测避坑细节：\n1. 还原链环境依赖不轻：光出 Stage 1 设计图不挑环境，但只要进 Stage 2 还原 HTML 和编译 .pptx，必须装 Python 3.10+、Pillow、python-pptx 和 playwright（好在 verify_deck 和 html_to_pptx 会自动复用本机 Chrome，不用另下 Chromium）；如果想让脚本自动渲染 PPTX 做终审对比图，还需 LibreOffice 或 macOS Keynote + pdftoppm；\n2. verify_deck.py 自动核验不能完全替代人眼看图：我第一版故意把大标题字号写偏大，导致「PPT」折到第三行直接压住了副标题，但 verify_deck.py --skip-pptx 依然返回 verification_ok: true（它主抓背景偏色、标题缩水、卡片溢出、高开销 SVG 滤镜和残字，对两个裸定位兄弟文本块重叠并未拦截），必须自己扫一眼它生成的 compare-ref-vs-html.png；\n3. 官方生图工具走积分制：内置 oiloil-image.mjs 按 4 积分/张扣费（新号送 100 积分，与 https://t.co/rFQ3DzZDEz 共用）；也支持 pref set host 切宿主 Agent 自带生图免耗积分，但各家参考图一致性参差不齐；\n4. 整套流程步骤多、偏精修路线：如果只是做 3:4 小红书图文卡片，直接选它的「只要图片」导出 dist/images.zip 最省 Token 和时间，没必要强转可编辑 PPTX。",
+      "original_text": "本地跑完 95 个单测、MCP 握手和一页完整「设计图 → HTML → 原生 PPTX」闭环，补充 4 个实测避坑细节：\n1. 还原链环境依赖不轻：光出 Stage 1 设计图不挑环境，但只要进 Stage 2 还原 HTML 和编译 .pptx，必须装 Python 3.10+、Pillow、python-pptx 和 playwright（好在 verify_deck 和 html_to_pptx 会自动复用本机 Chrome，不用另下 Chromium）；如果想让脚本自动渲染 PPTX 做终审对比图，还需 LibreOffice 或 macOS Keynote + pdftoppm；\n2. verify_deck.py 自动核验不能完全替代人眼看图：我第一版故意把大标题字号写偏大，导致「PPT」折到第三行直接压住了副标题，但 verify_deck.py --skip-pptx 依然返回 verification_ok: true（它主抓背景偏色、标题缩水、卡片溢出、高开销 SVG 滤镜和残字，对两个裸定位兄弟文本块重叠并未拦截），必须自己扫一眼它生成的 compare-ref-vs-html.png；\n3. 官方生图工具走积分制：内置 oiloil-image.mjs 按 4 积分/张扣费（新号送 100 积分，与 https://t.co/rFQ3DzZDEz 共用）；也支持 pref set host 切宿主 Agent 自带生图免耗积分，但各家参考图一致性参差不齐；\n4. 整套流程步骤多、偏精修路线：如果只是做 3:4 小红书图文卡片，直接选它的「只要图片」导出 dist/images.zip 最省 Token 和时间，没必要强转可编辑 PPTX。",
+      "translation_zh": "本地跑完 95 个单测、MCP 握手和一页完整「设计图 → HTML → 原生 PPTX」闭环，补充 4 个实测避坑细节：\n1. 还原链环境依赖不轻：光出 Stage 1 设计图不挑环境，但只要进 Stage 2 还原 HTML 和编译 .pptx，必须装 Python 3.10+、Pillow、python-pptx 和 playwright（好在 verify_deck 和 html_to_pptx 会自动复用本机 Chrome，不用另下 Chromium）；如果想让脚本自动渲染 PPTX 做终审对比图，还需 LibreOffice 或 macOS Keynote + pdftoppm；\n2. verify_deck.py 自动核验不能完全替代人眼看图：我第一版故意把大标题字号写偏大，导致「PPT」折到第三行直接压住了副标题，但 verify_deck.py --skip-pptx 依然返回 verification_ok: true（它主抓背景偏色、标题缩水、卡片溢出、高开销 SVG 滤镜和残字，对两个裸定位兄弟文本块重叠并未拦截），必须自己扫一眼它生成的 compare-ref-vs-html.png；\n3. 官方生图工具走积分制：内置 oiloil-image.mjs 按 4 积分/张扣费（新号送 100 积分，与 https://t.co/rFQ3DzZDEz 共用）；也支持 pref set host 切宿主 Agent 自带生图免耗积分，但各家参考图一致性参差不齐；\n4. 整套流程步骤多、偏精修路线：如果只是做 3:4 小红书图文卡片，直接选它的「只要图片」导出 dist/images.zip 最省 Token 和时间，没必要强转可编辑 PPTX。",
+      "translation_status": "source_chinese",
+      "author_name": "symphonyice",
+      "author_handle": "achromaticqod6",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2124400685194387456/Cj8VgfLS_normal.jpg",
+      "author_followers": 1391,
+      "author_following": 1066,
+      "author_bio": "独立开发者 ice｜专注拆解 AI 小产品、出海 SEO 与独立站增长数据。\n写真实经历，聊技术选型，每晚 10 点准时睡觉。",
+      "author_location": null,
+      "author_joined_at": "2026-11-14T08:46:40Z",
+      "author_verified": false,
+      "links": [
+        "http://slide.oiloil.org"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 64
+      }
+    },
+    {
+      "post_id": "2128316692686360866",
+      "url": "https://x.com/xoyif63862452/status/2128316692686360866",
+      "created_at": "2026-12-03T02:33:36Z",
+      "text": "@achromaticqod6 中文生图转 pptx 字体会错位不",
+      "original_text": "@achromaticqod6 中文生图转 pptx 字体会错位不",
+      "translation_zh": "@achromaticqod6 中文生图转 pptx 字体会错位不",
+      "translation_status": "source_chinese",
+      "author_name": "北衡｜AI 工具实操",
+      "author_handle": "xoyif63862452",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2098233095124324352/TUqjx_gS_normal.jpg",
+      "author_followers": 10083,
+      "author_following": 9381,
+      "author_bio": "每天 1 个能直接上手的 AI 用法｜亲测步骤 · 可复制提示词 · 开源精选 · 省钱账｜写给想用 AI 少干活的人",
+      "author_location": null,
+      "author_joined_at": "2017-06-16T17:55:41Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 16
+      }
+    },
+    {
+      "post_id": "2128317453138907177",
+      "url": "https://x.com/OharaNiko/status/2128317453138907177",
+      "created_at": "2026-12-03T02:36:37Z",
+      "text": "@achromaticqod6 灰白圆角卡片三列图标看吐了吧🫠",
+      "original_text": "@achromaticqod6 灰白圆角卡片三列图标看吐了吧🫠",
+      "translation_zh": "@achromaticqod6 灰白圆角卡片三列图标看吐了吧🫠",
+      "translation_status": "source_chinese",
+      "author_name": "Ohara Niko",
+      "author_handle": "OharaNiko",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2013974815724761088/6gmh_cAN_normal.jpg",
+      "author_followers": 7857,
+      "author_following": 7478,
+      "author_bio": "04法科商科在读｜ロースクール受験準備中\nAI｜美股｜Web3｜自媒体｜润学｜创业｜健身\nCN/JP/EN\n分享一些经验心得\n有关必回！！！",
+      "author_location": null,
+      "author_joined_at": "2018-03-04T10:58:51Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 16
+      }
+    },
+    {
+      "post_id": "2128320193101512724",
+      "url": "https://x.com/TokenSci/status/2128320193101512724",
+      "created_at": "2026-12-03T02:47:30Z",
+      "text": "@achromaticqod6 灰白圓角卡片那個模板味太真實了，一眼就看出來是AI排的。生圖那條路文字改不了確實是死結，這個開源項目能拆開文字層就有意思了，去試試看",
+      "original_text": "@achromaticqod6 灰白圓角卡片那個模板味太真實了，一眼就看出來是AI排的。生圖那條路文字改不了確實是死結，這個開源項目能拆開文字層就有意思了，去試試看",
+      "translation_zh": "@achromaticqod6 灰白圓角卡片那個模板味太真實了，一眼就看出來是AI排的。生圖那條路文字改不了確實是死結，這個開源項目能拆開文字層就有意思了，去試試看",
+      "translation_status": "source_chinese",
+      "author_name": "TokenSci 克馬",
+      "author_handle": "TokenSci",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1839140238301581312/V10vR1AM_normal.jpg",
+      "author_followers": 411,
+      "author_following": 421,
+      "author_bio": "🌐 TokenSci | 探索區塊鏈與科學的交匯點。 🔍 對加密創新和去中心化技術充滿熱情。",
+      "author_location": "Hongkong",
+      "author_joined_at": "2022-11-01T02:25:48Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 17
+      }
+    },
+    {
+      "post_id": "2128389440896639035",
+      "url": "https://x.com/Fine221562/status/2128389440896639035",
+      "created_at": "2026-12-03T07:22:40Z",
+      "text": "@achromaticqod6 真的很遺憾。社會已經發明了這麽先進的東西。我還是用不好。",
+      "original_text": "@achromaticqod6 真的很遺憾。社會已經發明了這麽先進的東西。我還是用不好。",
+      "translation_zh": "@achromaticqod6 真的很遺憾。社會已經發明了這麽先進的東西。我還是用不好。",
+      "translation_status": "source_chinese",
+      "author_name": "Furando",
+      "author_handle": "Fine221562",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2122461225640452096/Z4lyMjvd_normal.jpg",
+      "author_followers": 7275,
+      "author_following": 6839,
+      "author_bio": "哲學、信仰問道者，\n商業、金融實踐者，\n詩詞、散文愛好者，\n在不确定的环境里，追逐未知、尋求混沌、發現規律。",
+      "author_location": "🌏",
+      "author_joined_at": "2026-05-20T10:28:41Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 25
+      }
+    }
+  ]
+}
