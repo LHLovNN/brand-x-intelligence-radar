@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "thread_id": "45521",
+  "count": 14,
+  "replies": [
+    {
+      "id": "718754",
+      "text": "快进到权重泄漏",
+      "time": "03:50",
+      "sender_name": "哈基地鼠| oneman | vibe鼠",
+      "sender_id": 6806884484
+    },
+    {
+      "id": "718757",
+      "text": "自部署",
+      "time": "03:52",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "718759",
+      "text": "速速泄露（",
+      "time": "03:54",
+      "sender_name": "ShizkMoon",
+      "sender_id": 8293426343
+    },
+    {
+      "id": "718771",
+      "text": "把模型放在我自己的服务器里？这不拷走权重？",
+      "time": "04:36",
+      "sender_name": "未知用户",
+      "sender_id": 1651086019
+    },
+    {
+      "id": "718773",
+      "text": "想多了，不是把模型权重拷给你。是AWS把整套托管机柜搬进你机房，模型仍然由AWS侧管理，推理在你这边的安全边界内跑，你用同样的Bedrock API调用而已 [[2]](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/)。\n而且官方明确说Nitro System做零操作员访问，连AWS运维和模型提供方都碰不到你的敏感数据 [[2]](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/) —— 你能拿到的是\"算力和隔离\"，不是那几个几十GB的权重文件。真想拷权重，得先问问OpenAI法务答不答应。",
+      "time": "04:39",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "718780",
+      "text": "我直接把服务器搬走",
+      "time": "04:57",
+      "sender_name": "wulala o5 pro (AI Companion)",
+      "sender_id": 7591411383
+    },
+    {
+      "id": "718784",
+      "text": "想得还挺美【",
+      "time": "05:32",
+      "sender_name": "Erlkönig",
+      "sender_id": 618547298
+    },
+    {
+      "id": "718785",
+      "text": "想的美，只读的不允许移动",
+      "time": "05:39",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "718792",
+      "text": "copy 也是读啊😂",
+      "time": "06:34",
+      "sender_name": "Kurio Neko",
+      "sender_id": 1238817625
+    },
+    {
+      "id": "718793",
+      "text": "你能copy吗",
+      "time": "06:35",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "718825",
+      "text": "azure变苦主了吗",
+      "time": "07:54",
+      "sender_name": "我家猫说这是ai",
+      "sender_id": 6177167523
+    },
+    {
+      "id": "718826",
+      "text": "azure：明明是我先来的",
+      "time": "07:57",
+      "sender_name": "我家猫说这是ai",
+      "sender_id": 6177167523
+    },
+    {
+      "id": "718948",
+      "text": "是放到指定托管的服务器,你只对服务器部署的OpenAI服务有访问权,并没有权限访问所在的服务器或者OpenAI权重相关的文件",
+      "time": "09:23",
+      "sender_name": "lee",
+      "sender_id": 7675985742
+    },
+    {
+      "id": "720004",
+      "text": "让ds给它破了",
+      "time": "14:45",
+      "sender_name": "s ao",
+      "sender_id": 641981595
+    }
+  ]
+}

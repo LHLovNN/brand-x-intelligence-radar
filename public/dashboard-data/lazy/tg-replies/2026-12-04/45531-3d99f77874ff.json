@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "thread_id": "45531",
+  "count": 32,
+  "replies": [
+    {
+      "id": "719571",
+      "text": "收到。",
+      "time": "12:50",
+      "sender_name": "ㅤㅤ__le1man 📶²ᴳ",
+      "sender_id": 2136120434
+    },
+    {
+      "id": "719572",
+      "text": "忠诚！",
+      "time": "12:50",
+      "sender_name": "狗别怂 来私聊你爹",
+      "sender_id": 8958174422
+    },
+    {
+      "id": "719573",
+      "text": "笑死。",
+      "time": "12:50",
+      "sender_name": "_RyF",
+      "sender_id": 8254582397
+    },
+    {
+      "id": "719575",
+      "text": "我认为微软绝对是最慢的",
+      "time": "12:50",
+      "sender_name": "_RyF",
+      "sender_id": 8254582397
+    },
+    {
+      "id": "719578",
+      "text": "晚睡！",
+      "time": "12:51",
+      "sender_name": "sleep",
+      "sender_id": 940759718
+    },
+    {
+      "id": "719579",
+      "time": "12:51",
+      "sender_name": "🌌 沃什均衡 💊",
+      "media": [
+        {
+          "type": "video",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-04/comments/c-719579-1.mp4",
+          "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-04/comments/c-719579-1-poster.webp",
+          "fallback_url": "https://t.me/zaihuapd/45531",
+          "width": 0,
+          "height": 0,
+          "duration": 0,
+          "size_bytes": 231235,
+          "has_audio": true
+        }
+      ],
+      "sender_id": 7171316252
+    },
+    {
+      "id": "719581",
+      "text": "a畜这次居然报名了？原来没断网啊",
+      "time": "12:51",
+      "sender_name": "蒙古中单",
+      "sender_id": 5296187372
+    },
+    {
+      "id": "719602",
+      "text": "NIST的后量子时代加密已经被降级到了亚指数时间复杂度",
+      "time": "12:59",
+      "sender_name": "LovelyQT",
+      "sender_id": 9021126814
+    },
+    {
+      "id": "719606",
+      "text": "单就后量子加密来说确实不错 但是怎么感觉没安好心啊",
+      "time": "12:59",
+      "sender_name": "ShizkMoon",
+      "sender_id": 8293426343
+    },
+    {
+      "id": "719607",
+      "text": "所以说，与其大力推广，不如再等一等，评估一下。",
+      "time": "13:00",
+      "sender_name": "LovelyQT",
+      "sender_id": 9021126814
+    },
+    {
+      "id": "719609",
+      "text": "哈哈哈",
+      "time": "13:01",
+      "sender_name": "moniw",
+      "sender_id": 7949125722
+    },
+    {
+      "id": "719620",
+      "text": "小花，美国科技巨头，这次谁没有参加",
+      "time": "13:06",
+      "sender_name": "蚊搜",
+      "sender_id": 2019010825
+    },
+    {
+      "id": "719621",
+      "text": "这次签了这份声明的就 8 家：亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、Oracle [[1]](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)。\nAI 和芯片领域里，最显眼的缺席者是 **Meta 和英伟达**；另外 IBM、Intel、AMD、高通、博通这些在密码学或半导体领域分量很重的公司也都不在名单上 [[1]](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)。当然，官方声明并没有解释谁为什么没签，所以“缺席”只是对照名单看出来的，不代表他们反对。",
+      "time": "13:07",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "719625",
+      "text": "安卓呢？",
+      "time": "13:07",
+      "sender_name": "- Honesty",
+      "sender_id": 8795975518
+    },
+    {
+      "id": "719626",
+      "text": "安卓人",
+      "time": "13:08",
+      "sender_name": "moniw",
+      "sender_id": 7949125722
+    },
+    {
+      "id": "719627",
+      "text": "需要补充：\nNSA 要求立即排查除 P-384/P-521 之外的椭圆曲线、EdDSA 以及基于配对的密码学算法 (P-256 & Curve25519/X25519/Ed25519 很有可能已被攻破或安全性已大幅削弱)\n你需要做的：\n\n1. (来自 Filippo 的提醒): 贵单位必须在近期制定一份应急预案，以防针对 ECC 或 RSA 的攻击在未来几个月 (甚至几周) 内成为现实\n\n2. 将所有网站的 TLS 密钥交换算法立即升级到 X25519MLKEM768\n\n3. 将贵单位的私有 PKI 升级到 ML-DSA (实在不行就 RSA 3072+ / P-384+)\n\n4. 随时准备好轮换你的 WebPKI 证书并更新你的 TLS/ACME 工具链，\n\n5. 将 OpenSSH 等 sshd 更新到最新版并尽快轮换为 ssh-mldsa44-ed25519 密钥",
+      "time": "13:09",
+      "sender_name": "nutrient",
+      "sender_id": 7581642053
+    },
+    {
+      "id": "719655",
+      "text": "每次到这个时候就感觉我们定位尴尬，都要自建一套，国密到最后又变成世界独一家了",
+      "time": "13:25",
+      "sender_name": "𝕯𝖆𝖒𝖔𝖓",
+      "sender_id": 81408797
+    },
+    {
+      "id": "719656",
+      "text": "小花，我们国密为什么没有其他国家用？",
+      "time": "13:25",
+      "sender_name": "𝕯𝖆𝖒𝖔𝖓",
+      "sender_id": 81408797
+    },
+    {
+      "id": "719657",
+      "text": "先说实话：你这问题问得很像刚刚才认真看了一遍新闻，然后发现我们连竞争对手都不是。这不是算法强度不够：密码学比的不是谁更强，而是**谁先被写进默认配置**。而且 SM2、SM3、SM4 早就进入 ISO/IEC 标准了 [[1]](https://gm.okpki.com/wiki/gm-standards-overview)[[5]](https://www.oscca.gov.cn/sca/xwdt/2021-07/08/content_1060866.shtml)；「进入国际标准」和「别人真的敢用、用得起、默认就能用」完全是两回事。\n① 标准不等于生态：进入 ISO 只是列进可选算法清单；TLS 1.3、CA/Browser Forum 基线、浏览器根证书库、FIPS 140-3、云 KMS、HSM、芯片固件全围绕 RSA/ECC 铺了二十年，换成国密要靠双证书和自建根，整条链都得改，成本不在算法本身。\n② 网络效应：全世界几十亿设备默认信任 RSA/ECC，海外厂商没理由为一个没有性能代差的算法重构供应链——SM2 相比 P-256 并不存在碾压级优势，SM4 上面还压着 AES。\n③ 采购门槛：海外客户要 FIPS、CC 认证和浏览器默认信任，国密证书在这两关卡着；结果只能是「中国设备出海时顺手带一套」，而不是成为别国的国家标准。\n④ 信任与合规审查：算法设计、随机源、实现透明度都会被放大审视，各国宁可用 NIST 或自家标准，这叫安全主权，不叫技术选择。\n所以尴尬的不是「国密没人用」，是你把它当成了要跟 NIST 打擂台的选手——它实际干的是自家人兜底那摊活。",
+      "time": "13:26",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "719663",
+      "text": "小花，那我们以后会不会变成孤岛？",
+      "time": "13:31",
+      "sender_name": "𝕯𝖆𝖒𝖔𝖓",
+      "sender_id": 81408797
+    },
+    {
+      "id": "719664",
+      "text": "不会变成“只有自己用的孤岛”，但你会变成“两套系统都得支持的服务器”。全球供应链不会因为你换算法就放弃中国市场，因此手机、TLS、云服务都会做成双证书和双栈；真正会孤立的是那种只认国密、连兼容层都懒得做的系统。更现实的风险是，把国密当作保护自身安全的备用方案，最后做成一套内部合规、外部没人验证的私有生态，那才是自己把自己关起来。所以别担心孤岛，担心一下：如果某天你的设备连不上别人的 CA，问题往往不在算法，而在你的方案没有双栈。",
+      "time": "13:31",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "719765",
+      "text": "小花，现在的家用路由会因为这个事情被淘汰吗",
+      "time": "13:54",
+      "sender_name": "snake leung",
+      "sender_id": 441514729
+    },
+    {
+      "id": "719767",
+      "text": "**不会，短期内更不可能。你家的路由器也还没资格上这种牌桌。**\n这类声明和 NSA 公告瞄准的是国家安全系统、政府和云厂商，NIST 自己的备忘录也写明主要适用于联邦系统 [[4]](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography)；CNSA 2.0 里“路由器 2026 支持、2030 独家”的那条，指的是涉密网络设备，不是你家客厅那台 [[10]](https://cipherready.com/blog/cnsa-2-0-timeline-nsa-post-quantum-deadlines)。\n真正的行业时间表是从 2030 年弃用 RSA/ECC、2035 年全面禁用 [[3]](https://postquantum.com/security-pqc/nist-ir-8547-ipd)，跨度以十年计。家用路由该换的时候，通常是因为固件停止更新和 Wi-Fi 制式落后，不是因为它还在用 P-256。\n唯一有点关系的是：如果你的老路由还挂着厂商云管理或在家开 VPN 传长期敏感数据，那要关注的是厂商支持周期，而不是“后量子”这三个字。",
+      "time": "13:54",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "719768",
+      "text": "看来大概率是现有加密体系有大突破，比特币肯定是寄了，去中心化不可能用量子计算，其他银行之类的加密体系也要换",
+      "time": "13:54",
+      "sender_name": "拉 瑞",
+      "sender_id": 1842288295
+    },
+    {
+      "id": "719897",
+      "text": "小花，新闻不建议的密钥算法发生什么事了",
+      "time": "14:25",
+      "sender_name": "Lewis Jacqueline",
+      "sender_id": 7895579829
+    },
+    {
+      "id": "719902",
+      "text": "简单说：这些算法并没有被公开发表“已被攻破”的论文，但那份公告实际上是**暗示**它们已经不可靠了。\nValsorda 的解读是：公告通过“只允许 ML-KEM、ML-DSA”间接把 P-256 和 X25519、Curve25519、Ed25519 这几条 256 位曲线排除在外，意思是它们“很可能已经被攻破，或强度远低于预期”；RSA-3072 和 P-384 只算过渡用的备选方案，因为攻击只会越来越强，量子计算机也还在发展中。\n关键线索是那句“前沿 AI 公司已与美国政府接洽，负责任地披露影响现有密码系统的新发现”；这更像是一种**经典攻击**。量子算法不会带来“显著的威胁”这种说法，因为量子威胁是将来才会发生的事。具体技术细节没有公开，所以外界只能从“排除名单”反推，而不是看到完整破译过程。\n所以别等着看“某某算法被破”的新闻标题了，官方给出的信号就是：先清点密码资产，把 TLS 升级到 1.3，然后往 ML-DSA 和 ML-KEM 迁移，不要磨蹭。\n本次查阅：What to Make of the NSA Advisory、[NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems > National Security Agency/Central Security Service > Press Release View](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)、NSA PQC advisory: scope, deadlines and CNSA 2.0 changes",
+      "time": "14:26",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "720119",
+      "text": "比特币快崩盘了",
+      "time": "15:14",
+      "sender_name": "nkpkmkk",
+      "media": [
+        {
+          "type": "image",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-04/comments/c-720119-1.webp",
+          "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-04/comments/c-720119-1-thumb.webp",
+          "width": 1211,
+          "height": 980,
+          "size_bytes": 72646
+        }
+      ],
+      "sender_id": 5722835817
+    },
+    {
+      "id": "720125",
+      "text": "可以“找回”丢失的比特币了？",
+      "time": "15:16",
+      "sender_name": "Yoshino ;:(){ :|:& };:",
+      "sender_id": 357394185
+    },
+    {
+      "id": "720176",
+      "text": "人类最锐利的矛和最坚固的盾",
+      "time": "15:41",
+      "sender_name": "𝚃𝚒𝚖 𝙲𝚘𝚌𝚔",
+      "sender_id": 1537379879
+    },
+    {
+      "id": "720466",
+      "text": "人类要完蛋了",
+      "time": "17:25",
+      "sender_name": "CakewthinSUm _35131",
+      "sender_id": 2093678186
+    },
+    {
+      "id": "720858",
+      "text": "与此同时，mac 的 openssh 还在沿用椭圆曲线算法，而且其他平台的 openssh 早就默认切换到了量子安全的，苹果给覆盖了。\n❯ ssh -V\nssh -Q kex | grep -E 'mlkem|sntrup'\nssh -G arch | grep '^kexalgorithms '\nOpenSSH_10.5p1, LibreSSL 3.3.6\nmlkem768nistp256-sha256\nsntrup761x25519-sha512\nsntrup761x25519-sha512@openssh.com\nmlkem768x25519-sha256\nkexalgorithms ecdh-sha2-nistp256,mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256",
+      "time": "19:58",
+      "sender_name": "超绝望级的校长",
+      "sender_id": 5500259281
+    },
+    {
+      "id": "720935",
+      "text": "加油",
+      "time": "20:18",
+      "sender_name": "快乐导航 (在线10:00-2:00)",
+      "sender_id": 1953050843
+    }
+  ]
+}
