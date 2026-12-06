@@ -1,0 +1,122 @@
+{
+  "conversation_id": "2129173689924985140",
+  "anchor_post_id": "2129173689924985140",
+  "summary_zh": "前文介绍开源工具 AutoClip 可把长视频自动剪成多平台短片，对标付费 OpusClip。收录帖将话题落到免费、本地渲染、API/离线方案、桌面版兼容和未签名安装体验。后续评论认可免费和批量出片价值，也补充订阅费对比及安装门槛，有助判断情绪偏正面、传播点集中在省钱与效率。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2129173689924985140",
+      "url": "https://x.com/x_sanjin/status/2129173689924985140",
+      "created_at": "2026-12-05T11:19:00Z",
+      "text": "长视频剪成能发的短片，不用先交一个月订阅费😂\n\n我翻了一下最近很火的 AutoClip，GitHub 已经 2.2 万星，MIT 开源\n\n定位很清楚，对标付费的 OpusClip，把播客、访谈、课程这类长内容，自动切成竖屏短片\n\n字幕、封面和发布文案也能一起出，抖音、小红书、TikTok、Reels、YouTube Shorts、B 站都在适配列表里\n\n剪辑和渲染走本地，素材不用先传到别人服务器\n\n软件本身免费，分析、转写如果走云端，要用自己的 API Key，也能切 Ollama 或 LM Studio 离线跑\n\n桌面包目前是 Windows 和 Apple Silicon 的 Mac，Intel Mac 和 Linux 走 Docker\n\n最新桌面版是 v1.6.8，还带 MCP，能接给 Agent 批量出片\n\n安装包没签名，Mac 第一次打开可能要放行，Windows 也可能弹 SmartScreen\n\n上一波说的是盯更新和多平台分发，这一环更靠前，解决的是长内容怎么先变成能发的短片\n\n仓库在这\nhttps://t.co/I8CP92K02h",
+      "original_text": "长视频剪成能发的短片，不用先交一个月订阅费😂\n\n我翻了一下最近很火的 AutoClip，GitHub 已经 2.2 万星，MIT 开源\n\n定位很清楚，对标付费的 OpusClip，把播客、访谈、课程这类长内容，自动切成竖屏短片\n\n字幕、封面和发布文案也能一起出，抖音、小红书、TikTok、Reels、YouTube Shorts、B 站都在适配列表里\n\n剪辑和渲染走本地，素材不用先传到别人服务器\n\n软件本身免费，分析、转写如果走云端，要用自己的 API Key，也能切 Ollama 或 LM Studio 离线跑\n\n桌面包目前是 Windows 和 Apple Silicon 的 Mac，Intel Mac 和 Linux 走 Docker\n\n最新桌面版是 v1.6.8，还带 MCP，能接给 Agent 批量出片\n\n安装包没签名，Mac 第一次打开可能要放行，Windows 也可能弹 SmartScreen\n\n上一波说的是盯更新和多平台分发，这一环更靠前，解决的是长内容怎么先变成能发的短片\n\n仓库在这\nhttps://t.co/I8CP92K02h",
+      "translation_zh": "长视频剪成能发的短片，不用先交一个月订阅费😂\n\n我翻了一下最近很火的 AutoClip，GitHub 已经 2.2 万星，MIT 开源\n\n定位很清楚，对标付费的 OpusClip，把播客、访谈、课程这类长内容，自动切成竖屏短片\n\n字幕、封面和发布文案也能一起出，抖音、小红书、TikTok、Reels、YouTube Shorts、B 站都在适配列表里\n\n剪辑和渲染走本地，素材不用先传到别人服务器\n\n软件本身免费，分析、转写如果走云端，要用自己的 API Key，也能切 Ollama 或 LM Studio 离线跑\n\n桌面包目前是 Windows 和 Apple Silicon 的 Mac，Intel Mac 和 Linux 走 Docker\n\n最新桌面版是 v1.6.8，还带 MCP，能接给 Agent 批量出片\n\n安装包没签名，Mac 第一次打开可能要放行，Windows 也可能弹 SmartScreen\n\n上一波说的是盯更新和多平台分发，这一环更靠前，解决的是长内容怎么先变成能发的短片\n\n仓库在这\nhttps://t.co/I8CP92K02h",
+      "translation_status": "source_chinese",
+      "author_name": "熊三金Cole",
+      "author_handle": "x_sanjin",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2045645913629274112/R4rdRvwR_normal.jpg",
+      "author_followers": 15410,
+      "author_following": 7460,
+      "author_bio": "Testnetx Founder｜不盲从，不追高，死磕 Web3 早期机遇｜專注分享 #AI  #Web3 #Airdrop 投資機會｜#Binance Author：熊三金cole｜Ambassador：@biyapay @Solana_zh🟣｜WeChat ID：sanjinyhs",
+      "author_location": "创作者必备工具👉",
+      "author_joined_at": "2019-07-21T08:13:31Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/zhouxiaoka/autoclip"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 6,
+        "reposts": 0,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 508
+      }
+    },
+    {
+      "post_id": "2129174206386729159",
+      "url": "https://x.com/BNBMax0g/status/2129174206386729159",
+      "created_at": "2026-12-05T11:21:03Z",
+      "text": "@x_sanjin 本地剪辑渲染加免费这点最打动人，长内容切短片本来就是个体力活，能批量出片还不用先交订阅费，确实香。",
+      "original_text": "@x_sanjin 本地剪辑渲染加免费这点最打动人，长内容切短片本来就是个体力活，能批量出片还不用先交订阅费，确实香。",
+      "translation_zh": "@x_sanjin 本地剪辑渲染加免费这点最打动人，长内容切短片本来就是个体力活，能批量出片还不用先交订阅费，确实香。",
+      "translation_status": "source_chinese",
+      "author_name": "BNBMax 🐬 | 币圈·AI·美股",
+      "author_handle": "BNBMax0g",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2016213490458062848/sSaOAwf__normal.jpg",
+      "author_followers": 8257,
+      "author_following": 6605,
+      "author_bio": "专注 BNB Chain 和加密市场，也聊 AI、美股和科技热点 | 不喊单，只说独立判断 | 每天更新，一起少踩坑",
+      "author_location": null,
+      "author_joined_at": "2023-03-29T06:49:21Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 9
+      }
+    },
+    {
+      "post_id": "2129177347517800716",
+      "url": "https://x.com/George404No/status/2129177347517800716",
+      "created_at": "2026-12-05T11:33:32Z",
+      "text": "@x_sanjin OpusClip的订阅费够我买两杯奶茶了",
+      "original_text": "@x_sanjin OpusClip的订阅费够我买两杯奶茶了",
+      "translation_zh": "@x_sanjin OpusClip的订阅费够我买两杯奶茶了",
+      "translation_status": "source_chinese",
+      "author_name": "乔治",
+      "author_handle": "George404No",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2127422642139566080/quIWMdji_normal.jpg",
+      "author_followers": 19649,
+      "author_following": 7171,
+      "author_bio": "玩玩 AI，测测工具，分享一些有趣的东西",
+      "author_location": null,
+      "author_joined_at": "2026-02-16T10:06:57Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 9
+      }
+    },
+    {
+      "post_id": "2129177572672196842",
+      "url": "https://x.com/jornyc/status/2129177572672196842",
+      "created_at": "2026-12-05T11:34:26Z",
+      "text": "@x_sanjin 带 MCP 能接 Agent 批量出片，这步比免费更关键——切片工具最后拼的是能不能进流水线。就是安装包没签名，Mac 要放行、Windows 弹 SmartScreen，第一批用户得先过这关。",
+      "original_text": "@x_sanjin 带 MCP 能接 Agent 批量出片，这步比免费更关键——切片工具最后拼的是能不能进流水线。就是安装包没签名，Mac 要放行、Windows 弹 SmartScreen，第一批用户得先过这关。",
+      "translation_zh": "@x_sanjin 带 MCP 能接 Agent 批量出片，这步比免费更关键——切片工具最后拼的是能不能进流水线。就是安装包没签名，Mac 要放行、Windows 弹 SmartScreen，第一批用户得先过这关。",
+      "translation_status": "source_chinese",
+      "author_name": "Holden.Chen",
+      "author_handle": "jornyc",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2129291097444896768/H2FYjcYa_normal.jpg",
+      "author_followers": 226,
+      "author_following": 636,
+      "author_bio": "AI 智能体架构师/全球资产配置的数字化玩家/深耕 Apple Silicon 生态下的本地化 LLM 部署 /深度研究多种套利方案",
+      "author_location": null,
+      "author_joined_at": "2019-03-19T10:16:07Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 11
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "conversation_id": "2129195835263263034",
+  "anchor_post_id": "2129195835263263034",
+  "summary_zh": "前文称朋友花200元买到疑似套壳1.47万星开源OpenCreator/KrillinAI的工具，并介绍其免费、Apache2.0、安装与功能状态。收录帖将话题转向开源免费项目被收费转卖、功能交付和价格合理性。后续有人追问数字人/自动剪辑是否可用，也有人称打包收费不违规，争议在把“开发中”当现货卖，有助判断核心是宣传与交付。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2129195835263263034",
+      "url": "https://x.com/x_sanjin/status/2129195835263263034",
+      "created_at": "2026-12-05T12:47:00Z",
+      "text": "有人把 1.47 万星的开源工作台套个壳，当收费工具卖给我朋友200元\n\n一对，底子是 OpenCreator，原名 KrillinAI，Apache 2.0\n\n它真正要做的，是把可视化创作工具、可复用 Skills 和 Agent 放进同一个工作空间\n\n脚本、视频、图像、语音、数字人、翻译和剪辑，都在这里完成\n\n底下跑的是 Codex，桌面端还内置了 Codex CLI，第一次打开能复用你电脑上已有的 ChatGPT 登录态或 API Key\n\n工作台里已经能写脚本、出小红书帖、做视频翻译和配音、生图、出语音\n\n数字人口播和自动剪辑，说明里还标着开发中，别当成已经能直接出数字人或一键切爆款\n\n想装的话，去最新发布页下对应系统的安装包\n\nhttps://t.co/uAMIGx5K7x\n\n目前桌面包有 macOS Apple Silicon、macOS Intel 和 Windows x64，装完直接打开就行，不用另装 Node\n\n第一次启动会拉起本地服务、准备默认项目，并检查本机 Codex 配置\n\n检测到登录态或 API Key 后，点「使用本机 Codex，继续」就能复用\n\n没有的话，在同一页选其他模型服务商，把模型和 Key 配上\n\n配好转写、配音或生图，再进设置里的 AI Services，Edge TTS 这类可以不填 Key\n\n软件本身免费，数据和附件默认留在本机，本地服务只听 127.0.0.1\n\n要从源码跑网页版，才需要 Node 22 和 pnpm，一般用桌面包就够了\n\n仓库\nhttps://t.co/D8Ci3tCuTh\n\n中文说明\nhttps://t.co/TJipGuRTC6",
+      "original_text": "有人把 1.47 万星的开源工作台套个壳，当收费工具卖给我朋友200元\n\n一对，底子是 OpenCreator，原名 KrillinAI，Apache 2.0\n\n它真正要做的，是把可视化创作工具、可复用 Skills 和 Agent 放进同一个工作空间\n\n脚本、视频、图像、语音、数字人、翻译和剪辑，都在这里完成\n\n底下跑的是 Codex，桌面端还内置了 Codex CLI，第一次打开能复用你电脑上已有的 ChatGPT 登录态或 API Key\n\n工作台里已经能写脚本、出小红书帖、做视频翻译和配音、生图、出语音\n\n数字人口播和自动剪辑，说明里还标着开发中，别当成已经能直接出数字人或一键切爆款\n\n想装的话，去最新发布页下对应系统的安装包\n\nhttps://t.co/uAMIGx5K7x\n\n目前桌面包有 macOS Apple Silicon、macOS Intel 和 Windows x64，装完直接打开就行，不用另装 Node\n\n第一次启动会拉起本地服务、准备默认项目，并检查本机 Codex 配置\n\n检测到登录态或 API Key 后，点「使用本机 Codex，继续」就能复用\n\n没有的话，在同一页选其他模型服务商，把模型和 Key 配上\n\n配好转写、配音或生图，再进设置里的 AI Services，Edge TTS 这类可以不填 Key\n\n软件本身免费，数据和附件默认留在本机，本地服务只听 127.0.0.1\n\n要从源码跑网页版，才需要 Node 22 和 pnpm，一般用桌面包就够了\n\n仓库\nhttps://t.co/D8Ci3tCuTh\n\n中文说明\nhttps://t.co/TJipGuRTC6",
+      "translation_zh": "有人把 1.47 万星的开源工作台套个壳，当收费工具卖给我朋友200元\n\n一对，底子是 OpenCreator，原名 KrillinAI，Apache 2.0\n\n它真正要做的，是把可视化创作工具、可复用 Skills 和 Agent 放进同一个工作空间\n\n脚本、视频、图像、语音、数字人、翻译和剪辑，都在这里完成\n\n底下跑的是 Codex，桌面端还内置了 Codex CLI，第一次打开能复用你电脑上已有的 ChatGPT 登录态或 API Key\n\n工作台里已经能写脚本、出小红书帖、做视频翻译和配音、生图、出语音\n\n数字人口播和自动剪辑，说明里还标着开发中，别当成已经能直接出数字人或一键切爆款\n\n想装的话，去最新发布页下对应系统的安装包\n\nhttps://t.co/uAMIGx5K7x\n\n目前桌面包有 macOS Apple Silicon、macOS Intel 和 Windows x64，装完直接打开就行，不用另装 Node\n\n第一次启动会拉起本地服务、准备默认项目，并检查本机 Codex 配置\n\n检测到登录态或 API Key 后，点「使用本机 Codex，继续」就能复用\n\n没有的话，在同一页选其他模型服务商，把模型和 Key 配上\n\n配好转写、配音或生图，再进设置里的 AI Services，Edge TTS 这类可以不填 Key\n\n软件本身免费，数据和附件默认留在本机，本地服务只听 127.0.0.1\n\n要从源码跑网页版，才需要 Node 22 和 pnpm，一般用桌面包就够了\n\n仓库\nhttps://t.co/D8Ci3tCuTh\n\n中文说明\nhttps://t.co/TJipGuRTC6",
+      "translation_status": "source_chinese",
+      "author_name": "熊三金Cole",
+      "author_handle": "x_sanjin",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2045645913629274112/R4rdRvwR_normal.jpg",
+      "author_followers": 15410,
+      "author_following": 7460,
+      "author_bio": "Testnetx Founder｜不盲从，不追高，死磕 Web3 早期机遇｜專注分享 #AI  #Web3 #Airdrop 投資機會｜#Binance Author：熊三金cole｜Ambassador：@biyapay @Solana_zh🟣｜WeChat ID：sanjinyhs",
+      "author_location": "创作者必备工具👉",
+      "author_joined_at": "2019-07-21T08:13:31Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/krillinai/OpenCreator/releases/latest",
+        "https://github.com/krillinai/OpenCreator",
+        "https://github.com/krillinai/OpenCreator/blob/master/docs/zh/README.md"
+      ],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYxalcxasAAc9zV.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HYxalcxasAAc9zV.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HYxalcxasAAc9zV.jpg",
+          "expanded_url": "https://x.com/x_sanjin/status/2129195835263263034/photo/1"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYxaoEZbEAA-yxr.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HYxaoEZbEAA-yxr.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HYxaoEZbEAA-yxr.jpg",
+          "expanded_url": "https://x.com/x_sanjin/status/2129195835263263034/photo/2"
+        }
+      ],
+      "metrics": {
+        "likes": 6,
+        "reposts": 0,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 3,
+        "views": 576
+      }
+    },
+    {
+      "post_id": "2129201347165856222",
+      "url": "https://x.com/jojeangsaing/status/2129201347165856222",
+      "created_at": "2026-12-05T13:08:54Z",
+      "text": "@x_sanjin 1.47万星的开源工作台这点确实可以",
+      "original_text": "@x_sanjin 1.47万星的开源工作台这点确实可以",
+      "translation_zh": "@x_sanjin 1.47万星的开源工作台这点确实可以",
+      "translation_status": "source_chinese",
+      "author_name": "nana",
+      "author_handle": "jojeangsaing",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2117491918972293120/6pyNqC6i_normal.jpg",
+      "author_followers": 7187,
+      "author_following": 7603,
+      "author_bio": "交朋友\nWeb3薅羊毛\n美股，AI 可以交流合作",
+      "author_location": null,
+      "author_joined_at": "2026-10-07T07:08:29Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 11
+      }
+    },
+    {
+      "post_id": "2129201825618579621",
+      "url": "https://x.com/Haosen9527/status/2129201825618579621",
+      "created_at": "2026-12-05T13:10:48Z",
+      "text": "@x_sanjin 数字人和自动剪辑还标着开发中，那花200买的那套，这两样是已经能用了，还是也在做",
+      "original_text": "@x_sanjin 数字人和自动剪辑还标着开发中，那花200买的那套，这两样是已经能用了，还是也在做",
+      "translation_zh": "@x_sanjin 数字人和自动剪辑还标着开发中，那花200买的那套，这两样是已经能用了，还是也在做",
+      "translation_status": "source_chinese",
+      "author_name": "Haosen",
+      "author_handle": "Haosen9527",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2109189994904743936/o7tsCwcd_normal.jpg",
+      "author_followers": 9570,
+      "author_following": 8481,
+      "author_bio": "20年架构经验|FDE实践者\n探索AI从需求到工具的落地:Agent、工作流、软件开发分享实战经验，探索工具变产品、技能变收入的路径",
+      "author_location": "香港",
+      "author_joined_at": "2026-10-11T07:44:49Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 17
+      }
+    },
+    {
+      "post_id": "2129293487690678396",
+      "url": "https://x.com/jornyc/status/2129293487690678396",
+      "created_at": "2026-12-05T19:15:02Z",
+      "text": "@x_sanjin Apache 2.0 套壳收费本身不违规，卖的是安装和打包服务。真正该骂的是把「开发中」的数字人当现货卖——200 块买的应该是省事，不是期货。",
+      "original_text": "@x_sanjin Apache 2.0 套壳收费本身不违规，卖的是安装和打包服务。真正该骂的是把「开发中」的数字人当现货卖——200 块买的应该是省事，不是期货。",
+      "translation_zh": "@x_sanjin Apache 2.0 套壳收费本身不违规，卖的是安装和打包服务。真正该骂的是把「开发中」的数字人当现货卖——200 块买的应该是省事，不是期货。",
+      "translation_status": "source_chinese",
+      "author_name": "Holden.Chen",
+      "author_handle": "jornyc",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2129291097444896768/H2FYjcYa_normal.jpg",
+      "author_followers": 226,
+      "author_following": 636,
+      "author_bio": "AI 智能体架构师/全球资产配置的数字化玩家/深耕 Apple Silicon 生态下的本地化 LLM 部署 /深度研究多种套利方案",
+      "author_location": null,
+      "author_joined_at": "2019-03-19T10:16:07Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 9
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "conversation_id": "2129356859945738308",
+  "anchor_post_id": "2129356859945738308",
+  "summary_zh": "原帖围绕AI Agent接浏览器的登录、验证码和反爬痛点，详细介绍OpenCLI用Chrome扩展和本地守护进程复用登录会话，并列出X、小红书等命令、安装和限流细节，把话题落到工具功能与使用体验。后续一人认同复用会话务实，另一人追问登录态过期是否空返回，有助判断讨论偏技术体验，情绪正向但仍关注可靠性。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2129356859945738308",
+      "url": "https://x.com/TigerTide1024/status/2129356859945738308",
+      "created_at": "2026-12-05T23:26:51Z",
+      "text": "给 AI Agent 接浏览器，最折磨人的从来不是写提示词，而是无头浏览器每次都要重新登录、过验证码、被反爬按着打。\n\n最近在 GitHub 冲到 31.7k Stars 的 OpenCLI（v2.0.3，Apache-2.0 开源），换了个特别务实的路子：不另起无头浏览器，而是通过一个轻量 Chrome 扩展（Browser Bridge）加本地守护进程，直接复用你日常已经登录好的 Chrome 会话，把 100 多个高频网站封装成默认输出标准 JSON 的命令行工具。\n\n对每天要抓资讯、拆爆款、喂资料给本地 Agent 的人来说，这套工具真正值钱的不是“能打开网页”，而是下面这几个高频场景直接就能跑通。\n\n一、X / Twitter：抓热点、读长文、清书签一条龙\n\n以前让 Agent 读 X，要么去买昂贵的官方 API，要么自己搓脆弱的爬虫。OpenCLI 走你的本地 Chrome 登录态，直接把常用读写全做成了命令：\n\nopencli twitter trending --limit 10（拉热门话题）\nopencli twitter search \"AI\"（按关键词搜推文）\nopencli twitter bookmarks --limit 20（把你平时随手存的书签导出给 Agent 整理）\nopencli twitter thread 1234567890（整串 Thread 原文加回复一次拉全）\nopencli twitter article 1891511252174299446（直接抓取 X Article 长文内容）\nopencli twitter download elonmusk --limit 20 --output ./twitter（批量下载某账号媒体图和视频）\n\n此外还带了 timeline、lists、list-tweets、post、reply\n\n二、小红书：抓笔记、下原图、看创作者数据\n\n小红书一直是无头浏览器的重灾区，OpenCLI 不仅把搜索和信息流接进来了，还把创作者后台的数据口也一起做了：\n\nopencli xiaohongshu search \"关键词\"（搜索笔记）\nopencli xiaohongshu feed --limit 10（拉推荐流）\nopencli xiaohongshu notifications（查点赞、评论、提及通知）\nopencli xiaohongshu download \"笔记链接\" --output ./xhs（把整篇笔记的所有图片和视频原文件下载到本地）\nopencli xiaohongshu creator-notes-summary（创作者笔记数据概览，配套还有 creator-notes、creator-stats、creator-note-detail）\n\n三、微信公众号、知乎、B站：中文长内容直接提纯\n\n中文互联网最头疼的几个封闭生态，它也顺手打通了“抓取 + 转 Markdown / 抽字幕”：\n\n微信公众号：\nopencli weixin search \"关键词\"\nopencli weixin download --url 链接 --output ./weixin（直接导出干净的 Markdown 文件）\n\n知乎：\nopencli zhihu hot --limit 10（热榜）\nopencli zhihu search \"AI\"（搜索）\nopencli zhihu question 34816524（抓问题与回答，专栏和回答也支持 download 导出 Markdown）\n\nB站：\nopencli bilibili hot --limit 10（热门视频）\nopencli bilibili subtitle --bvid BV1xxx --lang zh-CN（直接抽视频字幕喂给模型总结）\nopencli bilibili download BV1xxx --output ./bilibili（下载视频，需本地先装 yt-dlp）\n\n如果你平时还用 NotebookLM，它甚至内置了 opencli notebooklm list、source-fulltext、summary、note-list 等命令，可以直接把前面抓下来的素材和知识库串成闭环。\n\n四、怎么接进 Claude Code / Cursor，坏了怎么办？\n\nOpenCLI 的命令本来就是写给 AI Agent 而不是让人死记硬背的。装好主程序后，一条命令就能把官方 Skills 装进你的本地 Agent：\n\nnpx skills add jackwener/opencli\n\n里面带了 4 个特别实用的官方 Skill：\n1. opencli-browser：遇到没有内置适配器的网站，让 Agent 通过结构化 DOM 快照（不是靠截图盲点）直接导航、填表、点击、拦接口。\n2. opencli-adapter-author：想把某个冷门网站长期 CLI 化，让 Agent 自动分析网络请求，端到端生成新的本地适配器。\n3. opencli-autofix：哪天平台改版导致某条内置命令突然报错或返回空，直接喊 Agent 跑 autofix 自己修。\n4. opencli-usage：全部 100+ 站点命令速查，省得翻文档。\n\n五、三个上手前一定要知道的实战细节\n\n1. 风控站点必须限流，别无脑并发\n像小红书、微博这类风控严的平台，官方提供了槽位池环境变量，强烈建议设上：\nOPENCLI_SITE_SLOTS=\"xiaohongshu:1:1500-3000\"\n意思是只保留 1 个专属标签页串行跑，每次请求之间随机停 1.5 到 3 秒，模拟真人节奏。\n\n2. 多 Chrome 账号记得绑定别名\n用 opencli profile list 查出列表，再用 opencli profile rename 和 opencli profile use 设好默认别名，防止 Agent 串号操作。\n\n3. 跑完自动关临时标签页\n如果强迫症不想看到多余空白页，把环境变量设为 export OPENCLI_CLOSE_OWNED_TAB=1 即可。\n\n安装方式很简单：macOS / Windows 用户直接去 https://t.co/AgUonDQ7Ib 下桌面端 OpenCLIApp（自带状态诊断和登录保活），可以直接 npm install -g @jackwener/opencli（需要 Node.js >= 20.18.1），再装上 Chrome 的 OpenCLI Browser Bridge 扩展，终端跑一遍 opencli doctor 全绿就能开工。\n\n项目地址：https://t.co/oDqTyfpXW3",
+      "original_text": "给 AI Agent 接浏览器，最折磨人的从来不是写提示词，而是无头浏览器每次都要重新登录、过验证码、被反爬按着打。\n\n最近在 GitHub 冲到 31.7k Stars 的 OpenCLI（v2.0.3，Apache-2.0 开源），换了个特别务实的路子：不另起无头浏览器，而是通过一个轻量 Chrome 扩展（Browser Bridge）加本地守护进程，直接复用你日常已经登录好的 Chrome 会话，把 100 多个高频网站封装成默认输出标准 JSON 的命令行工具。\n\n对每天要抓资讯、拆爆款、喂资料给本地 Agent 的人来说，这套工具真正值钱的不是“能打开网页”，而是下面这几个高频场景直接就能跑通。\n\n一、X / Twitter：抓热点、读长文、清书签一条龙\n\n以前让 Agent 读 X，要么去买昂贵的官方 API，要么自己搓脆弱的爬虫。OpenCLI 走你的本地 Chrome 登录态，直接把常用读写全做成了命令：\n\nopencli twitter trending --limit 10（拉热门话题）\nopencli twitter search \"AI\"（按关键词搜推文）\nopencli twitter bookmarks --limit 20（把你平时随手存的书签导出给 Agent 整理）\nopencli twitter thread 1234567890（整串 Thread 原文加回复一次拉全）\nopencli twitter article 1891511252174299446（直接抓取 X Article 长文内容）\nopencli twitter download elonmusk --limit 20 --output ./twitter（批量下载某账号媒体图和视频）\n\n此外还带了 timeline、lists、list-tweets、post、reply\n\n二、小红书：抓笔记、下原图、看创作者数据\n\n小红书一直是无头浏览器的重灾区，OpenCLI 不仅把搜索和信息流接进来了，还把创作者后台的数据口也一起做了：\n\nopencli xiaohongshu search \"关键词\"（搜索笔记）\nopencli xiaohongshu feed --limit 10（拉推荐流）\nopencli xiaohongshu notifications（查点赞、评论、提及通知）\nopencli xiaohongshu download \"笔记链接\" --output ./xhs（把整篇笔记的所有图片和视频原文件下载到本地）\nopencli xiaohongshu creator-notes-summary（创作者笔记数据概览，配套还有 creator-notes、creator-stats、creator-note-detail）\n\n三、微信公众号、知乎、B站：中文长内容直接提纯\n\n中文互联网最头疼的几个封闭生态，它也顺手打通了“抓取 + 转 Markdown / 抽字幕”：\n\n微信公众号：\nopencli weixin search \"关键词\"\nopencli weixin download --url 链接 --output ./weixin（直接导出干净的 Markdown 文件）\n\n知乎：\nopencli zhihu hot --limit 10（热榜）\nopencli zhihu search \"AI\"（搜索）\nopencli zhihu question 34816524（抓问题与回答，专栏和回答也支持 download 导出 Markdown）\n\nB站：\nopencli bilibili hot --limit 10（热门视频）\nopencli bilibili subtitle --bvid BV1xxx --lang zh-CN（直接抽视频字幕喂给模型总结）\nopencli bilibili download BV1xxx --output ./bilibili（下载视频，需本地先装 yt-dlp）\n\n如果你平时还用 NotebookLM，它甚至内置了 opencli notebooklm list、source-fulltext、summary、note-list 等命令，可以直接把前面抓下来的素材和知识库串成闭环。\n\n四、怎么接进 Claude Code / Cursor，坏了怎么办？\n\nOpenCLI 的命令本来就是写给 AI Agent 而不是让人死记硬背的。装好主程序后，一条命令就能把官方 Skills 装进你的本地 Agent：\n\nnpx skills add jackwener/opencli\n\n里面带了 4 个特别实用的官方 Skill：\n1. opencli-browser：遇到没有内置适配器的网站，让 Agent 通过结构化 DOM 快照（不是靠截图盲点）直接导航、填表、点击、拦接口。\n2. opencli-adapter-author：想把某个冷门网站长期 CLI 化，让 Agent 自动分析网络请求，端到端生成新的本地适配器。\n3. opencli-autofix：哪天平台改版导致某条内置命令突然报错或返回空，直接喊 Agent 跑 autofix 自己修。\n4. opencli-usage：全部 100+ 站点命令速查，省得翻文档。\n\n五、三个上手前一定要知道的实战细节\n\n1. 风控站点必须限流，别无脑并发\n像小红书、微博这类风控严的平台，官方提供了槽位池环境变量，强烈建议设上：\nOPENCLI_SITE_SLOTS=\"xiaohongshu:1:1500-3000\"\n意思是只保留 1 个专属标签页串行跑，每次请求之间随机停 1.5 到 3 秒，模拟真人节奏。\n\n2. 多 Chrome 账号记得绑定别名\n用 opencli profile list 查出列表，再用 opencli profile rename 和 opencli profile use 设好默认别名，防止 Agent 串号操作。\n\n3. 跑完自动关临时标签页\n如果强迫症不想看到多余空白页，把环境变量设为 export OPENCLI_CLOSE_OWNED_TAB=1 即可。\n\n安装方式很简单：macOS / Windows 用户直接去 https://t.co/AgUonDQ7Ib 下桌面端 OpenCLIApp（自带状态诊断和登录保活），可以直接 npm install -g @jackwener/opencli（需要 Node.js >= 20.18.1），再装上 Chrome 的 OpenCLI Browser Bridge 扩展，终端跑一遍 opencli doctor 全绿就能开工。\n\n项目地址：https://t.co/oDqTyfpXW3",
+      "translation_zh": "给 AI Agent 接浏览器，最折磨人的从来不是写提示词，而是无头浏览器每次都要重新登录、过验证码、被反爬按着打。\n\n最近在 GitHub 冲到 31.7k Stars 的 OpenCLI（v2.0.3，Apache-2.0 开源），换了个特别务实的路子：不另起无头浏览器，而是通过一个轻量 Chrome 扩展（Browser Bridge）加本地守护进程，直接复用你日常已经登录好的 Chrome 会话，把 100 多个高频网站封装成默认输出标准 JSON 的命令行工具。\n\n对每天要抓资讯、拆爆款、喂资料给本地 Agent 的人来说，这套工具真正值钱的不是“能打开网页”，而是下面这几个高频场景直接就能跑通。\n\n一、X / Twitter：抓热点、读长文、清书签一条龙\n\n以前让 Agent 读 X，要么去买昂贵的官方 API，要么自己搓脆弱的爬虫。OpenCLI 走你的本地 Chrome 登录态，直接把常用读写全做成了命令：\n\nopencli twitter trending --limit 10（拉热门话题）\nopencli twitter search \"AI\"（按关键词搜推文）\nopencli twitter bookmarks --limit 20（把你平时随手存的书签导出给 Agent 整理）\nopencli twitter thread 1234567890（整串 Thread 原文加回复一次拉全）\nopencli twitter article 1891511252174299446（直接抓取 X Article 长文内容）\nopencli twitter download elonmusk --limit 20 --output ./twitter（批量下载某账号媒体图和视频）\n\n此外还带了 timeline、lists、list-tweets、post、reply\n\n二、小红书：抓笔记、下原图、看创作者数据\n\n小红书一直是无头浏览器的重灾区，OpenCLI 不仅把搜索和信息流接进来了，还把创作者后台的数据口也一起做了：\n\nopencli xiaohongshu search \"关键词\"（搜索笔记）\nopencli xiaohongshu feed --limit 10（拉推荐流）\nopencli xiaohongshu notifications（查点赞、评论、提及通知）\nopencli xiaohongshu download \"笔记链接\" --output ./xhs（把整篇笔记的所有图片和视频原文件下载到本地）\nopencli xiaohongshu creator-notes-summary（创作者笔记数据概览，配套还有 creator-notes、creator-stats、creator-note-detail）\n\n三、微信公众号、知乎、B站：中文长内容直接提纯\n\n中文互联网最头疼的几个封闭生态，它也顺手打通了“抓取 + 转 Markdown / 抽字幕”：\n\n微信公众号：\nopencli weixin search \"关键词\"\nopencli weixin download --url 链接 --output ./weixin（直接导出干净的 Markdown 文件）\n\n知乎：\nopencli zhihu hot --limit 10（热榜）\nopencli zhihu search \"AI\"（搜索）\nopencli zhihu question 34816524（抓问题与回答，专栏和回答也支持 download 导出 Markdown）\n\nB站：\nopencli bilibili hot --limit 10（热门视频）\nopencli bilibili subtitle --bvid BV1xxx --lang zh-CN（直接抽视频字幕喂给模型总结）\nopencli bilibili download BV1xxx --output ./bilibili（下载视频，需本地先装 yt-dlp）\n\n如果你平时还用 NotebookLM，它甚至内置了 opencli notebooklm list、source-fulltext、summary、note-list 等命令，可以直接把前面抓下来的素材和知识库串成闭环。\n\n四、怎么接进 Claude Code / Cursor，坏了怎么办？\n\nOpenCLI 的命令本来就是写给 AI Agent 而不是让人死记硬背的。装好主程序后，一条命令就能把官方 Skills 装进你的本地 Agent：\n\nnpx skills add jackwener/opencli\n\n里面带了 4 个特别实用的官方 Skill：\n1. opencli-browser：遇到没有内置适配器的网站，让 Agent 通过结构化 DOM 快照（不是靠截图盲点）直接导航、填表、点击、拦接口。\n2. opencli-adapter-author：想把某个冷门网站长期 CLI 化，让 Agent 自动分析网络请求，端到端生成新的本地适配器。\n3. opencli-autofix：哪天平台改版导致某条内置命令突然报错或返回空，直接喊 Agent 跑 autofix 自己修。\n4. opencli-usage：全部 100+ 站点命令速查，省得翻文档。\n\n五、三个上手前一定要知道的实战细节\n\n1. 风控站点必须限流，别无脑并发\n像小红书、微博这类风控严的平台，官方提供了槽位池环境变量，强烈建议设上：\nOPENCLI_SITE_SLOTS=\"xiaohongshu:1:1500-3000\"\n意思是只保留 1 个专属标签页串行跑，每次请求之间随机停 1.5 到 3 秒，模拟真人节奏。\n\n2. 多 Chrome 账号记得绑定别名\n用 opencli profile list 查出列表，再用 opencli profile rename 和 opencli profile use 设好默认别名，防止 Agent 串号操作。\n\n3. 跑完自动关临时标签页\n如果强迫症不想看到多余空白页，把环境变量设为 export OPENCLI_CLOSE_OWNED_TAB=1 即可。\n\n安装方式很简单：macOS / Windows 用户直接去 https://t.co/AgUonDQ7Ib 下桌面端 OpenCLIApp（自带状态诊断和登录保活），可以直接 npm install -g @jackwener/opencli（需要 Node.js >= 20.18.1），再装上 Chrome 的 OpenCLI Browser Bridge 扩展，终端跑一遍 opencli doctor 全绿就能开工。\n\n项目地址：https://t.co/oDqTyfpXW3",
+      "translation_status": "source_chinese",
+      "author_name": "TigerTide · AI",
+      "author_handle": "TigerTide1024",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2125861080509685760/pqWFIiYP_normal.jpg",
+      "author_followers": 5151,
+      "author_following": 3758,
+      "author_bio": "15年二级买方｜美股 · A股 · 港股\n机构基本面趋势 × 游资情绪周期\n重度折腾 AI Agent、工具逆向与实测避坑\n徒步｜摄影｜茶与咖啡",
+      "author_location": null,
+      "author_joined_at": "2026-02-28T00:27:54Z",
+      "author_verified": false,
+      "links": [
+        "http://opencli.info/download",
+        "https://github.com/jackwener/OpenCLI"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 7,
+        "reposts": 2,
+        "replies": 6,
+        "quotes": 0,
+        "bookmarks": 5,
+        "views": 653
+      }
+    },
+    {
+      "post_id": "2129358633066758340",
+      "url": "https://x.com/chlovelyn/status/2129358633066758340",
+      "created_at": "2026-12-05T23:33:54Z",
+      "text": "@TigerTide1024 无头浏览器每次重新登录这点太懂了 复用已登录会话才务实",
+      "original_text": "@TigerTide1024 无头浏览器每次重新登录这点太懂了 复用已登录会话才务实",
+      "translation_zh": "@TigerTide1024 无头浏览器每次重新登录这点太懂了 复用已登录会话才务实",
+      "translation_status": "source_chinese",
+      "author_name": "曹板神",
+      "author_handle": "chlovelyn",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2128032991473803264/MwoBZ3Go_normal.jpg",
+      "author_followers": 8184,
+      "author_following": 6715,
+      "author_bio": "🤖 AI 与 Vibe 编程 | 大模型测评 | 科技观察\n💡 探索 AI 工具，分享全栈开发经验与深度思考\n🚀 关注技术浪潮，用一线实测揭示真相\n🌐 保持好奇，与时代共同进化\n☁️ Let's explore, build and grow together.",
+      "author_location": null,
+      "author_joined_at": "2026-06-28T08:27:19Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 11
+      }
+    },
+    {
+      "post_id": "2129363079591018605",
+      "url": "https://x.com/Ethan_zhh/status/2129363079591018605",
+      "created_at": "2026-12-05T23:51:34Z",
+      "text": "@TigerTide1024 登录态过期那一下它会报错还是静默给空结果？我最怕后者，agent 拿着空数据继续往下编",
+      "original_text": "@TigerTide1024 登录态过期那一下它会报错还是静默给空结果？我最怕后者，agent 拿着空数据继续往下编",
+      "translation_zh": "@TigerTide1024 登录态过期那一下它会报错还是静默给空结果？我最怕后者，agent 拿着空数据继续往下编",
+      "translation_status": "source_chinese",
+      "author_name": "Ethan",
+      "author_handle": "Ethan_zhh",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2110547969703325696/AejDxx5n_normal.jpg",
+      "author_followers": 2474,
+      "author_following": 2499,
+      "author_bio": "AI工具实测玩家｜算清成本/额度/变现路径｜只发自己跑过的流程｜Hong Kong",
+      "author_location": "HongKong",
+      "author_joined_at": "2025-07-18T14:46:24Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 15
+      }
+    }
+  ]
+}

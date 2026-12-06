@@ -1,0 +1,77 @@
+{
+  "conversation_id": "2129252436552650841",
+  "anchor_post_id": "2129252436552650841",
+  "summary_zh": "此前无更早讨论，收录帖本身是“今日羊毛/技术”汇总，重点列出 ALink Apps+ 官网分发、安卓授权限免且包未放出，并补充 ChatGPT/Claude/X 等首月优惠、续费提醒和使用条件，把话题集中到产品获取、价格与体验风险。后续仅一人回复“捡到宝了”，未提供验证；可判断情绪偏正面、具扩散价值，但真实性仍需官方页面核验。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2129252436552650841",
+      "url": "https://x.com/milesfroqx/status/2129252436552650841",
+      "created_at": "2026-12-05T16:31:55Z",
+      "text": "🚨 12月5日 今日分享日报｜ALink Apps+ 官网分发、安卓授权限时免费；ChatGPT Pro 100 首月 20 美元\n\n🔥 今日羊毛\n\n1. ALink 的 App Store 版已经没了，换成官网分发的 ALink Apps+，反而更猛。核心还是 iPhone 本地跑 APK，不用越狱、不用云手机，断网也能用；新版自带 Linux 终端，能即时编译的设备会先翻成本机代码，比商店版更快。有 TrollStore 的直接装；普通设备侧载加 Apple ID 签名。紫色图标，能和旧版同机。Linux 免费，安卓上线初期限时免费领授权。官网还没放包，先蹲住；免签侧载有有效期，用能自动续签的工具\nhttps://t.co/iZ24vgEM3K\n\n2. Plus 的钱，Pro 的命：ChatGPT Pro 100 官方活动，首月 20 美元，原价 100。打开升级页，Pro 100 显示 20、带 Claim special offer 就是有；显示原价 100 就是没被定向到。点进去付款，首月 20，下月起 100。Pro 每月还自带 100 美元 API 额度。优惠只管首月，开通当天关自动续费；别买外面的所谓优惠码\nhttps://t.co/ZmDFIRVc9h\n\n3. 30 美元一个月的 X Premium，又能 0 元领一个月。MLH Open Source Week，12 月 4 到 10 号，报名签到完兑换码发邮箱。蓝标、长文、Grok Bot、Cursor、Grok API 都在。注册 MLH 绑 GitHub（最好满 30 天）→ 报名 → 签到和挑战 → 等邮件兑换，首月 0 元。结束按 30 美元续，领完马上关自动续费，提前 24 小时以上；兑换码限量，别买转卖的码\n活动入口：https://t.co/fj0c4cXuYx\n兑换入口：https://t.co/XOY515dHA6\n\n4. 国产 Today 注册送 3 个月 Pro，外加 3 亿 token。助理住云端电脑，24 小时不下线。基础版永久免费，Pro 从注册日起算，期间每月再补 1 亿。日常可先走免费档 Flash 模型。手机号或邮箱注册，认准国内站。额度只在 App 里用，不给 API Key\nhttps://t.co/5pDWkNKef1\n\n5. Claude Pro 首月 10 美元，原价 20，得去自己的结账页看。登录 Claude 进升级结账页，显示 10、带首月五折就是有；显示 20 就是没有。下月起按 20 续，开通当天关续费。Claude 风控严，不少国内卡会被拒。外面「前三个月五折」是第三方说法，官方无\nhttps://t.co/dnYWM1bv3b\n\n6. 免费薅一台 24 小时不关机的美国小服务器，挂 Discord 机器人合适，不绑卡。HeavenCloud 免费档：356M 内存、20% CPU、715M 硬盘，Ashburn，不休眠。加入它的 Discord，#host-cmds 发 !user new 开账号，再 !server create 起服务器，登录面板先开两步验证。每 7 天必须续期，漏了先停机，过 2 天直接删\nhttps://t.co/XOs9ThGQJN\n\n⚠️ 今日警告\n\n1. Google AI Pro 日区学生价，别走「学信网 F12 改学校、截图当证明」那条路，那是伪造证件，号和钱都可能赔进去。真实学生只用官方认证\n\n2. ChatGPT Pro、Claude Pro、X Premium 第二个月全是原价自动续。只想试一个月的，开通当天关续费，X Premium 还要提前 24 小时以上\n\n3. ALink Apps+ 官网还没放包，免签侧载要自动续签；OpenCLI、Dictator 用你自己的登录态和本机权限，主力号高频前先想风控，小号先试\n\n🛠 今日技术\n\n1. Dictator：Telegram 官方开源 Mac AI Agent，Beta。总结群聊、起草回复、联网、写代码、操控桌面软件。接 ChatGPT 订阅不用另配 Key。只支持 M 系列 Mac、macOS 14 以上，得用官网版 Telegram\nhttps://t.co/6cBcqyuEzO\n\n2. 12306-mcp：查火车票接进 MCP，能查余票、筛车次、算中转。Node 18 以上，配置里加 npx -y 12306-mcp。只能查不能下单\nhttps://t.co/w7j7zPAGsy\n\n3. TwitFast：网页免费下 X 视频、GIF、图片，不用注册\nhttps://t.co/eFexz4AcUK\n\n4. chrome-devtools-mcp：Chrome 官方开源，6 万星。Claude Code、Cursor 能直接开真实 Chrome 办事\nhttps://t.co/FpBGzb5dse\n\n5. OpenCLI：把网站变命令行，接已登录 Chrome，用你的登录态操作小红书、抖音、B 站、X。主力号高频前先想风控\nhttps://t.co/tcdLuCRj3m\n\n📝 今日总结\n\n今天最热是 ALink：商店版没了，换成官网 Apps+，安卓授权限时免费，包还没放，先蹲住。ChatGPT Pro 100 首月 20 美元、Claude Pro 首月 10 美元，看升级页有没有，有就开通当天关续费。X Premium 的 MLH 到 12 月 10 号，Today 送 3 个月 Pro，HeavenCloud 免费机记得每 7 天续。",
+      "original_text": "🚨 12月5日 今日分享日报｜ALink Apps+ 官网分发、安卓授权限时免费；ChatGPT Pro 100 首月 20 美元\n\n🔥 今日羊毛\n\n1. ALink 的 App Store 版已经没了，换成官网分发的 ALink Apps+，反而更猛。核心还是 iPhone 本地跑 APK，不用越狱、不用云手机，断网也能用；新版自带 Linux 终端，能即时编译的设备会先翻成本机代码，比商店版更快。有 TrollStore 的直接装；普通设备侧载加 Apple ID 签名。紫色图标，能和旧版同机。Linux 免费，安卓上线初期限时免费领授权。官网还没放包，先蹲住；免签侧载有有效期，用能自动续签的工具\nhttps://t.co/iZ24vgEM3K\n\n2. Plus 的钱，Pro 的命：ChatGPT Pro 100 官方活动，首月 20 美元，原价 100。打开升级页，Pro 100 显示 20、带 Claim special offer 就是有；显示原价 100 就是没被定向到。点进去付款，首月 20，下月起 100。Pro 每月还自带 100 美元 API 额度。优惠只管首月，开通当天关自动续费；别买外面的所谓优惠码\nhttps://t.co/ZmDFIRVc9h\n\n3. 30 美元一个月的 X Premium，又能 0 元领一个月。MLH Open Source Week，12 月 4 到 10 号，报名签到完兑换码发邮箱。蓝标、长文、Grok Bot、Cursor、Grok API 都在。注册 MLH 绑 GitHub（最好满 30 天）→ 报名 → 签到和挑战 → 等邮件兑换，首月 0 元。结束按 30 美元续，领完马上关自动续费，提前 24 小时以上；兑换码限量，别买转卖的码\n活动入口：https://t.co/fj0c4cXuYx\n兑换入口：https://t.co/XOY515dHA6\n\n4. 国产 Today 注册送 3 个月 Pro，外加 3 亿 token。助理住云端电脑，24 小时不下线。基础版永久免费，Pro 从注册日起算，期间每月再补 1 亿。日常可先走免费档 Flash 模型。手机号或邮箱注册，认准国内站。额度只在 App 里用，不给 API Key\nhttps://t.co/5pDWkNKef1\n\n5. Claude Pro 首月 10 美元，原价 20，得去自己的结账页看。登录 Claude 进升级结账页，显示 10、带首月五折就是有；显示 20 就是没有。下月起按 20 续，开通当天关续费。Claude 风控严，不少国内卡会被拒。外面「前三个月五折」是第三方说法，官方无\nhttps://t.co/dnYWM1bv3b\n\n6. 免费薅一台 24 小时不关机的美国小服务器，挂 Discord 机器人合适，不绑卡。HeavenCloud 免费档：356M 内存、20% CPU、715M 硬盘，Ashburn，不休眠。加入它的 Discord，#host-cmds 发 !user new 开账号，再 !server create 起服务器，登录面板先开两步验证。每 7 天必须续期，漏了先停机，过 2 天直接删\nhttps://t.co/XOs9ThGQJN\n\n⚠️ 今日警告\n\n1. Google AI Pro 日区学生价，别走「学信网 F12 改学校、截图当证明」那条路，那是伪造证件，号和钱都可能赔进去。真实学生只用官方认证\n\n2. ChatGPT Pro、Claude Pro、X Premium 第二个月全是原价自动续。只想试一个月的，开通当天关续费，X Premium 还要提前 24 小时以上\n\n3. ALink Apps+ 官网还没放包，免签侧载要自动续签；OpenCLI、Dictator 用你自己的登录态和本机权限，主力号高频前先想风控，小号先试\n\n🛠 今日技术\n\n1. Dictator：Telegram 官方开源 Mac AI Agent，Beta。总结群聊、起草回复、联网、写代码、操控桌面软件。接 ChatGPT 订阅不用另配 Key。只支持 M 系列 Mac、macOS 14 以上，得用官网版 Telegram\nhttps://t.co/6cBcqyuEzO\n\n2. 12306-mcp：查火车票接进 MCP，能查余票、筛车次、算中转。Node 18 以上，配置里加 npx -y 12306-mcp。只能查不能下单\nhttps://t.co/w7j7zPAGsy\n\n3. TwitFast：网页免费下 X 视频、GIF、图片，不用注册\nhttps://t.co/eFexz4AcUK\n\n4. chrome-devtools-mcp：Chrome 官方开源，6 万星。Claude Code、Cursor 能直接开真实 Chrome 办事\nhttps://t.co/FpBGzb5dse\n\n5. OpenCLI：把网站变命令行，接已登录 Chrome，用你的登录态操作小红书、抖音、B 站、X。主力号高频前先想风控\nhttps://t.co/tcdLuCRj3m\n\n📝 今日总结\n\n今天最热是 ALink：商店版没了，换成官网 Apps+，安卓授权限时免费，包还没放，先蹲住。ChatGPT Pro 100 首月 20 美元、Claude Pro 首月 10 美元，看升级页有没有，有就开通当天关续费。X Premium 的 MLH 到 12 月 10 号，Today 送 3 个月 Pro，HeavenCloud 免费机记得每 7 天续。",
+      "translation_zh": "🚨 12月5日 今日分享日报｜ALink Apps+ 官网分发、安卓授权限时免费；ChatGPT Pro 100 首月 20 美元\n\n🔥 今日羊毛\n\n1. ALink 的 App Store 版已经没了，换成官网分发的 ALink Apps+，反而更猛。核心还是 iPhone 本地跑 APK，不用越狱、不用云手机，断网也能用；新版自带 Linux 终端，能即时编译的设备会先翻成本机代码，比商店版更快。有 TrollStore 的直接装；普通设备侧载加 Apple ID 签名。紫色图标，能和旧版同机。Linux 免费，安卓上线初期限时免费领授权。官网还没放包，先蹲住；免签侧载有有效期，用能自动续签的工具\nhttps://t.co/iZ24vgEM3K\n\n2. Plus 的钱，Pro 的命：ChatGPT Pro 100 官方活动，首月 20 美元，原价 100。打开升级页，Pro 100 显示 20、带 Claim special offer 就是有；显示原价 100 就是没被定向到。点进去付款，首月 20，下月起 100。Pro 每月还自带 100 美元 API 额度。优惠只管首月，开通当天关自动续费；别买外面的所谓优惠码\nhttps://t.co/ZmDFIRVc9h\n\n3. 30 美元一个月的 X Premium，又能 0 元领一个月。MLH Open Source Week，12 月 4 到 10 号，报名签到完兑换码发邮箱。蓝标、长文、Grok Bot、Cursor、Grok API 都在。注册 MLH 绑 GitHub（最好满 30 天）→ 报名 → 签到和挑战 → 等邮件兑换，首月 0 元。结束按 30 美元续，领完马上关自动续费，提前 24 小时以上；兑换码限量，别买转卖的码\n活动入口：https://t.co/fj0c4cXuYx\n兑换入口：https://t.co/XOY515dHA6\n\n4. 国产 Today 注册送 3 个月 Pro，外加 3 亿 token。助理住云端电脑，24 小时不下线。基础版永久免费，Pro 从注册日起算，期间每月再补 1 亿。日常可先走免费档 Flash 模型。手机号或邮箱注册，认准国内站。额度只在 App 里用，不给 API Key\nhttps://t.co/5pDWkNKef1\n\n5. Claude Pro 首月 10 美元，原价 20，得去自己的结账页看。登录 Claude 进升级结账页，显示 10、带首月五折就是有；显示 20 就是没有。下月起按 20 续，开通当天关续费。Claude 风控严，不少国内卡会被拒。外面「前三个月五折」是第三方说法，官方无\nhttps://t.co/dnYWM1bv3b\n\n6. 免费薅一台 24 小时不关机的美国小服务器，挂 Discord 机器人合适，不绑卡。HeavenCloud 免费档：356M 内存、20% CPU、715M 硬盘，Ashburn，不休眠。加入它的 Discord，#host-cmds 发 !user new 开账号，再 !server create 起服务器，登录面板先开两步验证。每 7 天必须续期，漏了先停机，过 2 天直接删\nhttps://t.co/XOs9ThGQJN\n\n⚠️ 今日警告\n\n1. Google AI Pro 日区学生价，别走「学信网 F12 改学校、截图当证明」那条路，那是伪造证件，号和钱都可能赔进去。真实学生只用官方认证\n\n2. ChatGPT Pro、Claude Pro、X Premium 第二个月全是原价自动续。只想试一个月的，开通当天关续费，X Premium 还要提前 24 小时以上\n\n3. ALink Apps+ 官网还没放包，免签侧载要自动续签；OpenCLI、Dictator 用你自己的登录态和本机权限，主力号高频前先想风控，小号先试\n\n🛠 今日技术\n\n1. Dictator：Telegram 官方开源 Mac AI Agent，Beta。总结群聊、起草回复、联网、写代码、操控桌面软件。接 ChatGPT 订阅不用另配 Key。只支持 M 系列 Mac、macOS 14 以上，得用官网版 Telegram\nhttps://t.co/6cBcqyuEzO\n\n2. 12306-mcp：查火车票接进 MCP，能查余票、筛车次、算中转。Node 18 以上，配置里加 npx -y 12306-mcp。只能查不能下单\nhttps://t.co/w7j7zPAGsy\n\n3. TwitFast：网页免费下 X 视频、GIF、图片，不用注册\nhttps://t.co/eFexz4AcUK\n\n4. chrome-devtools-mcp：Chrome 官方开源，6 万星。Claude Code、Cursor 能直接开真实 Chrome 办事\nhttps://t.co/FpBGzb5dse\n\n5. OpenCLI：把网站变命令行，接已登录 Chrome，用你的登录态操作小红书、抖音、B 站、X。主力号高频前先想风控\nhttps://t.co/tcdLuCRj3m\n\n📝 今日总结\n\n今天最热是 ALink：商店版没了，换成官网 Apps+，安卓授权限时免费，包还没放，先蹲住。ChatGPT Pro 100 首月 20 美元、Claude Pro 首月 10 美元，看升级页有没有，有就开通当天关续费。X Premium 的 MLH 到 12 月 10 号，Today 送 3 个月 Pro，HeavenCloud 免费机记得每 7 天续。",
+      "translation_status": "source_chinese",
+      "author_name": "Miles",
+      "author_handle": "milesfroqx",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2118972448754528256/A8BeVt0A_normal.jpg",
+      "author_followers": 1605,
+      "author_following": 1075,
+      "author_bio": "AI Ι 搞钱 Ι 薅羊毛\n不吃老本，要立新功",
+      "author_location": null,
+      "author_joined_at": "2026-10-30T17:04:14Z",
+      "author_verified": false,
+      "links": [
+        "https://alinkgram.com/apps/",
+        "https://chatgpt.com/pricing",
+        "https://ghw.mlh.com",
+        "https://grok.com/plans/referral",
+        "https://todayai.cn/login?utm_source=invitation&utm_id=qWBIQbUHBSgr",
+        "https://claude.ai/new",
+        "https://heavencloud.in/service/free-discord-bot-hosting",
+        "https://macos.telegram.org/dictator/",
+        "https://github.com/Joooook/12306-mcp",
+        "https://twitfast.com/en",
+        "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "https://github.com/jackwener/OpenCLI"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 40,
+        "reposts": 5,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 47,
+        "views": 11158
+      }
+    },
+    {
+      "post_id": "2129264489786974547",
+      "url": "https://x.com/Zong32078Wuw3/status/2129264489786974547",
+      "created_at": "2026-12-05T17:19:48Z",
+      "text": "@milesfroqx 捡到宝了",
+      "original_text": "@milesfroqx 捡到宝了",
+      "translation_zh": "@milesfroqx 捡到宝了",
+      "translation_status": "source_chinese",
+      "author_name": "龙傲天",
+      "author_handle": "Zong32078Wuw3",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2115450227129974784/am05WzQ-_normal.jpg",
+      "author_followers": 4343,
+      "author_following": 4106,
+      "author_bio": "Traveler, hiker, writer, wandering poet.\nAI for work. Notes on HK banking and crypto.\nJapan-facing. Research, not signals.\n徒步｜旅游爱好者｜作家｜流浪诗人\n打工AI｜港卡金融｜加密货币",
+      "author_location": "香港🇭🇰",
+      "author_joined_at": "2024-07-04T03:49:40Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 275
+      }
+    }
+  ]
+}

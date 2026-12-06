@@ -1,0 +1,66 @@
+{
+  "conversation_id": "2129119759044337863",
+  "anchor_post_id": "2129119759044337863",
+  "summary_zh": "前文即收录帖，讨论抖音官方 CLI 下线后，推荐开源工具 OpenCLI 作为替代，具体介绍其接入 Chrome 登录态、支持多平台操作和安装步骤，并提醒账号风控。后续仅一人转述其“用本人登录态、小号先试”的提醒，无新增体验或反驳；有助判断信息偏工具介绍，情绪谨慎，传播有限。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2129119759044337863",
+      "url": "https://x.com/milesfroqx/status/2129119759044337863",
+      "created_at": "2026-12-05T07:44:42Z",
+      "text": "抖音官方 CLI 上线不到一天就被下掉，靠平台赏饭吃的工具，说没就没。但让 AI 帮你操作各个平台这件事，有个不看平台脸色的解法\n\nOpenCLI，GitHub 上 3.1 万星的开源项目。它干的事是把网站变成命令行，再接上你自己已登录的 Chrome，让 AI Agent 直接用你的登录态去操作：查、发、回复，都能干\n\n覆盖的平台很广：小红书、抖音、B 站的搜索、发布、回复都有现成适配，X、知乎、公众号、Reddit、HackerNews 也在列。没有现成适配的网站也不怕，它还有通用的浏览器操作能力，导航、点击、填表、抓取一条龙，可以让 AI 现场学\n\n装起来就三步：\n1. 装本体：Mac 和 Windows 有现成的 App，或者用命令 npm install -g @jackwener/opencli，需要 Node 20 以上\n2. 给 Chrome 装上它的 Browser Bridge 扩展，跑一次 opencli doctor 确认连通\n3. 把技能装进你的 AI 工具：npx skills add jackwener/opencli，之后直接用中文交代任务就行\n\n提醒一句：它用的就是你自己的登录态，等于你的账号本人在操作。拿主力账号高频自动化之前，先想清楚平台风控这一关，小号先试更稳妥\n\nhttps://t.co/tcdLuCRj3m",
+      "original_text": "抖音官方 CLI 上线不到一天就被下掉，靠平台赏饭吃的工具，说没就没。但让 AI 帮你操作各个平台这件事，有个不看平台脸色的解法\n\nOpenCLI，GitHub 上 3.1 万星的开源项目。它干的事是把网站变成命令行，再接上你自己已登录的 Chrome，让 AI Agent 直接用你的登录态去操作：查、发、回复，都能干\n\n覆盖的平台很广：小红书、抖音、B 站的搜索、发布、回复都有现成适配，X、知乎、公众号、Reddit、HackerNews 也在列。没有现成适配的网站也不怕，它还有通用的浏览器操作能力，导航、点击、填表、抓取一条龙，可以让 AI 现场学\n\n装起来就三步：\n1. 装本体：Mac 和 Windows 有现成的 App，或者用命令 npm install -g @jackwener/opencli，需要 Node 20 以上\n2. 给 Chrome 装上它的 Browser Bridge 扩展，跑一次 opencli doctor 确认连通\n3. 把技能装进你的 AI 工具：npx skills add jackwener/opencli，之后直接用中文交代任务就行\n\n提醒一句：它用的就是你自己的登录态，等于你的账号本人在操作。拿主力账号高频自动化之前，先想清楚平台风控这一关，小号先试更稳妥\n\nhttps://t.co/tcdLuCRj3m",
+      "translation_zh": "抖音官方 CLI 上线不到一天就被下掉，靠平台赏饭吃的工具，说没就没。但让 AI 帮你操作各个平台这件事，有个不看平台脸色的解法\n\nOpenCLI，GitHub 上 3.1 万星的开源项目。它干的事是把网站变成命令行，再接上你自己已登录的 Chrome，让 AI Agent 直接用你的登录态去操作：查、发、回复，都能干\n\n覆盖的平台很广：小红书、抖音、B 站的搜索、发布、回复都有现成适配，X、知乎、公众号、Reddit、HackerNews 也在列。没有现成适配的网站也不怕，它还有通用的浏览器操作能力，导航、点击、填表、抓取一条龙，可以让 AI 现场学\n\n装起来就三步：\n1. 装本体：Mac 和 Windows 有现成的 App，或者用命令 npm install -g @jackwener/opencli，需要 Node 20 以上\n2. 给 Chrome 装上它的 Browser Bridge 扩展，跑一次 opencli doctor 确认连通\n3. 把技能装进你的 AI 工具：npx skills add jackwener/opencli，之后直接用中文交代任务就行\n\n提醒一句：它用的就是你自己的登录态，等于你的账号本人在操作。拿主力账号高频自动化之前，先想清楚平台风控这一关，小号先试更稳妥\n\nhttps://t.co/tcdLuCRj3m",
+      "translation_status": "source_chinese",
+      "author_name": "Miles",
+      "author_handle": "milesfroqx",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2118972448754528256/A8BeVt0A_normal.jpg",
+      "author_followers": 1600,
+      "author_following": 1074,
+      "author_bio": "AI Ι 搞钱 Ι 薅羊毛\n不吃老本，要立新功",
+      "author_location": null,
+      "author_joined_at": "2026-10-30T17:04:14Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/jackwener/OpenCLI"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 1,
+        "bookmarks": 0,
+        "views": 408
+      }
+    },
+    {
+      "post_id": "2129127379171987512",
+      "url": "https://x.com/auauo_0/status/2129127379171987512",
+      "created_at": "2026-12-05T08:14:59Z",
+      "text": "@milesfroqx 服了，它用的就是你自己的登录态，等于账号本人在操作，拿主力账号高频自动化之前，小号先试更稳妥。",
+      "original_text": "@milesfroqx 服了，它用的就是你自己的登录态，等于账号本人在操作，拿主力账号高频自动化之前，小号先试更稳妥。",
+      "translation_zh": "@milesfroqx 服了，它用的就是你自己的登录态，等于账号本人在操作，拿主力账号高频自动化之前，小号先试更稳妥。",
+      "translation_status": "source_chinese",
+      "author_name": "au.",
+      "author_handle": "auauo_0",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2112266764159758336/Wdt_G9rq_normal.jpg",
+      "author_followers": 2332,
+      "author_following": 2192,
+      "author_bio": "Exploring the world of content creation.",
+      "author_location": null,
+      "author_joined_at": "2024-05-03T10:44:44Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 6
+      }
+    }
+  ]
+}
