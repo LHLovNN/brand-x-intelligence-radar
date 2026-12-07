@@ -1,0 +1,59 @@
+{
+  "kind": "ai",
+  "kind_label": "AI 日报",
+  "date": "2026-12-06",
+  "file": "20261206-AI日报.html",
+  "title": "🤖 AI 日报",
+  "hero_date": "2026年12月06日 · 星期日 · 1 个板块 · 3 条内容",
+  "source_url": "https://codew1028.github.io/dt/20261206-AI%E6%97%A5%E6%8A%A5.html",
+  "synced_at": "2026-12-07T00:30:30Z",
+  "original_item_count": 3,
+  "filtered_count": 0,
+  "filter_summary": [],
+  "item_count": 3,
+  "section_count": 1,
+  "sections": [
+    {
+      "title": "行业动态",
+      "count_label": "3 条",
+      "items": [
+        {
+          "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "summary": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
+          "source": "Anthropic Newsroom（网页）",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "links": [
+            {
+              "href": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "label": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点"
+            }
+          ]
+        },
+        {
+          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+          "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
+          "source": "TechCrunch AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "links": [
+            {
+              "href": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+              "label": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查"
+            }
+          ]
+        },
+        {
+          "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+          "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
+          "source": "Replit Blog（RSS）",
+          "url": "https://replit.com/blog/encryption-y2k-moment",
+          "links": [
+            {
+              "href": "https://replit.com/blog/encryption-y2k-moment",
+              "label": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

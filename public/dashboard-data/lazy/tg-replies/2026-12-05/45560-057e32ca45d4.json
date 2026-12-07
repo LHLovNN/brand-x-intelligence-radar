@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "thread_id": "45560",
+  "count": 21,
+  "replies": [
+    {
+      "id": "722692",
+      "text": "那看来 256 真出问题了",
+      "time": "14:28",
+      "sender_name": "m4bits",
+      "sender_id": 666914839
+    },
+    {
+      "id": "722693",
+      "time": "14:28",
+      "sender_name": "funny mad pee",
+      "media": [
+        {
+          "type": "image",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-05/comments/c-722693-1.webp",
+          "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-05/comments/c-722693-1-thumb.webp",
+          "width": 1024,
+          "height": 1024,
+          "size_bytes": 30266
+        }
+      ],
+      "sender_id": 8913082275
+    },
+    {
+      "id": "722694",
+      "text": "看不懂，以后免费证书还能用吗？",
+      "time": "14:29",
+      "sender_name": "king boy",
+      "sender_id": 7286284469
+    },
+    {
+      "id": "722695",
+      "text": "看来是已经破了",
+      "time": "14:29",
+      "sender_name": "Beacon",
+      "sender_id": 8081815862
+    },
+    {
+      "id": "722698",
+      "text": "我全都是ecc 256，先拖几个月再说",
+      "time": "14:30",
+      "sender_name": "ㄛ",
+      "sender_id": 259286463
+    },
+    {
+      "id": "722699",
+      "text": "RSA 没先停止，先停止 ECC？",
+      "time": "14:32",
+      "sender_name": "TagKong",
+      "sender_id": 960773207
+    },
+    {
+      "id": "722701",
+      "text": "~~ECC安全性好像 还真比RSA低 因为密钥太短了~~",
+      "time": "14:35",
+      "sender_name": "❄️ Coia 🍥🏳️‍⚧️",
+      "sender_id": 630729873
+    },
+    {
+      "id": "722702",
+      "text": "大的要来了",
+      "time": "14:35",
+      "sender_name": "Exception_0x0194",
+      "sender_id": 5221554988
+    },
+    {
+      "id": "722703",
+      "text": "比特币已经跌📉爆了",
+      "time": "14:36",
+      "sender_name": "吱吱",
+      "sender_id": 5577574686
+    },
+    {
+      "id": "722706",
+      "text": "我弄的",
+      "time": "14:37",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "722708",
+      "text": "那这和我RSA3072有什么关系（",
+      "time": "14:37",
+      "sender_name": "Rick Brown",
+      "sender_id": 1799744739
+    },
+    {
+      "id": "722712",
+      "text": "这是一个非常赶的日期 在证书迁移上前所未有 那根证书怎么办？全换成RSA 搞全链ecc的成小丑了",
+      "time": "14:39",
+      "sender_name": "风扇滑翔翼",
+      "sender_id": 567376438
+    },
+    {
+      "id": "722713",
+      "text": "一句话概括：**浏览器圈子在踩油门逃向“后量子密码”，P-256 这条用了二十年的老曲线被当成了要提前抛弃的东西。**\n分开看这两件事：\n**Chrome**：2027-03-15 起，不再信任符合以下条件的 CA（证书颁发机构）：它们的签名密钥使用 ECDSA P-256。注意，受限制的是 **CA 的密钥**，不是网站自己的证书。如果你的站点证书链中间或根落在 P-256 的 CA 上，就得换一张新证书，最好换成符合 CNSA 1.0 的 CA；否则 Chrome 会弹出全屏拦截页。Google 同时也“强烈建议”网站把自己的服务器密钥从 P-256 挪走，并启用混合 ML-KEM（X25519MLKEM768）密钥交换 [[1]](https://blog.google/security/keeping-https-connections-safe-in-chrome/)。\n**Firefox**：改的是 TLS 握手时“密钥共享”的优先级。能使用后量子混合方案就首选它；用不了的话，把 P-384 提到 X25519 和 P-256 前面。这和“不信任证书”是两码事，帖子把两件事并排写，很容易让人误会 [[7]](https://blog.mozilla.org/en/mozilla/post-quantum-transition/)。\n**背后原因**：NSA 12 月 1 日联合发文建议“立即迁移”后量子密码，理由是“近期发现影响某些在用密码系统安全性”。Mozilla 说具体发现没告诉它，但推测至少有一种广泛部署的非对称密码，已被资源充足的国家级行为体纳入攻击范围；不过官方也明确说这**不是立即的普遍威胁**，而是针对高价值目标的“即时但范围狭窄的威胁” [[7]](https://blog.mozilla.org/en/mozilla/post-quantum-transition/)。\n**你实际要做什么**：绝大多数情况，不需要你做什么。根和中间证书大多已经是 P-384 或 RSA-4096，真正受影响的只是使用 P-256 CA 的那一小部分。只有在自建站点、而且证书链里有 P-256 CA 时，才需要去翻证书链，或者问一下托管商。",
+      "time": "14:39",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "722714",
+      "text": "为什么我觉得NIST可能又梅开二度干坏事呢呢 倒不是阴谋论 因为NIST真干过",
+      "time": "14:40",
+      "sender_name": "Frank Ruan",
+      "sender_id": 1154188299
+    },
+    {
+      "id": "722715",
+      "text": "他就是说要换根🫥 根p256的全部不信任",
+      "time": "14:41",
+      "sender_name": "Frank Ruan",
+      "sender_id": 1154188299
+    },
+    {
+      "id": "722730",
+      "text": "看来真的",
+      "time": "14:57",
+      "sender_name": "joey chen",
+      "sender_id": 969611369
+    },
+    {
+      "id": "722807",
+      "text": "还真是 前车之鉴不得不防啊",
+      "time": "15:25",
+      "sender_name": "ShizkMoon",
+      "sender_id": 8293426343
+    },
+    {
+      "id": "722827",
+      "text": "谷歌自己的不都是p256",
+      "time": "15:32",
+      "sender_name": "kekwa",
+      "sender_id": 628204701
+    },
+    {
+      "id": "722835",
+      "text": "所以说比特币的secp256k1到底能不能挺住",
+      "time": "15:39",
+      "sender_name": "Aegon",
+      "sender_id": 7903971940
+    },
+    {
+      "id": "723170",
+      "text": "acme申请的那个zerossl的根证书是p384的吗?",
+      "time": "17:43",
+      "sender_name": "Amoxicillin",
+      "sender_id": 110755535
+    },
+    {
+      "id": "723212",
+      "text": "比特链的加密算法又不是写死的，现在的问题是，社区有多种后量子加密实现，哪种实现能被社区广泛接受，在量子危机真正爆发前，能完成软分叉。",
+      "time": "18:14",
+      "sender_name": "autognosis",
+      "sender_id": 6939833714
+    }
+  ]
+}
