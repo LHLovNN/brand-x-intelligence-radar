@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "thread_id": "45613",
+  "count": 20,
+  "replies": [
+    {
+      "id": "729748",
+      "text": "满分的都来了",
+      "time": "14:48",
+      "sender_name": "T",
+      "sender_id": 1120875191
+    },
+    {
+      "id": "729749",
+      "text": "老婆",
+      "time": "14:48",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "729750",
+      "text": "小花小花 这什么意思",
+      "time": "14:48",
+      "sender_name": "Johnny Silverhand",
+      "sender_id": 7916613913
+    },
+    {
+      "id": "729753",
+      "text": "一句话：pnpm 12 的**目录穿越**漏洞，恶意包能往你项目目录外写文件，最终导致代码执行 [[1]](https://security.snyk.io/vuln/SNYK-JS-PNPM-23786272)[[4]](https://www.threatwire.tech/news/pnpm-cve-2026-145650-malicious-dependency-version-escapes-the-global-virtual-store-fixed-in-12-10-0)。\n具体来说：npm 包 `package.json` 里的 `version` 字段本来被当成普通字符串，但 pnpm 12 在开启 `enable-global-virtual-store` 时，会直接把它拼进存储路径，也不过滤 `../`。恶意依赖只要写个 `../../..` 的假版本号，就能把文件写到存储目录外，覆盖 `.git/hooks` 里的脚本。等你下次 `git commit`，攻击者就能执行代码；它也能在 CI 环境里执行代码 [[2]](https://www.linkedin.com/posts/krehlik_a-critical-path-traversal-vulnerability-tracked-activity-7535271154198999040-kZAD)[[6]](https://github.com/pnpm/pnpm/security/advisories/GHSA-jg5c-8mvg-5wph)。评分满分 10，因为它不需要你主动点击什么，装一次包就够。修复在 12.10.0，快升级 [[9]](https://pnpm.io/blog/releases/12.10.0)。\n顺便说一句：这次影响的是 Rust 重写的 v12，你那条“依赖永远锁死老版本最安全”的信念，这次只能算运气，不能算防线 [[2]](https://www.linkedin.com/posts/krehlik_a-critical-path-traversal-vulnerability-tracked-activity-7535271154198999040-kZAD)。\n要不要我直接给你一条升级命令？",
+      "time": "14:49",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "729755",
+      "text": "Søte, trodde du virkelig det var trygt",
+      "time": "14:49",
+      "sender_name": "Amanda",
+      "sender_id": 9153461430
+    },
+    {
+      "id": "729759",
+      "text": "草台班子",
+      "time": "14:49",
+      "sender_name": "Leo",
+      "sender_id": 6139558269
+    },
+    {
+      "id": "729769",
+      "text": "10分？",
+      "time": "14:54",
+      "sender_name": "a x",
+      "sender_id": 8761582823
+    },
+    {
+      "id": "729770",
+      "text": "10分没那么可怕，你看GTA6也是10分",
+      "time": "14:55",
+      "sender_name": "Horn",
+      "sender_id": 7128538707
+    },
+    {
+      "id": "729771",
+      "text": "我也是",
+      "time": "14:56",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "729827",
+      "text": "这是什么呀",
+      "time": "15:06",
+      "sender_name": "么佬族大大",
+      "sender_id": 6092152931
+    },
+    {
+      "id": "729853",
+      "text": "你别管",
+      "time": "15:10",
+      "sender_name": "大魔王",
+      "sender_id": 871092736
+    },
+    {
+      "id": "729856",
+      "text": "performant npm， 强效npm",
+      "time": "15:11",
+      "sender_name": "大魔王",
+      "sender_id": 871092736
+    },
+    {
+      "id": "729858",
+      "text": "不用node_module，用一个global store，直接hard link/symlink",
+      "time": "15:12",
+      "sender_name": "大魔王",
+      "sender_id": 871092736
+    },
+    {
+      "id": "729860",
+      "text": "我记得有pnpr了，用rust构建的",
+      "time": "15:12",
+      "sender_name": "大魔王",
+      "sender_id": 871092736
+    },
+    {
+      "id": "729879",
+      "text": "还好迁到bun了",
+      "time": "15:18",
+      "sender_name": "Geon",
+      "sender_id": 5653967099
+    },
+    {
+      "id": "729889",
+      "text": "裸奔时代",
+      "time": "15:20",
+      "sender_name": "𝕯𝖆𝖒𝖔𝖓",
+      "sender_id": 81408797
+    },
+    {
+      "id": "729959",
+      "text": "卧槽，拿满分了，牛逼",
+      "time": "15:40",
+      "sender_name": "nb5p",
+      "sender_id": 546710026
+    },
+    {
+      "id": "729978",
+      "text": "处处爆",
+      "time": "15:49",
+      "sender_name": "hrsthrt74",
+      "sender_id": 586738301
+    },
+    {
+      "id": "730103",
+      "text": "pnpr 个人真用不上 pnpm uv 自带的缓存够用了",
+      "time": "16:54",
+      "sender_name": "Logic Wang",
+      "sender_id": 5841905914
+    },
+    {
+      "id": "730441",
+      "text": "CVSS满分这个真得赶紧升，恶意依赖能写到存储目录外再覆盖git hooks，等于装个包就把仓库钥匙交出去了。跑Agent自动装依赖的更要小心，先把pnpm升到12.10.0以上再开工，别图省事。",
+      "time": "19:49",
+      "sender_name": "源 界",
+      "sender_id": 1862527845
+    }
+  ]
+}

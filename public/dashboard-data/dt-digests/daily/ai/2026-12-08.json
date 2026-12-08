@@ -1,0 +1,230 @@
+{
+  "kind": "ai",
+  "kind_label": "AI 日报",
+  "date": "2026-12-08",
+  "file": "20261208-AI日报.html",
+  "title": "🤖 AI 日报",
+  "hero_date": "2026年12月08日 · 星期二 · 6 个板块 · 15 条内容",
+  "source_url": "https://codew1028.github.io/dt/20261208-AI%E6%97%A5%E6%8A%A5.html",
+  "synced_at": "2026-12-08T00:30:29Z",
+  "original_item_count": 15,
+  "filtered_count": 0,
+  "filter_summary": [],
+  "item_count": 15,
+  "section_count": 6,
+  "sections": [
+    {
+      "title": "⚡ 精选快讯",
+      "count_label": "3 条",
+      "items": [
+        {
+          "title": "Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率",
+          "source": "Ai2 / Allen Institute for AI（RSS）",
+          "url": "https://allenai.org/blog/weather-downscaling",
+          "links": [
+            {
+              "href": "https://allenai.org/blog/weather-downscaling",
+              "label": "Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率"
+            }
+          ]
+        },
+        {
+          "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
+          "source": "X Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "url": "https://x.com/adocomplete/status/2129993310014222790",
+          "links": [
+            {
+              "href": "https://x.com/adocomplete/status/2129993310014222790",
+              "label": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议"
+            }
+          ]
+        },
+        {
+          "title": "Muse 智能体上线欧盟 27 国",
+          "source": "X Muse（Meta 个人智能体官方号） (@Muse)",
+          "url": "https://x.com/Muse/status/2129940740986098044",
+          "links": [
+            {
+              "href": "https://x.com/Muse/status/2129940740986098044",
+              "label": "Muse 智能体上线欧盟 27 国"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "模型发布/更新",
+      "count_label": "1 条",
+      "items": [
+        {
+          "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+          "summary": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。",
+          "source": "X 蚂蚁百灵 (@AntLingAGI)",
+          "url": "https://x.com/AntLingAGI/status/2129983905034100982",
+          "links": [
+            {
+              "href": "https://x.com/AntLingAGI/status/2129983905034100982",
+              "label": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "产品发布/更新",
+      "count_label": "2 条",
+      "items": [
+        {
+          "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+          "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "links": [
+            {
+              "href": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+              "label": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一"
+            }
+          ]
+        },
+        {
+          "title": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
+          "summary": "Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。",
+          "source": "Goodfire Research（网页）",
+          "url": "https://www.goodfire.com/research/kimi-k3-1-monitors",
+          "links": [
+            {
+              "href": "https://www.goodfire.com/research/kimi-k3-1-monitors",
+              "label": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "行业动态",
+      "count_label": "4 条",
+      "items": [
+        {
+          "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
+          "summary": "作者梳理了近期AI与密码学危机的完整时间线。",
+          "source": "公众号 数字生命卡兹克",
+          "url": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
+          "links": [
+            {
+              "href": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
+              "label": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+          "summary": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
+          "source": "TechCrunch AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "links": [
+            {
+              "href": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+              "label": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+          "summary": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
+          "source": "TechCrunch AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "links": [
+            {
+              "href": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+              "label": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录"
+            }
+          ]
+        },
+        {
+          "title": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章",
+          "summary": "Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。",
+          "source": "Suno Blog（网页）",
+          "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+          "links": [
+            {
+              "href": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+              "label": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "论文研究",
+      "count_label": "2 条",
+      "items": [
+        {
+          "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+          "summary": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
+          "source": "英国 AI Security Institute Blog（网页）",
+          "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+          "links": [
+            {
+              "href": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+              "label": "英国 AISI 总结 AI 系统影响人类能力的研究发现"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+          "summary": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+          "source": "Anthropic Research（发表成果 · 网页）",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "links": [
+            {
+              "href": "https://www.anthropic.com/research/social-science-rct",
+              "label": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "技巧与观点",
+      "count_label": "3 条",
+      "items": [
+        {
+          "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+          "summary": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。",
+          "source": "OpenRouter Announcements（RSS）",
+          "url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+          "links": [
+            {
+              "href": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+              "label": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+          "summary": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。",
+          "source": "Claude Blog（网页）",
+          "url": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+          "links": [
+            {
+              "href": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+              "label": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法"
+            }
+          ]
+        },
+        {
+          "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+          "summary": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。",
+          "source": "X Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+          "url": "https://x.com/poteto/status/2130046873268334977",
+          "links": [
+            {
+              "href": "https://x.com/poteto/status/2130046873268334977",
+              "label": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
