@@ -1,0 +1,112 @@
+{
+  "conversation_id": "2129936619767734510",
+  "anchor_post_id": "2129936619767734510",
+  "summary_zh": "前文主要是作者介绍用 Claude Code 人工协助客户做各行业视频，并设想沉淀成视频 Agent/Harness。收录帖把话题落到美业内容产品：口播上传服务器、剪辑后回传下载，强调仍在摸索链路。后续作者补充文本多为微信语音输入。上下文显示为一手开发经验分享，情绪偏探索，未见他人回应或价格信息。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2129936619767734510",
+      "url": "https://x.com/hx831126/status/2129936619767734510",
+      "created_at": "2026-12-07T13:50:37Z",
+      "text": "我正在帮很多客户做视频，涵盖各个行业，有服装、美业，也有手上有产品的商家。目前都是我人工在介入，相当于我把用户的意图、产品、SKU 或用户自己拍的口播，放进了 Claude Code 里一个我长期做视频的 Session 中。\n\n但这并不是放进去告诉它“我要做一个视频”就完了，这个过程需要我多次的人工介入：\n1. 标准沉淀：我每一次做的时候，都会让它记录下来我们的标准；而且每次它做新视频时，都要去查看关于字体、音乐、剪辑、节奏的标准。\n2. 过程干预：在它制作的过程中会发快照，当我看到快照不满意或者觉得有缺点时，我会直接打断它让它调整，这些调整也会记录在我们的经验库里面。\n\n所以我在想，当做视频的任务越来越多的时候，能不能把这件事做成一个类似 Hermes Video 的框架？至少最后不一定要依赖 Claude Code，就能大差不差地完成大多数模板化的视频生成需求。\n\n构想甚至可以把这套 Harness 分化为不同的专业生产体系：\n\n品牌宣传片 Harness、\n商品营销 Harness、\n知识短视频 Harness、\n纪录片 Harness、\n美业视频 Harness。\n\n它们共享底层生产工具，但是具有不同的专业知识、创作方法与评价体系\n\n每做一条满意的视频，都在提高标准化地板，但是整个体系是不标准化天花板，对于模板创作，意图创作，高拟定制，不同场景的不同工作方式。\n\n所以我希望做出来的是一个懂得如何制作视频的 Agent，而不只是一个能够运行视频模板的 Agent。\n\n不管这套框架叫 Harness 还是其他名字，并不重要\n\n视频 2 也是正在做的一个产品，一直是在服务美业的客户。\n\n他们本身的 SaaS 系统已经用了这么多年，没问题，我本来也没想去改或优化。但是他们的内容是需要创作的，这个板块需要去重建。他们每天需要在小红书、朋友圈发布图片和图文，还需要有很多口播和科普知识发在朋友圈、私域或者各个平台。\n\n现在的逻辑是他们拍口播，然后用 Cloud Code 来剪。我做这个产品的逻辑就是：他们把口播传到服务器上，剪好之后再回传到服务器，然后就可以下载或者通过其他方式获取。\n\n哎呀，产品还在做，很多问题都还在摸索探索的过程中。但是链路和路径我自己是通了的，只是最后要让它形成一套框架或者生产链路的话，可能还有很多错要去试、很多问题要去解决。",
+      "original_text": "我正在帮很多客户做视频，涵盖各个行业，有服装、美业，也有手上有产品的商家。目前都是我人工在介入，相当于我把用户的意图、产品、SKU 或用户自己拍的口播，放进了 Claude Code 里一个我长期做视频的 Session 中。\n\n但这并不是放进去告诉它“我要做一个视频”就完了，这个过程需要我多次的人工介入：\n1. 标准沉淀：我每一次做的时候，都会让它记录下来我们的标准；而且每次它做新视频时，都要去查看关于字体、音乐、剪辑、节奏的标准。\n2. 过程干预：在它制作的过程中会发快照，当我看到快照不满意或者觉得有缺点时，我会直接打断它让它调整，这些调整也会记录在我们的经验库里面。\n\n所以我在想，当做视频的任务越来越多的时候，能不能把这件事做成一个类似 Hermes Video 的框架？至少最后不一定要依赖 Claude Code，就能大差不差地完成大多数模板化的视频生成需求。\n\n构想甚至可以把这套 Harness 分化为不同的专业生产体系：\n\n品牌宣传片 Harness、\n商品营销 Harness、\n知识短视频 Harness、\n纪录片 Harness、\n美业视频 Harness。\n\n它们共享底层生产工具，但是具有不同的专业知识、创作方法与评价体系\n\n每做一条满意的视频，都在提高标准化地板，但是整个体系是不标准化天花板，对于模板创作，意图创作，高拟定制，不同场景的不同工作方式。\n\n所以我希望做出来的是一个懂得如何制作视频的 Agent，而不只是一个能够运行视频模板的 Agent。\n\n不管这套框架叫 Harness 还是其他名字，并不重要\n\n视频 2 也是正在做的一个产品，一直是在服务美业的客户。\n\n他们本身的 SaaS 系统已经用了这么多年，没问题，我本来也没想去改或优化。但是他们的内容是需要创作的，这个板块需要去重建。他们每天需要在小红书、朋友圈发布图片和图文，还需要有很多口播和科普知识发在朋友圈、私域或者各个平台。\n\n现在的逻辑是他们拍口播，然后用 Cloud Code 来剪。我做这个产品的逻辑就是：他们把口播传到服务器上，剪好之后再回传到服务器，然后就可以下载或者通过其他方式获取。\n\n哎呀，产品还在做，很多问题都还在摸索探索的过程中。但是链路和路径我自己是通了的，只是最后要让它形成一套框架或者生产链路的话，可能还有很多错要去试、很多问题要去解决。",
+      "translation_zh": "我正在帮很多客户做视频，涵盖各个行业，有服装、美业，也有手上有产品的商家。目前都是我人工在介入，相当于我把用户的意图、产品、SKU 或用户自己拍的口播，放进了 Claude Code 里一个我长期做视频的 Session 中。\n\n但这并不是放进去告诉它“我要做一个视频”就完了，这个过程需要我多次的人工介入：\n1. 标准沉淀：我每一次做的时候，都会让它记录下来我们的标准；而且每次它做新视频时，都要去查看关于字体、音乐、剪辑、节奏的标准。\n2. 过程干预：在它制作的过程中会发快照，当我看到快照不满意或者觉得有缺点时，我会直接打断它让它调整，这些调整也会记录在我们的经验库里面。\n\n所以我在想，当做视频的任务越来越多的时候，能不能把这件事做成一个类似 Hermes Video 的框架？至少最后不一定要依赖 Claude Code，就能大差不差地完成大多数模板化的视频生成需求。\n\n构想甚至可以把这套 Harness 分化为不同的专业生产体系：\n\n品牌宣传片 Harness、\n商品营销 Harness、\n知识短视频 Harness、\n纪录片 Harness、\n美业视频 Harness。\n\n它们共享底层生产工具，但是具有不同的专业知识、创作方法与评价体系\n\n每做一条满意的视频，都在提高标准化地板，但是整个体系是不标准化天花板，对于模板创作，意图创作，高拟定制，不同场景的不同工作方式。\n\n所以我希望做出来的是一个懂得如何制作视频的 Agent，而不只是一个能够运行视频模板的 Agent。\n\n不管这套框架叫 Harness 还是其他名字，并不重要\n\n视频 2 也是正在做的一个产品，一直是在服务美业的客户。\n\n他们本身的 SaaS 系统已经用了这么多年，没问题，我本来也没想去改或优化。但是他们的内容是需要创作的，这个板块需要去重建。他们每天需要在小红书、朋友圈发布图片和图文，还需要有很多口播和科普知识发在朋友圈、私域或者各个平台。\n\n现在的逻辑是他们拍口播，然后用 Cloud Code 来剪。我做这个产品的逻辑就是：他们把口播传到服务器上，剪好之后再回传到服务器，然后就可以下载或者通过其他方式获取。\n\n哎呀，产品还在做，很多问题都还在摸索探索的过程中。但是链路和路径我自己是通了的，只是最后要让它形成一套框架或者生产链路的话，可能还有很多错要去试、很多问题要去解决。",
+      "translation_status": "source_chinese",
+      "author_name": "虎小象",
+      "author_handle": "hx831126",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1908116111545217024/X9F1Has9_normal.jpg",
+      "author_followers": 10057,
+      "author_following": 96,
+      "author_bio": "不过是 Prompt Kiddide 罢了",
+      "author_location": "Guizhou",
+      "author_joined_at": "2023-05-20T23:17:44Z",
+      "author_verified": false,
+      "links": [],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HY8NuJbaAAAqQrX.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HY8NuJbaAAAqQrX.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HY8NuJbaAAAqQrX.jpg",
+          "expanded_url": "https://x.com/hx831126/status/2129936619767734510/video/1"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129936235280162816/img/QGlbN7KGcGzCg-GS.jpg",
+          "type": "video",
+          "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129936235280162816/img/QGlbN7KGcGzCg-GS.jpg",
+          "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2129936235280162816/img/QGlbN7KGcGzCg-GS.jpg",
+          "video_info": {
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration_millis": 89000,
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video-s.twimg.com/amplify_video/2129936235280162816/pl/HaACLc4CD0iJABjL.m3u8?tag=29"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2129936235280162816/vid/avc1/480x270/mJbpvcP5T_SR5nfP.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2129936235280162816/vid/avc1/640x360/W8hQMuc-ziViTcGh.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2129936235280162816/vid/avc1/1280x720/2ODRtpS6vj1r3Tx7.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2129936235280162816/vid/avc1/1920x1080/D7LL-RwFFvJ8Ju1Z.mp4?tag=29"
+              }
+            ]
+          },
+          "expanded_url": "https://x.com/hx831126/status/2129936619767734510/video/2"
+        }
+      ],
+      "metrics": {
+        "likes": 8,
+        "reposts": 0,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 7,
+        "views": 1521
+      }
+    },
+    {
+      "post_id": "2129936763041001924",
+      "url": "https://x.com/hx831126/status/2129936763041001924",
+      "created_at": "2026-12-07T13:51:11Z",
+      "text": "也不知道通顺不通顺，大部分都是利用微信语音输入法口述的。",
+      "original_text": "也不知道通顺不通顺，大部分都是利用微信语音输入法口述的。",
+      "translation_zh": "也不知道通顺不通顺，大部分都是利用微信语音输入法口述的。",
+      "translation_status": "source_chinese",
+      "author_name": "虎小象",
+      "author_handle": "hx831126",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1908116111545217024/X9F1Has9_normal.jpg",
+      "author_followers": 10057,
+      "author_following": 96,
+      "author_bio": "不过是 Prompt Kiddide 罢了",
+      "author_location": "Guizhou",
+      "author_joined_at": "2023-05-20T23:17:44Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 123
+      }
+    }
+  ]
+}

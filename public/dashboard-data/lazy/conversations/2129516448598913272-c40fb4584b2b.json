@@ -1,0 +1,104 @@
+{
+  "conversation_id": "2129516448598913272",
+  "anchor_post_id": "2129516448598913272",
+  "summary_zh": "前文是一篇详细介绍 Guizang Social Card Skill 的工具帖，说明它可把文章、文案或图片排成小红书/微信/Instagram社交卡片，并列出尺寸、安装、模板、许可证和限制。后续有人追问是否负责图片选择，另有人泛泛鼓励。上下文显示信息偏产品说明与使用咨询，情绪中性偏正面，传播价值主要在AI设计工具推荐。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2129516448598913272",
+      "url": "https://x.com/vic_ai_ade/status/2129516448598913272",
+      "created_at": "2026-12-06T10:01:00Z",
+      "text": "A blog post is easy to write. The cover that actually stops a scroll is the part that usually dies in a design tool: the title wraps badly, the photo fights the type, and every slide looks like it came from a different template.\n\nGuizang Social Card Skill is a Claude Code / Codex skill that takes an article, some copy, screenshots, or photos and lays out a set of social cards. The official sizes are Xiaohongshu / Rednote 3:4 carousels at 1080×1440, plus WeChat cover pairs: a 2100×900 hero and a 1080×1080 share card. English and Chinese both work.\n\nThe 1080×1080 square card can go on Instagram as-is. The 3:4 set is built for Rednote. Instagram's preferred feed size is 4:5 (1080×1350), so you may want a crop if you post those as an IG carousel.\n\nTwo visual systems share one workflow. Editorial is magazine-quiet, in the spirit of Monocle or Kinfolk, for stories and travel. Swiss is grid-first, one anchor color, for reviews, tutorials, and AI tools. There are 28 layout skeletons and 10 theme presets, including Ink Classic, Midnight Ink, and IKB Klein Blue.\n\nIt writes a single-file HTML deck from a seed template, then Playwright screenshots each card to PNG. A validator checks overflow, type size, and empty bands, but you should still look at the images yourself.\n\n8,402 stars on GitHub. AGPL-3.0.\n\nInstall from a terminal:\n\nnpx skills add https://t.co/bJXfnFRW21 --skill guizang-social-card-skill\n\nOr clone it yourself:\n\ngit clone https://t.co/2Alxg4UjvM ~/.claude/skills/guizang-social-card-skill\n\nIn the skill folder, install the renderer once, then export a task directory:\n\nnpm install\nnode scripts/render.mjs path/to/task-dir\nA typical prompt:\n\nMake me a Swiss-style Xiaohongshu carousel from this article, 5 cards, IKB blue.\n\nOr:\n\nTurn this article into a WeChat cover pair: 21:9 hero + 1:1 share card, visually consistent.\n\nIf you have no photos, it asks whether you want to supply your own, generate images, or pull from Unsplash, Pexels, Flickr CC, or Wallhaven, and it writes a SOURCES.md. Check licenses before commercial use.\n\nA few limits worth knowing. It doesn't post for you; you get PNGs in output/. Themes stay inside the 10 presets. A custom brand color only works if it passes the contrast check. The AGPL license means modified versions you distribute, including ones you run as a service, have to stay open source.\n\nhttps://t.co/bJXfnFRW21",
+      "original_text": "A blog post is easy to write. The cover that actually stops a scroll is the part that usually dies in a design tool: the title wraps badly, the photo fights the type, and every slide looks like it came from a different template.\n\nGuizang Social Card Skill is a Claude Code / Codex skill that takes an article, some copy, screenshots, or photos and lays out a set of social cards. The official sizes are Xiaohongshu / Rednote 3:4 carousels at 1080×1440, plus WeChat cover pairs: a 2100×900 hero and a 1080×1080 share card. English and Chinese both work.\n\nThe 1080×1080 square card can go on Instagram as-is. The 3:4 set is built for Rednote. Instagram's preferred feed size is 4:5 (1080×1350), so you may want a crop if you post those as an IG carousel.\n\nTwo visual systems share one workflow. Editorial is magazine-quiet, in the spirit of Monocle or Kinfolk, for stories and travel. Swiss is grid-first, one anchor color, for reviews, tutorials, and AI tools. There are 28 layout skeletons and 10 theme presets, including Ink Classic, Midnight Ink, and IKB Klein Blue.\n\nIt writes a single-file HTML deck from a seed template, then Playwright screenshots each card to PNG. A validator checks overflow, type size, and empty bands, but you should still look at the images yourself.\n\n8,402 stars on GitHub. AGPL-3.0.\n\nInstall from a terminal:\n\nnpx skills add https://t.co/bJXfnFRW21 --skill guizang-social-card-skill\n\nOr clone it yourself:\n\ngit clone https://t.co/2Alxg4UjvM ~/.claude/skills/guizang-social-card-skill\n\nIn the skill folder, install the renderer once, then export a task directory:\n\nnpm install\nnode scripts/render.mjs path/to/task-dir\nA typical prompt:\n\nMake me a Swiss-style Xiaohongshu carousel from this article, 5 cards, IKB blue.\n\nOr:\n\nTurn this article into a WeChat cover pair: 21:9 hero + 1:1 share card, visually consistent.\n\nIf you have no photos, it asks whether you want to supply your own, generate images, or pull from Unsplash, Pexels, Flickr CC, or Wallhaven, and it writes a SOURCES.md. Check licenses before commercial use.\n\nA few limits worth knowing. It doesn't post for you; you get PNGs in output/. Themes stay inside the 10 presets. A custom brand color only works if it passes the contrast check. The AGPL license means modified versions you distribute, including ones you run as a service, have to stay open source.\n\nhttps://t.co/bJXfnFRW21",
+      "translation_zh": "一篇博客文章很容易写。真正能让人停止滑动的封面，通常是在设计工具里“死掉”的那部分：标题换行很糟，照片和字体互相打架，而且每一页看起来都像来自不同的模板。\n\nGuizang Social Card Skill 是一个 Claude Code / Codex skill，可以接收一篇文章、一些文案、截图或照片，并排版出一组社交卡片。官方尺寸是 Xiaohongshu / Rednote 的 3:4 轮播图，1080×1440，外加 WeChat 封面组合：一个 2100×900 的主视觉和一个 1080×1080 的分享卡。英文和中文都可以用。\n\n1080×1080 的方形卡片可以原样发布到 Instagram。3:4 的那组是为 Rednote 制作的。Instagram 偏好的信息流尺寸是 4:5（1080×1350），所以如果你把这些作为 IG 轮播发布，可能需要裁切。\n\n两个视觉系统共用一个工作流。Editorial 是安静的杂志风，带有 Monocle 或 Kinfolk 的精神，适合故事和旅行。Swiss 以网格优先、单一锚定色为特点，适合评测、教程和 AI 工具。有 28 个布局骨架和 10 个主题预设，包括 Ink Classic、Midnight Ink 和 IKB Klein Blue。\n\n它会从一个种子模板写出单文件 HTML 卡片组，然后用 Playwright 将每张卡片截图为 PNG。验证器会检查溢出、字号和空白带，但你仍然应该自己查看图片。\n\nGitHub 上有 8,402 颗星。AGPL-3.0。\n\n从终端安装：\n\nnpx skills add https://t.co/bJXfnFRW21 --skill guizang-social-card-skill\n\n或者自己克隆：\n\ngit clone https://t.co/2Alxg4UjvM ~/.claude/skills/guizang-social-card-skill\n\n在 skill 文件夹中，先安装一次渲染器，然后导出一个任务目录：\n\nnpm install\nnode scripts/render.mjs path/to/task-dir\n一个典型提示词：\n\n根据这篇文章为我制作一组 Swiss 风格的 Xiaohongshu 轮播图，5 张卡片，IKB 蓝。\n\n或者：\n\n把这篇文章转成一组 WeChat 封面组合：21:9 主视觉 + 1:1 分享卡，视觉上保持一致。\n\n如果你没有照片，它会询问你是想提供自己的照片、生成图片，还是从 Unsplash、Pexels、Flickr CC 或 Wallhaven 拉取，并会写入一个 SOURCES.md。商业使用前请检查许可证。\n\n有几个限制值得了解。它不会替你发布；你会在 output/ 中得到 PNG。主题保持在 10 个预设内。自定义品牌色只有在通过对比度检查时才可用。AGPL 许可证意味着你分发的修改版本，包括作为服务运行的版本，都必须保持开源。\n\nhttps://t.co/bJXfnFRW21",
+      "translation_status": "translated",
+      "author_name": "Vic | AI Builder",
+      "author_handle": "vic_ai_ade",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2125395726171869184/aYwKfIvy_normal.jpg",
+      "author_followers": 2097,
+      "author_following": 2005,
+      "author_bio": "AI Engineer | meme \nBuilding stuff, breaking stuff, blaming AI.\nAI experiments & digital chaos.\nCreator of https://t.co/Wtatc2sptS",
+      "author_location": "Taiwan",
+      "author_joined_at": "2015-11-11T09:24:21Z",
+      "author_verified": false,
+      "links": [
+        "http://github.com/guizang-social-card-skill",
+        "http://github.com/guizang-social-card-skill.git",
+        "http://github.com/guizang-social-card-skill"
+      ],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HY1mw03bQAA4Zy1.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HY1mw03bQAA4Zy1.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HY1mw03bQAA4Zy1.jpg",
+          "expanded_url": "https://x.com/vic_ai_ade/status/2129516448598913272/photo/1"
+        }
+      ],
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 110
+      }
+    },
+    {
+      "post_id": "2129529451226763315",
+      "url": "https://x.com/NgocNguyen21127/status/2129529451226763315",
+      "created_at": "2026-12-06T10:52:40Z",
+      "text": "@vic_ai_ade Does the skill handle image selection too, or just the layout and typography?",
+      "original_text": "@vic_ai_ade Does the skill handle image selection too, or just the layout and typography?",
+      "translation_zh": "@vic_ai_ade 这个 skill 也处理图片选择吗，还是只处理布局和排版？",
+      "translation_status": "translated",
+      "author_name": "Lily Nguyen",
+      "author_handle": "NgocNguyen21127",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2102598923701698560/MvLEY3y5_normal.jpg",
+      "author_followers": 13407,
+      "author_following": 11550,
+      "author_bio": null,
+      "author_location": null,
+      "author_joined_at": "2024-06-22T02:31:32Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 4
+      }
+    },
+    {
+      "post_id": "2129579290702627276",
+      "url": "https://x.com/chengzhao640/status/2129579290702627276",
+      "created_at": "2026-12-06T14:10:43Z",
+      "text": "@vic_ai_ade A little momentum makes the next step much easier.",
+      "original_text": "@vic_ai_ade A little momentum makes the next step much easier.",
+      "translation_zh": "@vic_ai_ade 一点点势头会让下一步轻松很多。",
+      "translation_status": "translated",
+      "author_name": "ZeroMarginal",
+      "author_handle": "chengzhao640",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1837396556703559680/tfVscUYp_normal.jpg",
+      "author_followers": 7763,
+      "author_following": 7605,
+      "author_bio": null,
+      "author_location": null,
+      "author_joined_at": "2024-09-21T07:39:28Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 5
+      }
+    }
+  ]
+}

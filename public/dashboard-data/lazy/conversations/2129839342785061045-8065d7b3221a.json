@@ -1,0 +1,110 @@
+{
+  "conversation_id": "2129839342785061045",
+  "anchor_post_id": "2129839342785061045",
+  "summary_zh": "前文即作者发布本地 11 平台内容工作台 CreatorHub v0.9.1，围绕二创画质、字幕报错、大视频上传超时、排障脱敏等痛点介绍功能与免费使用。随后作者补充 GitHub、安装包、在线预览、AI Doctor 和指南链接，并求 Star。无他人回应，属于自述式产品推广，情绪正向，真实性可通过链接核验，传播价值主要在工具发布信息。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2129839342785061045",
+      "url": "https://x.com/w3441293738/status/2129839342785061045",
+      "created_at": "2026-12-07T07:24:04Z",
+      "text": "把本地 11 平台内容工作台 CreatorHub 肝到了 v0.9.1，这次直接干掉自媒体人最崩溃的 4 个大坑 👇\n\n以前做批量二创和矩阵分发，最劝退的从来不是没功能，而是：\n❌ 二创成片厚重套框+荧光粉，一眼廉价营销号\n❌ 精简版 FFmpeg 缺 libass 直接字幕报错\n❌ TikTok / YouTube 大视频传到 90% 超时腰斩\n❌ 出了报错几百行日志看不懂，发群求助又怕泄露 Cookie / API Key\n\n这次 v0.9.1 一次性全重做了：\n\n1️⃣ 视频二创画质电影级重构\n砍掉土味方框与冗余底栏，全新 4 套配色主题（原片白金 / 朱砂燃点 / 燕麦奶霜 / 雾蓝深空）+ 1080P 无框高质感 + 标题「仅前 3 秒」黄金钩子；缺 libass 自动无感切 Pillow 2x 透明字幕轨，0 报错 0 丢字幕。\n\n2️⃣ 上线 CreatorHub AI Doctor（在线源码级故障医生）\n工作台一键导出「自动脱敏诊断包 .zip」（自动剥离 Cookie / API Key / 代理密码），拖进去秒出环境体检 + 源码级根因定位 + 修复步骤，甚至一键生成规范 Issue。\n\n3️⃣ 11 平台大视频双阈值稳传引擎\n彻底干掉旧超时死限！实时监听分片流量自动续期（120–3600s 热更新）+ 停滞自动防霸锁 + TikTok 发布按钮三态精准识别。\n\n4️⃣ 底层防崩装甲拉满\n适配 Fingerprint Chromium 150 自动防 Canvas 崩溃、Windows 沙箱闪退自动兜底回退、TikTok 地区受限秒截断保活退避、纯原文 0 改写逐字稿 + 整目录 200 视频（4GB）批量提取。\n\n全流程 100% 本地运行，覆盖抖音 / 小红书 / 海外小红书 / 快手 / 视频号 / TikTok / B站 / IG / X / FB / YouTube，Windows 一键安装，个人免费。\n\nGitHub 源码、免安装在线预览、AI 故障诊断入口全放评论区 👇\n\n顺便做个小调研：你平时做多平台运营，最头疼的是「二创画质土」「大视频传失败」还是「防风控/报错排障」？评论区告诉我，下个版本优先给你卷！\n\n#开源项目 #AI工具 #自媒体矩阵",
+      "original_text": "把本地 11 平台内容工作台 CreatorHub 肝到了 v0.9.1，这次直接干掉自媒体人最崩溃的 4 个大坑 👇\n\n以前做批量二创和矩阵分发，最劝退的从来不是没功能，而是：\n❌ 二创成片厚重套框+荧光粉，一眼廉价营销号\n❌ 精简版 FFmpeg 缺 libass 直接字幕报错\n❌ TikTok / YouTube 大视频传到 90% 超时腰斩\n❌ 出了报错几百行日志看不懂，发群求助又怕泄露 Cookie / API Key\n\n这次 v0.9.1 一次性全重做了：\n\n1️⃣ 视频二创画质电影级重构\n砍掉土味方框与冗余底栏，全新 4 套配色主题（原片白金 / 朱砂燃点 / 燕麦奶霜 / 雾蓝深空）+ 1080P 无框高质感 + 标题「仅前 3 秒」黄金钩子；缺 libass 自动无感切 Pillow 2x 透明字幕轨，0 报错 0 丢字幕。\n\n2️⃣ 上线 CreatorHub AI Doctor（在线源码级故障医生）\n工作台一键导出「自动脱敏诊断包 .zip」（自动剥离 Cookie / API Key / 代理密码），拖进去秒出环境体检 + 源码级根因定位 + 修复步骤，甚至一键生成规范 Issue。\n\n3️⃣ 11 平台大视频双阈值稳传引擎\n彻底干掉旧超时死限！实时监听分片流量自动续期（120–3600s 热更新）+ 停滞自动防霸锁 + TikTok 发布按钮三态精准识别。\n\n4️⃣ 底层防崩装甲拉满\n适配 Fingerprint Chromium 150 自动防 Canvas 崩溃、Windows 沙箱闪退自动兜底回退、TikTok 地区受限秒截断保活退避、纯原文 0 改写逐字稿 + 整目录 200 视频（4GB）批量提取。\n\n全流程 100% 本地运行，覆盖抖音 / 小红书 / 海外小红书 / 快手 / 视频号 / TikTok / B站 / IG / X / FB / YouTube，Windows 一键安装，个人免费。\n\nGitHub 源码、免安装在线预览、AI 故障诊断入口全放评论区 👇\n\n顺便做个小调研：你平时做多平台运营，最头疼的是「二创画质土」「大视频传失败」还是「防风控/报错排障」？评论区告诉我，下个版本优先给你卷！\n\n#开源项目 #AI工具 #自媒体矩阵",
+      "translation_zh": "把本地 11 平台内容工作台 CreatorHub 肝到了 v0.9.1，这次直接干掉自媒体人最崩溃的 4 个大坑 👇\n\n以前做批量二创和矩阵分发，最劝退的从来不是没功能，而是：\n❌ 二创成片厚重套框+荧光粉，一眼廉价营销号\n❌ 精简版 FFmpeg 缺 libass 直接字幕报错\n❌ TikTok / YouTube 大视频传到 90% 超时腰斩\n❌ 出了报错几百行日志看不懂，发群求助又怕泄露 Cookie / API Key\n\n这次 v0.9.1 一次性全重做了：\n\n1️⃣ 视频二创画质电影级重构\n砍掉土味方框与冗余底栏，全新 4 套配色主题（原片白金 / 朱砂燃点 / 燕麦奶霜 / 雾蓝深空）+ 1080P 无框高质感 + 标题「仅前 3 秒」黄金钩子；缺 libass 自动无感切 Pillow 2x 透明字幕轨，0 报错 0 丢字幕。\n\n2️⃣ 上线 CreatorHub AI Doctor（在线源码级故障医生）\n工作台一键导出「自动脱敏诊断包 .zip」（自动剥离 Cookie / API Key / 代理密码），拖进去秒出环境体检 + 源码级根因定位 + 修复步骤，甚至一键生成规范 Issue。\n\n3️⃣ 11 平台大视频双阈值稳传引擎\n彻底干掉旧超时死限！实时监听分片流量自动续期（120–3600s 热更新）+ 停滞自动防霸锁 + TikTok 发布按钮三态精准识别。\n\n4️⃣ 底层防崩装甲拉满\n适配 Fingerprint Chromium 150 自动防 Canvas 崩溃、Windows 沙箱闪退自动兜底回退、TikTok 地区受限秒截断保活退避、纯原文 0 改写逐字稿 + 整目录 200 视频（4GB）批量提取。\n\n全流程 100% 本地运行，覆盖抖音 / 小红书 / 海外小红书 / 快手 / 视频号 / TikTok / B站 / IG / X / FB / YouTube，Windows 一键安装，个人免费。\n\nGitHub 源码、免安装在线预览、AI 故障诊断入口全放评论区 👇\n\n顺便做个小调研：你平时做多平台运营，最头疼的是「二创画质土」「大视频传失败」还是「防风控/报错排障」？评论区告诉我，下个版本优先给你卷！\n\n#开源项目 #AI工具 #自媒体矩阵",
+      "translation_status": "source_chinese",
+      "author_name": "creatorhub开源项目作者",
+      "author_handle": "w3441293738",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2126329960487137280/T8z8K10Y_normal.jpg",
+      "author_followers": 4,
+      "author_following": 0,
+      "author_bio": "https://t.co/UtVW9Qj5mU",
+      "author_location": null,
+      "author_joined_at": "2026-07-29T06:03:04Z",
+      "author_verified": false,
+      "links": [],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129839130251235328/img/xzcU5cHBk7-2OSSX.jpg",
+          "type": "video",
+          "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129839130251235328/img/xzcU5cHBk7-2OSSX.jpg",
+          "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2129839130251235328/img/xzcU5cHBk7-2OSSX.jpg",
+          "video_info": {
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration_millis": 24000,
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video-s.twimg.com/amplify_video/2129839130251235328/pl/TEbFyICm5fwvFJWU.m3u8?tag=29"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2129839130251235328/vid/avc1/480x270/WRWp67UyLqp_KbVH.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2129839130251235328/vid/avc1/640x360/ZWGaODW2RJZngbOq.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2129839130251235328/vid/avc1/1280x720/V5vgdWulODayNumk.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video-s.twimg.com/amplify_video/2129839130251235328/vid/avc1/1920x1080/_GeRNSXq8wpcpvj2.mp4?tag=29"
+              }
+            ]
+          },
+          "expanded_url": "https://x.com/w3441293738/status/2129839342785061045/video/1"
+        }
+      ],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 1,
+        "bookmarks": 0,
+        "views": 229
+      }
+    },
+    {
+      "post_id": "2129839414021103668",
+      "url": "https://x.com/w3441293738/status/2129839414021103668",
+      "created_at": "2026-12-07T07:24:21Z",
+      "text": "👇 全部直达入口（建议先点个书签收藏备查）：\n\n📦 GitHub 仓库 & Windows 一键安装包（v0.9.1）：\nhttps://t.co/UtVW9QjDcs\n\n👀 免安装在线预览（直接点开看界面与交互）：\nhttps://t.co/hri5QOHQXE\n\n🩺 CreatorHub AI Doctor（拖入脱敏诊断包，源码级定位报错）：\nhttps://t.co/aNsS8gOMCX\n\n📖 全 11 平台完整使用指南：\nhttps://t.co/Fq7jgISYGg\n\n觉得有用的话欢迎顺手去 GitHub 点颗 ⭐ Star，就是我继续肝 v1.0 的最大动力！",
+      "original_text": "👇 全部直达入口（建议先点个书签收藏备查）：\n\n📦 GitHub 仓库 & Windows 一键安装包（v0.9.1）：\nhttps://t.co/UtVW9QjDcs\n\n👀 免安装在线预览（直接点开看界面与交互）：\nhttps://t.co/hri5QOHQXE\n\n🩺 CreatorHub AI Doctor（拖入脱敏诊断包，源码级定位报错）：\nhttps://t.co/aNsS8gOMCX\n\n📖 全 11 平台完整使用指南：\nhttps://t.co/Fq7jgISYGg\n\n觉得有用的话欢迎顺手去 GitHub 点颗 ⭐ Star，就是我继续肝 v1.0 的最大动力！",
+      "translation_zh": "👇 全部直达入口（建议先点个书签收藏备查）：\n\n📦 GitHub 仓库 & Windows 一键安装包（v0.9.1）：\nhttps://t.co/UtVW9QjDcs\n\n👀 免安装在线预览（直接点开看界面与交互）：\nhttps://t.co/hri5QOHQXE\n\n🩺 CreatorHub AI Doctor（拖入脱敏诊断包，源码级定位报错）：\nhttps://t.co/aNsS8gOMCX\n\n📖 全 11 平台完整使用指南：\nhttps://t.co/Fq7jgISYGg\n\n觉得有用的话欢迎顺手去 GitHub 点颗 ⭐ Star，就是我继续肝 v1.0 的最大动力！",
+      "translation_status": "source_chinese",
+      "author_name": "creatorhub开源项目作者",
+      "author_handle": "w3441293738",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2126329960487137280/T8z8K10Y_normal.jpg",
+      "author_followers": 4,
+      "author_following": 0,
+      "author_bio": "https://t.co/UtVW9Qj5mU",
+      "author_location": null,
+      "author_joined_at": "2026-07-29T06:03:04Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/3441293738/creatorhub",
+        "https://3441293738.github.io/creatorhub/",
+        "https://creatorhub-help.chatgpt666.com/",
+        "https://3441293738.github.io/creatorhub/guide/"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 16
+      }
+    }
+  ]
+}

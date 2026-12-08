@@ -1,0 +1,128 @@
+{
+  "conversation_id": "2129539156418408819",
+  "anchor_post_id": "2129539156418408819",
+  "summary_zh": "该帖从小红书博主案例谈AI低门槛副业，转向具体商品：8.8元定制动态生日贺卡，称已卖51单，并说明用Claude、ChatGPT、Cursor等生成网页，交付链接和二维码、微信发送。后续有人关注价格，也有人表示可试、适合赚零花钱。上下文显示情绪偏正面，但销量与案例仅为帖主转述，传播点在教程和低成本变现。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2129539156418408819",
+      "url": "https://x.com/Ppayy23/status/2129539156418408819",
+      "created_at": "2026-12-06T11:31:14Z",
+      "text": "在小红书看到一个博主，可以借鉴一下思路 ，门槛很低全都交给AI就行\n\n她8 块 8 一张，已经卖出去 51 单了，是小钱。但是这个不用怎么管。直接开通小红书的行家，发发作品，等着人咨询就行了。\n\n他这种是一张用代码做的会动的贺卡。手机打开，先吹灭蜡烛，蛋糕变成礼物盒，拆开能听到你提前录好的那句话，还能翻你放进去的照片，最后读你写的祝福。生成一个专属二维码，微信直接发过去，连 App 都不用下。\n\n这东西的做法我直接放出来，核心就是一个手机网页，一条提示词就能让 AI 给你写完：\n\n帮我用一个单独的 HTML 文件写一个手机端生日电子贺卡网页，竖屏，全屏。流程是这样：打开先显示一个生日蛋糕，蜡烛是点燃的，带一个「许个愿」按钮；点按钮后进入吹蜡烛环节，提供一个吹气按钮，长按时火焰逐渐变小直到熄灭，熄灭时有烟雾动画；蜡烛灭掉后蛋糕变形成一个礼物盒，点击礼物盒拆开，播放一段录音；然后进入照片页，照片可以左右滑动翻看，每张照片下面配一句话；最后一页是一封祝福信，显示称呼和祝福正文。页面顶部把所有可替换内容集中成一个配置区：称呼、祝福文字、照片数组（图片地址加配文）、录音地址、风格配色，我改配置就能换内容，不要动其他代码。动画用 CSS 和原生 JS 写，不要用框架，要带背景音乐开关，音乐默认关，点开才播。\n\n剩下的条件也不贵，放网页和存照片录音的地方全有免费额度，域名一年几十块。收单之后把买家填的称呼、祝福、照片、录音替换进配置里，生成链接和二维码发过去，他说的一单一码就是这么来的。\n\n东西真不复杂，难的是想到过生日的人愿意为这一分钟的仪式感掏 8 块 8。这种不起眼的小钱，已经有人在闷声赚了。\n\n需要AI 编程工具一个，Claude、ChatGPT、Cursor 都行，上面提示词直接喂。",
+      "original_text": "在小红书看到一个博主，可以借鉴一下思路 ，门槛很低全都交给AI就行\n\n她8 块 8 一张，已经卖出去 51 单了，是小钱。但是这个不用怎么管。直接开通小红书的行家，发发作品，等着人咨询就行了。\n\n他这种是一张用代码做的会动的贺卡。手机打开，先吹灭蜡烛，蛋糕变成礼物盒，拆开能听到你提前录好的那句话，还能翻你放进去的照片，最后读你写的祝福。生成一个专属二维码，微信直接发过去，连 App 都不用下。\n\n这东西的做法我直接放出来，核心就是一个手机网页，一条提示词就能让 AI 给你写完：\n\n帮我用一个单独的 HTML 文件写一个手机端生日电子贺卡网页，竖屏，全屏。流程是这样：打开先显示一个生日蛋糕，蜡烛是点燃的，带一个「许个愿」按钮；点按钮后进入吹蜡烛环节，提供一个吹气按钮，长按时火焰逐渐变小直到熄灭，熄灭时有烟雾动画；蜡烛灭掉后蛋糕变形成一个礼物盒，点击礼物盒拆开，播放一段录音；然后进入照片页，照片可以左右滑动翻看，每张照片下面配一句话；最后一页是一封祝福信，显示称呼和祝福正文。页面顶部把所有可替换内容集中成一个配置区：称呼、祝福文字、照片数组（图片地址加配文）、录音地址、风格配色，我改配置就能换内容，不要动其他代码。动画用 CSS 和原生 JS 写，不要用框架，要带背景音乐开关，音乐默认关，点开才播。\n\n剩下的条件也不贵，放网页和存照片录音的地方全有免费额度，域名一年几十块。收单之后把买家填的称呼、祝福、照片、录音替换进配置里，生成链接和二维码发过去，他说的一单一码就是这么来的。\n\n东西真不复杂，难的是想到过生日的人愿意为这一分钟的仪式感掏 8 块 8。这种不起眼的小钱，已经有人在闷声赚了。\n\n需要AI 编程工具一个，Claude、ChatGPT、Cursor 都行，上面提示词直接喂。",
+      "translation_zh": "在小红书看到一个博主，可以借鉴一下思路 ，门槛很低全都交给AI就行\n\n她8 块 8 一张，已经卖出去 51 单了，是小钱。但是这个不用怎么管。直接开通小红书的行家，发发作品，等着人咨询就行了。\n\n他这种是一张用代码做的会动的贺卡。手机打开，先吹灭蜡烛，蛋糕变成礼物盒，拆开能听到你提前录好的那句话，还能翻你放进去的照片，最后读你写的祝福。生成一个专属二维码，微信直接发过去，连 App 都不用下。\n\n这东西的做法我直接放出来，核心就是一个手机网页，一条提示词就能让 AI 给你写完：\n\n帮我用一个单独的 HTML 文件写一个手机端生日电子贺卡网页，竖屏，全屏。流程是这样：打开先显示一个生日蛋糕，蜡烛是点燃的，带一个「许个愿」按钮；点按钮后进入吹蜡烛环节，提供一个吹气按钮，长按时火焰逐渐变小直到熄灭，熄灭时有烟雾动画；蜡烛灭掉后蛋糕变形成一个礼物盒，点击礼物盒拆开，播放一段录音；然后进入照片页，照片可以左右滑动翻看，每张照片下面配一句话；最后一页是一封祝福信，显示称呼和祝福正文。页面顶部把所有可替换内容集中成一个配置区：称呼、祝福文字、照片数组（图片地址加配文）、录音地址、风格配色，我改配置就能换内容，不要动其他代码。动画用 CSS 和原生 JS 写，不要用框架，要带背景音乐开关，音乐默认关，点开才播。\n\n剩下的条件也不贵，放网页和存照片录音的地方全有免费额度，域名一年几十块。收单之后把买家填的称呼、祝福、照片、录音替换进配置里，生成链接和二维码发过去，他说的一单一码就是这么来的。\n\n东西真不复杂，难的是想到过生日的人愿意为这一分钟的仪式感掏 8 块 8。这种不起眼的小钱，已经有人在闷声赚了。\n\n需要AI 编程工具一个，Claude、ChatGPT、Cursor 都行，上面提示词直接喂。",
+      "translation_status": "source_chinese",
+      "author_name": "芒果大王",
+      "author_handle": "Ppayy23",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2125083998800195585/tD7H5eCk_normal.jpg",
+      "author_followers": 4401,
+      "author_following": 4134,
+      "author_bio": "00后｜进过私塾｜入过行伍\n研究 AI、设计、效率工具与副业变现。\n分享实用干货，也记录猫狗双全的日常。\n保持好奇，持续学习，努力搞钱，认真生活。",
+      "author_location": null,
+      "author_joined_at": "2023-10-06T09:23:47Z",
+      "author_verified": false,
+      "links": [],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HY2kkivb0AAB7Sq.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HY2kkivb0AAB7Sq.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HY2kkivb0AAB7Sq.jpg",
+          "expanded_url": "https://x.com/Ppayy23/status/2129539156418408819/photo/1"
+        }
+      ],
+      "metrics": {
+        "likes": 37,
+        "reposts": 0,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 31,
+        "views": 1827
+      }
+    },
+    {
+      "post_id": "2129541442125344977",
+      "url": "https://x.com/Josu66821/status/2129541442125344977",
+      "created_at": "2026-12-06T11:40:19Z",
+      "text": "@Ppayy23 一张贺卡卖八块八",
+      "original_text": "@Ppayy23 一张贺卡卖八块八",
+      "translation_zh": "@Ppayy23 一张贺卡卖八块八",
+      "translation_status": "source_chinese",
+      "author_name": "来福哥",
+      "author_handle": "Josu66821",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2109836644123832320/DOiR97EG_normal.jpg",
+      "author_followers": 8334,
+      "author_following": 7487,
+      "author_bio": "每天都要开心呀~！！！",
+      "author_location": null,
+      "author_joined_at": "2018-12-09T12:58:37Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 128
+      }
+    },
+    {
+      "post_id": "2129560551999373410",
+      "url": "https://x.com/Sumyhoa/status/2129560551999373410",
+      "created_at": "2026-12-06T12:56:15Z",
+      "text": "@Ppayy23 躺着赚点零花钱确实香",
+      "original_text": "@Ppayy23 躺着赚点零花钱确实香",
+      "translation_zh": "@Ppayy23 躺着赚点零花钱确实香",
+      "translation_status": "source_chinese",
+      "author_name": "Sumy Hoa",
+      "author_handle": "Sumyhoa",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2125412581036961792/b9LWq3qP_normal.jpg",
+      "author_followers": 2721,
+      "author_following": 2638,
+      "author_bio": "FOOD - WEB3 - CRYPTO - CHILL",
+      "author_location": null,
+      "author_joined_at": "2020-10-11T02:47:52Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 104
+      }
+    },
+    {
+      "post_id": "2129687760663658516",
+      "url": "https://x.com/peterli65947598/status/2129687760663658516",
+      "created_at": "2026-12-06T21:21:44Z",
+      "text": "@Ppayy23 确实 可以试试",
+      "original_text": "@Ppayy23 确实 可以试试",
+      "translation_zh": "@Ppayy23 确实 可以试试",
+      "translation_status": "source_chinese",
+      "author_name": "Peterli",
+      "author_handle": "peterli65947598",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2122598917300699136/mZpwDlB0_normal.jpg",
+      "author_followers": 196,
+      "author_following": 312,
+      "author_bio": "关注我呗～我也关注你啊，交个朋友😃\n07 CS 在读\n成长记录📝\n写作|AI|搞钱\n学习投资",
+      "author_location": null,
+      "author_joined_at": "2026-02-24T14:55:36Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 63
+      }
+    }
+  ]
+}
