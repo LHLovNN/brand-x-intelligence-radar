@@ -1,0 +1,123 @@
+{
+  "conversation_id": "2130104798108381455",
+  "anchor_post_id": "2130104798108381455",
+  "summary_zh": "片段未见更早前文。收录帖围绕 Muse 无 Windows 端的使用痛点，介绍用 MuseLink 与 xiaohongshu-mcp 拼接，实现远程连接电脑、操作小红书，并提醒审批和封号风险；话题转向 Muse 兼容性和运营体验。后续三人肯定实用性、安全设计，并认同先用备用号测试，显示情绪偏正向且有方案传播价值。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2130104798108381455",
+      "url": "https://x.com/milesfroqx/status/2130104798108381455",
+      "created_at": "2026-12-08T00:58:53Z",
+      "text": "Muse 没有 Windows 端，照样能让它钻进你的 Windows 电脑帮你运营小红书——靠两个开源项目拼一套\n\n第一件，MuseLink，解决的是「Muse 进不了电脑」\n\n装在电脑上的连接器，授权好文件夹之后生成一个链接和令牌，填进 Muse 的自定义连接器，Muse 就能连上这台电脑：自己找文件、读文件，还能在沙箱里跑命令。Windows、Mac、Linux 三平台都支持，连接走 Tailscale 或 Cloudflare 隧道加密。中高风险操作要审批，人不在电脑旁也没事，手机浏览器打开审批台，输配对码和 PIN 就能远程批，审批台和 Muse 完全隔离，它没法给自己放行\n\n第二件，xiaohongshu-mcp，解决的是「AI 操作不了小红书」\n\n1.7 万星的开源项目，本质是跑在电脑上的一个 MCP 服务，起来之后就能搜笔记、看评论、拉收藏点赞数据，还能写文案、配图、发笔记\n\n两件拼起来就是完整的链路：你在手机上给 Muse 派活，它连进你的 Windows 电脑，指挥电脑上这套服务去搜测评、把评论区的避坑点整理成清单、写好笔记配图发布、再把点赞收藏涨粉数据拉回来复盘。人出门在外，小红书运营照常转\n\n拼装四步：\n1. 电脑上装 MuseLink，按向导授权文件夹、选 Tailscale 连接，生成接入令牌\n2. 打开 Muse 的设置 → 连接器 → 添加自定义连接器，把链接和令牌粘进去\n3. 电脑上把 xiaohongshu-mcp 跑起来（Node.js 22 以上），配好小红书登录 Cookie，只存本地\n4. 回到手机，直接对 Muse 下指令就行\n\n提醒一句：MuseLink 只授权必要的目录，命令执行的审批别图省事全关掉；小红书那个工具不是官方的，项目自己写了有封号风险，主力运营号先别上，拿小号试稳了再说\n\nMuseLink：https://t.co/CkgxY22K0U\nxiaohongshu-mcp：https://t.co/YwZfwCuxPe",
+      "original_text": "Muse 没有 Windows 端，照样能让它钻进你的 Windows 电脑帮你运营小红书——靠两个开源项目拼一套\n\n第一件，MuseLink，解决的是「Muse 进不了电脑」\n\n装在电脑上的连接器，授权好文件夹之后生成一个链接和令牌，填进 Muse 的自定义连接器，Muse 就能连上这台电脑：自己找文件、读文件，还能在沙箱里跑命令。Windows、Mac、Linux 三平台都支持，连接走 Tailscale 或 Cloudflare 隧道加密。中高风险操作要审批，人不在电脑旁也没事，手机浏览器打开审批台，输配对码和 PIN 就能远程批，审批台和 Muse 完全隔离，它没法给自己放行\n\n第二件，xiaohongshu-mcp，解决的是「AI 操作不了小红书」\n\n1.7 万星的开源项目，本质是跑在电脑上的一个 MCP 服务，起来之后就能搜笔记、看评论、拉收藏点赞数据，还能写文案、配图、发笔记\n\n两件拼起来就是完整的链路：你在手机上给 Muse 派活，它连进你的 Windows 电脑，指挥电脑上这套服务去搜测评、把评论区的避坑点整理成清单、写好笔记配图发布、再把点赞收藏涨粉数据拉回来复盘。人出门在外，小红书运营照常转\n\n拼装四步：\n1. 电脑上装 MuseLink，按向导授权文件夹、选 Tailscale 连接，生成接入令牌\n2. 打开 Muse 的设置 → 连接器 → 添加自定义连接器，把链接和令牌粘进去\n3. 电脑上把 xiaohongshu-mcp 跑起来（Node.js 22 以上），配好小红书登录 Cookie，只存本地\n4. 回到手机，直接对 Muse 下指令就行\n\n提醒一句：MuseLink 只授权必要的目录，命令执行的审批别图省事全关掉；小红书那个工具不是官方的，项目自己写了有封号风险，主力运营号先别上，拿小号试稳了再说\n\nMuseLink：https://t.co/CkgxY22K0U\nxiaohongshu-mcp：https://t.co/YwZfwCuxPe",
+      "translation_zh": "Muse 没有 Windows 端，照样能让它钻进你的 Windows 电脑帮你运营小红书——靠两个开源项目拼一套\n\n第一件，MuseLink，解决的是「Muse 进不了电脑」\n\n装在电脑上的连接器，授权好文件夹之后生成一个链接和令牌，填进 Muse 的自定义连接器，Muse 就能连上这台电脑：自己找文件、读文件，还能在沙箱里跑命令。Windows、Mac、Linux 三平台都支持，连接走 Tailscale 或 Cloudflare 隧道加密。中高风险操作要审批，人不在电脑旁也没事，手机浏览器打开审批台，输配对码和 PIN 就能远程批，审批台和 Muse 完全隔离，它没法给自己放行\n\n第二件，xiaohongshu-mcp，解决的是「AI 操作不了小红书」\n\n1.7 万星的开源项目，本质是跑在电脑上的一个 MCP 服务，起来之后就能搜笔记、看评论、拉收藏点赞数据，还能写文案、配图、发笔记\n\n两件拼起来就是完整的链路：你在手机上给 Muse 派活，它连进你的 Windows 电脑，指挥电脑上这套服务去搜测评、把评论区的避坑点整理成清单、写好笔记配图发布、再把点赞收藏涨粉数据拉回来复盘。人出门在外，小红书运营照常转\n\n拼装四步：\n1. 电脑上装 MuseLink，按向导授权文件夹、选 Tailscale 连接，生成接入令牌\n2. 打开 Muse 的设置 → 连接器 → 添加自定义连接器，把链接和令牌粘进去\n3. 电脑上把 xiaohongshu-mcp 跑起来（Node.js 22 以上），配好小红书登录 Cookie，只存本地\n4. 回到手机，直接对 Muse 下指令就行\n\n提醒一句：MuseLink 只授权必要的目录，命令执行的审批别图省事全关掉；小红书那个工具不是官方的，项目自己写了有封号风险，主力运营号先别上，拿小号试稳了再说\n\nMuseLink：https://t.co/CkgxY22K0U\nxiaohongshu-mcp：https://t.co/YwZfwCuxPe",
+      "translation_status": "source_chinese",
+      "author_name": "Miles",
+      "author_handle": "milesfroqx",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2118972448754528256/A8BeVt0A_normal.jpg",
+      "author_followers": 2012,
+      "author_following": 1382,
+      "author_bio": "AI Ι 搞钱 Ι 薅羊毛\n不吃老本，要立新功",
+      "author_location": null,
+      "author_joined_at": "2026-10-30T17:04:14Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/Aenvo/MuseLink",
+        "https://github.com/xpzouying/xiaohongshu-mcp"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 481
+      }
+    },
+    {
+      "post_id": "2130105956197662893",
+      "url": "https://x.com/zhnglyng385641/status/2130105956197662893",
+      "created_at": "2026-12-08T01:03:30Z",
+      "text": "@milesfroqx Muse 没有 Windows 端这事确实烦，靠两个开源项目拼一套，运营小红书都能钻进去，这路子野但实用。",
+      "original_text": "@milesfroqx Muse 没有 Windows 端这事确实烦，靠两个开源项目拼一套，运营小红书都能钻进去，这路子野但实用。",
+      "translation_zh": "@milesfroqx Muse 没有 Windows 端这事确实烦，靠两个开源项目拼一套，运营小红书都能钻进去，这路子野但实用。",
+      "translation_status": "source_chinese",
+      "author_name": "Zzz",
+      "author_handle": "zhnglyng385641",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2114759433293324289/SVf-TGZD_normal.jpg",
+      "author_followers": 4808,
+      "author_following": 4187,
+      "author_bio": "程序员｜AI 实践者\n分享大模型应用、AI 工具实测与 Agent 工作流\n只发自己跑通的，带数据、带原文",
+      "author_location": "Zzz的AI充值网站",
+      "author_joined_at": "2025-01-05T03:32:28Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 8
+      }
+    },
+    {
+      "post_id": "2130108529558348149",
+      "url": "https://x.com/NAHue100700/status/2130108529558348149",
+      "created_at": "2026-12-08T01:13:43Z",
+      "text": "@milesfroqx 这套组合思路挺实用，尤其审批台隔离设计考虑得很周到。",
+      "original_text": "@milesfroqx 这套组合思路挺实用，尤其审批台隔离设计考虑得很周到。",
+      "translation_zh": "@milesfroqx 这套组合思路挺实用，尤其审批台隔离设计考虑得很周到。",
+      "translation_status": "source_chinese",
+      "author_name": "Mrs Florist",
+      "author_handle": "NAHue100700",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2079569331575476224/53P7u55G_normal.jpg",
+      "author_followers": 22899,
+      "author_following": 24329,
+      "author_bio": "Đăng nội dung áp dụng trí tuệ, hài hước và áp dụng cuộc sống",
+      "author_location": null,
+      "author_joined_at": "2025-02-25T07:31:34Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 11
+      }
+    },
+    {
+      "post_id": "2130315738854621264",
+      "url": "https://x.com/mdabdurrahim98/status/2130315738854621264",
+      "created_at": "2026-12-08T14:57:06Z",
+      "text": "@milesfroqx Waiting until it's stable on a secondary account seems smart, testing the 17,000 star service is half the job",
+      "original_text": "@milesfroqx Waiting until it's stable on a secondary account seems smart, testing the 17,000 star service is half the job",
+      "translation_zh": "@milesfroqx 等到它在备用账号上稳定下来再用似乎很明智，测试这个有 17,000 颗星的服务本身就算完成了一半工作",
+      "translation_status": "translated",
+      "author_name": "Vexora ☣",
+      "author_handle": "mdabdurrahim98",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1962139229984784385/gIZuUJGM_normal.jpg",
+      "author_followers": 14812,
+      "author_following": 14733,
+      "author_bio": "Web3 Analyst | Projects, Products & Narratives\nFinding what matters beyond the hype\nAmbassador & Collabs → DM",
+      "author_location": null,
+      "author_joined_at": "2025-02-12T12:18:25Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 3
+      }
+    }
+  ]
+}
