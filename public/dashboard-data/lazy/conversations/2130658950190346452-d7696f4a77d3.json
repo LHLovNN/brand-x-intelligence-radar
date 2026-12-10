@@ -1,0 +1,69 @@
+{
+  "conversation_id": "2130658950190346452",
+  "anchor_post_id": "2130658950190346452",
+  "summary_zh": "前文是 LuckyVerse7 整理 GitHub 上用于小红书运营的 Claude Skills，逐一说明多账号、搜帖、发布、评论分析等功能及安装限制。收录帖把话题落到具体工具能力和使用门槛，而非价格或配送。后续 SmmQian 回应称能省切换成本，但因 Windows、登录维护等问题会谨慎选择，有助判断信息偏中性实测型、传播价值在工具筛选。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2130658950190346452",
+      "url": "https://x.com/LuckyVerse7/status/2130658950190346452",
+      "created_at": "2026-12-09T13:40:54Z",
+      "text": "我翻了 GitHub 才发现，小红书运营的脏活累活，已经有人打包好了。\n找素材、切账号、发笔记、回评论，5 个 Claude Skills 全能干。\n但有 1 个，我劝你先别装。🧵\n作者 hanzhangzzz，xiaohongshu。优点是多账号、搜帖、下载图文视频、提取口播和写文案都能做；缺点是首次登录要 Chrome，也不支持 Windows。\n用法：npx -y skills add hanzhangzzz/agent-skills-zh --skill xiaohongshu --agent claude-code\nhttps://t.co/eDQvKT0s4z\n作者 chang-zy，xiaohongshu-skill。优点是登录、发布、搜索、评论分析和互动比较全；缺点是走浏览器自动化，环境和登录状态要自己维护。\n用法：npx -y skills add chang-zy/xiaohongshu-skill --agent claude-code，装好先启动 Chrome 检查登录。\nhttps://t.co/zyQc3ChAZL\n作者 vivy-yi，xiaohongshu-skills。优点是笔记、短视频、选品和数据分析资料多；缺点是没看到许可证文件，商用前得先确认。\n用法：克隆仓库后在 Claude Code 里添加插件市场，再安装 xiaohongshu-complete-skills。\nhttps://t.co/psMxYoUlbw\n作者 autoclaw-cc，xiaohongshu-mcp-skills。优点是发布、搜索、互动、内容策划拆得清楚；缺点是要先把 xiaohongshu-mcp 服务跑起来。\n用法：把 skills/ 复制到 .claude/skills/，发布时用 /post-to-xhs。\nhttps://t.co/ZdFK8mMzct",
+      "original_text": "我翻了 GitHub 才发现，小红书运营的脏活累活，已经有人打包好了。\n找素材、切账号、发笔记、回评论，5 个 Claude Skills 全能干。\n但有 1 个，我劝你先别装。🧵\n作者 hanzhangzzz，xiaohongshu。优点是多账号、搜帖、下载图文视频、提取口播和写文案都能做；缺点是首次登录要 Chrome，也不支持 Windows。\n用法：npx -y skills add hanzhangzzz/agent-skills-zh --skill xiaohongshu --agent claude-code\nhttps://t.co/eDQvKT0s4z\n作者 chang-zy，xiaohongshu-skill。优点是登录、发布、搜索、评论分析和互动比较全；缺点是走浏览器自动化，环境和登录状态要自己维护。\n用法：npx -y skills add chang-zy/xiaohongshu-skill --agent claude-code，装好先启动 Chrome 检查登录。\nhttps://t.co/zyQc3ChAZL\n作者 vivy-yi，xiaohongshu-skills。优点是笔记、短视频、选品和数据分析资料多；缺点是没看到许可证文件，商用前得先确认。\n用法：克隆仓库后在 Claude Code 里添加插件市场，再安装 xiaohongshu-complete-skills。\nhttps://t.co/psMxYoUlbw\n作者 autoclaw-cc，xiaohongshu-mcp-skills。优点是发布、搜索、互动、内容策划拆得清楚；缺点是要先把 xiaohongshu-mcp 服务跑起来。\n用法：把 skills/ 复制到 .claude/skills/，发布时用 /post-to-xhs。\nhttps://t.co/ZdFK8mMzct",
+      "translation_zh": "我翻了 GitHub 才发现，小红书运营的脏活累活，已经有人打包好了。\n找素材、切账号、发笔记、回评论，5 个 Claude Skills 全能干。\n但有 1 个，我劝你先别装。🧵\n作者 hanzhangzzz，xiaohongshu。优点是多账号、搜帖、下载图文视频、提取口播和写文案都能做；缺点是首次登录要 Chrome，也不支持 Windows。\n用法：npx -y skills add hanzhangzzz/agent-skills-zh --skill xiaohongshu --agent claude-code\nhttps://t.co/eDQvKT0s4z\n作者 chang-zy，xiaohongshu-skill。优点是登录、发布、搜索、评论分析和互动比较全；缺点是走浏览器自动化，环境和登录状态要自己维护。\n用法：npx -y skills add chang-zy/xiaohongshu-skill --agent claude-code，装好先启动 Chrome 检查登录。\nhttps://t.co/zyQc3ChAZL\n作者 vivy-yi，xiaohongshu-skills。优点是笔记、短视频、选品和数据分析资料多；缺点是没看到许可证文件，商用前得先确认。\n用法：克隆仓库后在 Claude Code 里添加插件市场，再安装 xiaohongshu-complete-skills。\nhttps://t.co/psMxYoUlbw\n作者 autoclaw-cc，xiaohongshu-mcp-skills。优点是发布、搜索、互动、内容策划拆得清楚；缺点是要先把 xiaohongshu-mcp 服务跑起来。\n用法：把 skills/ 复制到 .claude/skills/，发布时用 /post-to-xhs。\nhttps://t.co/ZdFK8mMzct",
+      "translation_status": "source_chinese",
+      "author_name": "LuckyVerse7",
+      "author_handle": "LuckyVerse7",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2120398743744954368/SD20-60v_normal.jpg",
+      "author_followers": 6279,
+      "author_following": 5476,
+      "author_bio": "| 经济热点 | 时事新闻 | 娱乐八卦 | \n| AI工具 | 自动化技巧 | 美股玩家 |",
+      "author_location": null,
+      "author_joined_at": "2026-05-29T19:51:50Z",
+      "author_verified": false,
+      "links": [
+        "https://www.skillsdirectory.com/skills/hanzhangzzz-xiaohongshu",
+        "https://github.com/chang-zy/xiaohongshu-skill",
+        "https://github.com/vivy-yi/xiaohongshu-skills.git",
+        "https://github.com/autoclaw-cc/xiaohongshu-mcp-skills/commit/2b85f1c37a5b5fe4e774bb517e3be075a9e6204"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 844
+      }
+    },
+    {
+      "post_id": "2130659089982370022",
+      "url": "https://x.com/SmmQian/status/2130659089982370022",
+      "created_at": "2026-12-09T13:41:27Z",
+      "text": "@LuckyVerse7 找素材切账号发笔记回评论的活儿能打包成 Skill 省了不少手动来回切换的功夫 hanzhangzzz 版本要 Chrome 又不支持 Windows 我手里 Windows 机器就先绕开了 chang-zy 版本要自己维护登录状态听着也得留点耐心",
+      "original_text": "@LuckyVerse7 找素材切账号发笔记回评论的活儿能打包成 Skill 省了不少手动来回切换的功夫 hanzhangzzz 版本要 Chrome 又不支持 Windows 我手里 Windows 机器就先绕开了 chang-zy 版本要自己维护登录状态听着也得留点耐心",
+      "translation_zh": "@LuckyVerse7 找素材切账号发笔记回评论的活儿能打包成 Skill 省了不少手动来回切换的功夫 hanzhangzzz 版本要 Chrome 又不支持 Windows 我手里 Windows 机器就先绕开了 chang-zy 版本要自己维护登录状态听着也得留点耐心",
+      "translation_status": "source_chinese",
+      "author_name": "-SMM-（shaping 薄肌）",
+      "author_handle": "SmmQian",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2104781781635600384/jDYRjtEs_normal.jpg",
+      "author_followers": 1439,
+      "author_following": 2068,
+      "author_bio": "🚀03年 top3计算机直博｜AI ｜大模型\n📈长期交易投资者 (美股/Crypto/a股)\n💻AI 编程、AI企服、AI全链路服务\n💰稳定170%年化\nshape yourself — 成长进步的过程与观点",
+      "author_location": "Berkeley, CA",
+      "author_joined_at": "2024-08-15T11:49:54Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 4
+      }
+    }
+  ]
+}
