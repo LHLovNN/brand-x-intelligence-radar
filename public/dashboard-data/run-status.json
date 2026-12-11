@@ -1,20 +1,20 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-10T00:22:53Z",
-  "window_start": "2026-12-09T00:00:00Z",
-  "window_end": "2026-12-10T00:00:00Z",
-  "window_label": "2026-12-09 08:00 BJT - 2026-12-10 08:00 BJT",
-  "raw_posts": 64,
-  "normalized_posts": 64,
-  "primary_signals": 5,
+  "generated_at": "2026-12-11T00:30:48Z",
+  "window_start": "2026-12-10T00:00:00Z",
+  "window_end": "2026-12-11T00:00:00Z",
+  "window_label": "2026-12-10 08:00 BJT - 2026-12-11 08:00 BJT",
+  "raw_posts": 75,
+  "normalized_posts": 75,
+  "primary_signals": 6,
   "collection_status": {
     "status": "complete",
     "warnings": [],
     "translation": {
       "configured": true,
       "counts": {
-        "translated": 55,
-        "source_chinese": 9
+        "translated": 65,
+        "source_chinese": 10
       },
       "missing_count": 0,
       "fallback_original_count": 0
@@ -22,17 +22,17 @@
   },
   "platform_trends": {
     "status": "complete",
-    "accepted": 41,
+    "accepted": 50,
     "candidates_inspected": 206,
     "warnings": []
   },
   "dashboard_metrics": {
-    "effective_intelligence": 5,
-    "high_risk": 1,
-    "needs_review": 1,
-    "primary_volume": 44,
-    "primary_candidate_volume": 54,
-    "competitor_volume": 10,
-    "negative_share": 20
+    "effective_intelligence": 6,
+    "high_risk": 0,
+    "needs_review": 0,
+    "primary_volume": 45,
+    "primary_candidate_volume": 56,
+    "competitor_volume": 19,
+    "negative_share": 17
   }
 }

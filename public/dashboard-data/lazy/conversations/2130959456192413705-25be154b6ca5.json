@@ -1,0 +1,122 @@
+{
+  "conversation_id": "2130959456192413705",
+  "anchor_post_id": "2130959456192413705",
+  "summary_zh": "前文由作者介绍开源项目 AutoClip，主话题是用 AI 将长播客、访谈、直播自动剪成短视频。收录帖把讨论落到产品功能与成本，强调本地运行、自动字幕封面、多平台导出、免昂贵订阅。后续有人称赞省事，也有人补充高光质量依赖所接 LLM，建议先小样本测试，有助判断舆情偏正面但带真实使用门槛。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2130959456192413705",
+      "url": "https://x.com/JonSunx4rf/status/2130959456192413705",
+      "created_at": "2026-12-10T09:35:00Z",
+      "text": "卧槽！！这个开源项目有点猛，长视频终于不用自己一段一段剪了 🤯\n\n刚挖到一个叫 AutoClip 的项目，号称开源版 OpusClip，专门把播客、访谈、直播回放自动加工成短视频 ⚡\n\n以前：\n\n看到一段两小时的访谈，想剪成 TikTok、YouTube Shorts 或抖音视频。\n\n自己找高光片段、裁切画面、加字幕、做封面、想标题，一套流程下来几个小时就没了 😵\n\n现在：\n\n把视频文件或者链接交给 AutoClip → AI 帮你寻找精彩片段、追踪说话人、调整画面比例、生成字幕和封面，最后导出适合不同平台发布的短视频。\n\n它还有几个很实用的功能：\n\n1️⃣ 自动寻找长视频中的精彩片段\n2️⃣ 支持竖屏裁切和智能画面调整\n3️⃣ 自动生成字幕、标题和封面\n4️⃣ 支持抖音、小红书、TikTok、Reels、YouTube Shorts 等平台\n5️⃣ 支持本地运行，也提供 MCP 和 Agent Skill 接入方式\n\n甚至可以把喜欢的短视频作为参考，提取它的字体、配色和动效，制作自己的可复用模板。\n\n最关键的是，视频剪辑和渲染可以在本地完成，不需要每个月订阅一个昂贵的剪辑服务。\n\n傻瓜安装方式：\n\n直接把下面这个仓库链接发给你的 Muse，让它阅读 Quick Start 和 Agent Skill 文档，检查环境，然后帮你安装 AutoClip 和配置 MCP。\n\n项目地址：\nhttps://t.co/yQZkpL4ipe\n\n平时做短视频、搬运素材二次创作、运营海外账号的兄弟，这个值得研究一下 🔥",
+      "original_text": "卧槽！！这个开源项目有点猛，长视频终于不用自己一段一段剪了 🤯\n\n刚挖到一个叫 AutoClip 的项目，号称开源版 OpusClip，专门把播客、访谈、直播回放自动加工成短视频 ⚡\n\n以前：\n\n看到一段两小时的访谈，想剪成 TikTok、YouTube Shorts 或抖音视频。\n\n自己找高光片段、裁切画面、加字幕、做封面、想标题，一套流程下来几个小时就没了 😵\n\n现在：\n\n把视频文件或者链接交给 AutoClip → AI 帮你寻找精彩片段、追踪说话人、调整画面比例、生成字幕和封面，最后导出适合不同平台发布的短视频。\n\n它还有几个很实用的功能：\n\n1️⃣ 自动寻找长视频中的精彩片段\n2️⃣ 支持竖屏裁切和智能画面调整\n3️⃣ 自动生成字幕、标题和封面\n4️⃣ 支持抖音、小红书、TikTok、Reels、YouTube Shorts 等平台\n5️⃣ 支持本地运行，也提供 MCP 和 Agent Skill 接入方式\n\n甚至可以把喜欢的短视频作为参考，提取它的字体、配色和动效，制作自己的可复用模板。\n\n最关键的是，视频剪辑和渲染可以在本地完成，不需要每个月订阅一个昂贵的剪辑服务。\n\n傻瓜安装方式：\n\n直接把下面这个仓库链接发给你的 Muse，让它阅读 Quick Start 和 Agent Skill 文档，检查环境，然后帮你安装 AutoClip 和配置 MCP。\n\n项目地址：\nhttps://t.co/yQZkpL4ipe\n\n平时做短视频、搬运素材二次创作、运营海外账号的兄弟，这个值得研究一下 🔥",
+      "translation_zh": "卧槽！！这个开源项目有点猛，长视频终于不用自己一段一段剪了 🤯\n\n刚挖到一个叫 AutoClip 的项目，号称开源版 OpusClip，专门把播客、访谈、直播回放自动加工成短视频 ⚡\n\n以前：\n\n看到一段两小时的访谈，想剪成 TikTok、YouTube Shorts 或抖音视频。\n\n自己找高光片段、裁切画面、加字幕、做封面、想标题，一套流程下来几个小时就没了 😵\n\n现在：\n\n把视频文件或者链接交给 AutoClip → AI 帮你寻找精彩片段、追踪说话人、调整画面比例、生成字幕和封面，最后导出适合不同平台发布的短视频。\n\n它还有几个很实用的功能：\n\n1️⃣ 自动寻找长视频中的精彩片段\n2️⃣ 支持竖屏裁切和智能画面调整\n3️⃣ 自动生成字幕、标题和封面\n4️⃣ 支持抖音、小红书、TikTok、Reels、YouTube Shorts 等平台\n5️⃣ 支持本地运行，也提供 MCP 和 Agent Skill 接入方式\n\n甚至可以把喜欢的短视频作为参考，提取它的字体、配色和动效，制作自己的可复用模板。\n\n最关键的是，视频剪辑和渲染可以在本地完成，不需要每个月订阅一个昂贵的剪辑服务。\n\n傻瓜安装方式：\n\n直接把下面这个仓库链接发给你的 Muse，让它阅读 Quick Start 和 Agent Skill 文档，检查环境，然后帮你安装 AutoClip 和配置 MCP。\n\n项目地址：\nhttps://t.co/yQZkpL4ipe\n\n平时做短视频、搬运素材二次创作、运营海外账号的兄弟，这个值得研究一下 🔥",
+      "translation_status": "source_chinese",
+      "author_name": "鱼淼淼",
+      "author_handle": "JonSunx4rf",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2126291191977455616/Xr3M0wnZ_normal.jpg",
+      "author_followers": 5836,
+      "author_following": 5108,
+      "author_bio": "985本大厂辞职\n毕业成为无业游民，选择出来看看机会。\n分享实用AIskill\n学习AI中",
+      "author_location": null,
+      "author_joined_at": "2026-10-26T05:29:27Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/zhouxiaoka/autoclip"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 208
+      }
+    },
+    {
+      "post_id": "2130960390398115879",
+      "url": "https://x.com/tahmena_akter/status/2130960390398115879",
+      "created_at": "2026-12-10T09:38:43Z",
+      "text": "@JonSunx4rf Your kindness never goes unnoticed!",
+      "original_text": "@JonSunx4rf Your kindness never goes unnoticed!",
+      "translation_zh": "@JonSunx4rf 你的善意从未被忽视！",
+      "translation_status": "translated",
+      "author_name": "Tahmena Akter Bristy",
+      "author_handle": "tahmena_akter",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2122738092910301184/7LhTBLuU_normal.jpg",
+      "author_followers": 4729,
+      "author_following": 6760,
+      "author_bio": "🎥 Content Creator\n🔥 Creating. Inspiring. Influencing.\n🌍 Turning Ideas Into Impact\n🤝 Open for Collaborations & Partnerships",
+      "author_location": "Vitória da Conquista, Brasil",
+      "author_joined_at": "2026-08-08T20:01:20Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 9
+      }
+    },
+    {
+      "post_id": "2130961787973709985",
+      "url": "https://x.com/IZp3ddsqzk63818/status/2130961787973709985",
+      "created_at": "2026-12-10T09:44:16Z",
+      "text": "@JonSunx4rf 这工具真省事",
+      "original_text": "@JonSunx4rf 这工具真省事",
+      "translation_zh": "@JonSunx4rf 这工具真省事",
+      "translation_status": "source_chinese",
+      "author_name": "玛卡巴卡来救我",
+      "author_handle": "IZp3ddsqzk63818",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1977579779089170432/j-RC5hxQ_normal.jpg",
+      "author_followers": 12776,
+      "author_following": 12774,
+      "author_bio": "币圈在逃玛卡巴卡｜白天拆解AI与Crypto，晚上研究喝酒与生活。情绪稳定的捡漏小韭菜｜追踪加密市场与AI新趋势，不喊单，只讲人话。",
+      "author_location": "玛卡巴卡来救我",
+      "author_joined_at": "2024-03-10T05:41:05Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 13
+      }
+    },
+    {
+      "post_id": "2131056716414607737",
+      "url": "https://x.com/ThanksuTrump/status/2131056716414607737",
+      "created_at": "2026-12-10T16:01:28Z",
+      "text": "@JonSunx4rf 本地免订阅是真的，但高光片段质量全看你接的LLM，小模型经常选错点，先拿10分钟样本测完再喂长视频更省时间。",
+      "original_text": "@JonSunx4rf 本地免订阅是真的，但高光片段质量全看你接的LLM，小模型经常选错点，先拿10分钟样本测完再喂长视频更省时间。",
+      "translation_zh": "@JonSunx4rf 本地免订阅是真的，但高光片段质量全看你接的LLM，小模型经常选错点，先拿10分钟样本测完再喂长视频更省时间。",
+      "translation_status": "source_chinese",
+      "author_name": "猫投鹰 (鹰哥)",
+      "author_handle": "ThanksuTrump",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2061283513970860032/Ndq5Vqxe_normal.jpg",
+      "author_followers": 50823,
+      "author_following": 35050,
+      "author_bio": "值得关注的友好型P+账号｜爱好寻找Alpha｜超级个体 Ai X Crypto｜既懂投资，又懂投机｜看得远，出手准。｜一年出手两三次足矣｜插件放这了 https://t.co/bqMGr3Irhj｜群 https://t.co/OTWMIguhbw (骗子多不要相信私聊必须X确认身份)",
+      "author_location": "距离你0.08km",
+      "author_joined_at": "2024-11-30T11:47:10Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 4
+      }
+    }
+  ]
+}

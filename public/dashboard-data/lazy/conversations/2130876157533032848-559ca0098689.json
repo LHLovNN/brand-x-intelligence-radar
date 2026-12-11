@@ -1,0 +1,99 @@
+{
+  "conversation_id": "2130876157533032848",
+  "anchor_post_id": "2130876157533032848",
+  "summary_zh": "前文是博主整理给公众号、网文作者的6个免费开源AI工具，逐一介绍Horizon、AIWriteX等功能、许可、星标和变现用法，把话题落到具体产品体验与使用成本（自备大模型Key）。后续有人收藏并追问多工具串联、Key重配问题，也有人认可Horizon选题去重实用，说明讨论偏真实使用兴趣，情绪正向，传播价值在工具清单与经验补充。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2130876157533032848",
+      "url": "https://x.com/aimusheng/status/2130876157533032848",
+      "created_at": "2026-12-10T04:04:00Z",
+      "text": "写公众号、写网文的先存：6个免费开源AI，选题到定稿一条龙\n\n一个人撑一个号，请不起助理，找选题刷半天手机，排版再磨一小时。\n\n这6个分别管选题、成稿、写小说、排版、润色和查资料，自备一个大模型Key就能跑。\n\n1️⃣Horizon——选题雷达，每天把值得写的热点先筛好。\n\n⭐ 15,843｜MIT\n\n它同时盯RSS、Hacker News、Reddit、X、GitHub等9类来源，AI按0–10分打分、去重，生成带背景的中英双语简报，推到邮箱、飞书、微信。\n\n变现：卖垂直选题简报；给企业做舆情日报；靠热点日更；接品牌选题顾问。\n\n🔗 https://t.co/ofnfbo06m1\n\n2️⃣AIWriteX——公众号长文成稿机，从热点到发布一口气走完。\n\n⭐ 2,403｜Apache-2.0\n\nCrewAI多智能体：研究员找素材、作家写正文、审核员把关、设计师配图；内置23种排版样式、40种图片模板、24个短内容场景。成稿可发公众号、小红书、百家号、头条等6个平台。\n\n变现：代运营出稿；矩阵号量产；卖赛道模板包；给小企业做内容外包。\n\n🔗 https://t.co/EUzWBygstv\n\n3️⃣InkOS——网文工作台，长篇写几百章也不乱设定。\n\n⭐ 11,698｜AGPL-3.0\n\n从创作简报建书，自动生成世界观、角色、卷纲和章节意图，伏笔与人物状态由系统记账；内置20个专业技能，覆盖长篇、短篇、剧本、同人等形态，还带审稿、文风仿写和封面生成。\n\n变现：网文连载冲量；短剧剧本接单；同人番外定制；IP内容包代工。\n\n🔗 https://t.co/hlczFT2NQI\n\n4️⃣doocs/md——公众号排版编辑器，写完粘过去就是成稿样式。\n\n⭐ 13,592｜WTFPL\n\nMarkdown写正文，实时渲染成微信图文样式，主题和CSS可自定义，公式KaTeX、流程图Mermaid都支持；图片能传GitHub、阿里云等13种图床。还集成了DeepSeek、通义千问、混元等模型，还能AI续写润色。\n\n变现：付费排版；卖排版模板；技术号图文代工；企业号排版培训。\n\n🔗 https://t.co/oEYrAUmqA0\n\n5️⃣Lynote Humanize Text——润色改写管线，把AI初稿改顺改自然。\n\n⭐ 3,478｜MIT\n\n它把改写拆成四步留痕：两次大模型改写加两次跨语言翻译跳转，每一步中间稿都能看；三档对应轻改到深改，默认接DeepSeek，也能换其他兼容接口。命令行、n8n、Docker都能跑，适合批量改稿。\n\n变现：润色服务收费；批量改写矩阵文案；搭付费润色工具；接品牌改写单。\n\n🔗 https://t.co/2MWuzEpDnl\n\n6️⃣MaxKB——旧稿资料建成知识库，写新稿随问随调。\n\n⭐ 23,289｜GPL-3.0\n\n往期文章、采访稿、PDF、网页传进去，它自动拆分、向量化建成RAG知识库，提问就按你的资料回答；支持DeepSeek、Qwen、Claude、Gemini等模型切换。问答应用能零代码嵌进网站或公众号菜单，给读者自助答疑。\n\n变现：给企业搭知识库；卖资料问答服务；给课程号做答疑助手；帮博主做付费知识库。\n\n🔗 https://t.co/eiFpjU2SQ9\n\n写作者拼到最后，拼的是谁先把重复劳动交出去。\n\n做内容：先用Horizon定选题、AIWriteX出初稿，更文量翻一倍。\n\n做产品：MaxKB知识库加doocs/md排版，包成“小号工具包”卖给同行。\n\n做服务：接润色、排版、知识库搭建三类小单，从身边写号的朋友接起。\n\n你写一篇稿子，最耗时间的是选题、码字，还是排版润色？",
+      "original_text": "写公众号、写网文的先存：6个免费开源AI，选题到定稿一条龙\n\n一个人撑一个号，请不起助理，找选题刷半天手机，排版再磨一小时。\n\n这6个分别管选题、成稿、写小说、排版、润色和查资料，自备一个大模型Key就能跑。\n\n1️⃣Horizon——选题雷达，每天把值得写的热点先筛好。\n\n⭐ 15,843｜MIT\n\n它同时盯RSS、Hacker News、Reddit、X、GitHub等9类来源，AI按0–10分打分、去重，生成带背景的中英双语简报，推到邮箱、飞书、微信。\n\n变现：卖垂直选题简报；给企业做舆情日报；靠热点日更；接品牌选题顾问。\n\n🔗 https://t.co/ofnfbo06m1\n\n2️⃣AIWriteX——公众号长文成稿机，从热点到发布一口气走完。\n\n⭐ 2,403｜Apache-2.0\n\nCrewAI多智能体：研究员找素材、作家写正文、审核员把关、设计师配图；内置23种排版样式、40种图片模板、24个短内容场景。成稿可发公众号、小红书、百家号、头条等6个平台。\n\n变现：代运营出稿；矩阵号量产；卖赛道模板包；给小企业做内容外包。\n\n🔗 https://t.co/EUzWBygstv\n\n3️⃣InkOS——网文工作台，长篇写几百章也不乱设定。\n\n⭐ 11,698｜AGPL-3.0\n\n从创作简报建书，自动生成世界观、角色、卷纲和章节意图，伏笔与人物状态由系统记账；内置20个专业技能，覆盖长篇、短篇、剧本、同人等形态，还带审稿、文风仿写和封面生成。\n\n变现：网文连载冲量；短剧剧本接单；同人番外定制；IP内容包代工。\n\n🔗 https://t.co/hlczFT2NQI\n\n4️⃣doocs/md——公众号排版编辑器，写完粘过去就是成稿样式。\n\n⭐ 13,592｜WTFPL\n\nMarkdown写正文，实时渲染成微信图文样式，主题和CSS可自定义，公式KaTeX、流程图Mermaid都支持；图片能传GitHub、阿里云等13种图床。还集成了DeepSeek、通义千问、混元等模型，还能AI续写润色。\n\n变现：付费排版；卖排版模板；技术号图文代工；企业号排版培训。\n\n🔗 https://t.co/oEYrAUmqA0\n\n5️⃣Lynote Humanize Text——润色改写管线，把AI初稿改顺改自然。\n\n⭐ 3,478｜MIT\n\n它把改写拆成四步留痕：两次大模型改写加两次跨语言翻译跳转，每一步中间稿都能看；三档对应轻改到深改，默认接DeepSeek，也能换其他兼容接口。命令行、n8n、Docker都能跑，适合批量改稿。\n\n变现：润色服务收费；批量改写矩阵文案；搭付费润色工具；接品牌改写单。\n\n🔗 https://t.co/2MWuzEpDnl\n\n6️⃣MaxKB——旧稿资料建成知识库，写新稿随问随调。\n\n⭐ 23,289｜GPL-3.0\n\n往期文章、采访稿、PDF、网页传进去，它自动拆分、向量化建成RAG知识库，提问就按你的资料回答；支持DeepSeek、Qwen、Claude、Gemini等模型切换。问答应用能零代码嵌进网站或公众号菜单，给读者自助答疑。\n\n变现：给企业搭知识库；卖资料问答服务；给课程号做答疑助手；帮博主做付费知识库。\n\n🔗 https://t.co/eiFpjU2SQ9\n\n写作者拼到最后，拼的是谁先把重复劳动交出去。\n\n做内容：先用Horizon定选题、AIWriteX出初稿，更文量翻一倍。\n\n做产品：MaxKB知识库加doocs/md排版，包成“小号工具包”卖给同行。\n\n做服务：接润色、排版、知识库搭建三类小单，从身边写号的朋友接起。\n\n你写一篇稿子，最耗时间的是选题、码字，还是排版润色？",
+      "translation_zh": "写公众号、写网文的先存：6个免费开源AI，选题到定稿一条龙\n\n一个人撑一个号，请不起助理，找选题刷半天手机，排版再磨一小时。\n\n这6个分别管选题、成稿、写小说、排版、润色和查资料，自备一个大模型Key就能跑。\n\n1️⃣Horizon——选题雷达，每天把值得写的热点先筛好。\n\n⭐ 15,843｜MIT\n\n它同时盯RSS、Hacker News、Reddit、X、GitHub等9类来源，AI按0–10分打分、去重，生成带背景的中英双语简报，推到邮箱、飞书、微信。\n\n变现：卖垂直选题简报；给企业做舆情日报；靠热点日更；接品牌选题顾问。\n\n🔗 https://t.co/ofnfbo06m1\n\n2️⃣AIWriteX——公众号长文成稿机，从热点到发布一口气走完。\n\n⭐ 2,403｜Apache-2.0\n\nCrewAI多智能体：研究员找素材、作家写正文、审核员把关、设计师配图；内置23种排版样式、40种图片模板、24个短内容场景。成稿可发公众号、小红书、百家号、头条等6个平台。\n\n变现：代运营出稿；矩阵号量产；卖赛道模板包；给小企业做内容外包。\n\n🔗 https://t.co/EUzWBygstv\n\n3️⃣InkOS——网文工作台，长篇写几百章也不乱设定。\n\n⭐ 11,698｜AGPL-3.0\n\n从创作简报建书，自动生成世界观、角色、卷纲和章节意图，伏笔与人物状态由系统记账；内置20个专业技能，覆盖长篇、短篇、剧本、同人等形态，还带审稿、文风仿写和封面生成。\n\n变现：网文连载冲量；短剧剧本接单；同人番外定制；IP内容包代工。\n\n🔗 https://t.co/hlczFT2NQI\n\n4️⃣doocs/md——公众号排版编辑器，写完粘过去就是成稿样式。\n\n⭐ 13,592｜WTFPL\n\nMarkdown写正文，实时渲染成微信图文样式，主题和CSS可自定义，公式KaTeX、流程图Mermaid都支持；图片能传GitHub、阿里云等13种图床。还集成了DeepSeek、通义千问、混元等模型，还能AI续写润色。\n\n变现：付费排版；卖排版模板；技术号图文代工；企业号排版培训。\n\n🔗 https://t.co/oEYrAUmqA0\n\n5️⃣Lynote Humanize Text——润色改写管线，把AI初稿改顺改自然。\n\n⭐ 3,478｜MIT\n\n它把改写拆成四步留痕：两次大模型改写加两次跨语言翻译跳转，每一步中间稿都能看；三档对应轻改到深改，默认接DeepSeek，也能换其他兼容接口。命令行、n8n、Docker都能跑，适合批量改稿。\n\n变现：润色服务收费；批量改写矩阵文案；搭付费润色工具；接品牌改写单。\n\n🔗 https://t.co/2MWuzEpDnl\n\n6️⃣MaxKB——旧稿资料建成知识库，写新稿随问随调。\n\n⭐ 23,289｜GPL-3.0\n\n往期文章、采访稿、PDF、网页传进去，它自动拆分、向量化建成RAG知识库，提问就按你的资料回答；支持DeepSeek、Qwen、Claude、Gemini等模型切换。问答应用能零代码嵌进网站或公众号菜单，给读者自助答疑。\n\n变现：给企业搭知识库；卖资料问答服务；给课程号做答疑助手；帮博主做付费知识库。\n\n🔗 https://t.co/eiFpjU2SQ9\n\n写作者拼到最后，拼的是谁先把重复劳动交出去。\n\n做内容：先用Horizon定选题、AIWriteX出初稿，更文量翻一倍。\n\n做产品：MaxKB知识库加doocs/md排版，包成“小号工具包”卖给同行。\n\n做服务：接润色、排版、知识库搭建三类小单，从身边写号的朋友接起。\n\n你写一篇稿子，最耗时间的是选题、码字，还是排版润色？",
+      "translation_status": "source_chinese",
+      "author_name": "ai木生",
+      "author_handle": "aimusheng",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2121054788364439552/YmA0bbNS_normal.jpg",
+      "author_followers": 6378,
+      "author_following": 5561,
+      "author_bio": "全网粉丝130W，来X从0开始，挖掘互联网宝藏工具，分享有趣的AI内容和信息，提升认知，努力搞钱，科技、投资、商业、财经",
+      "author_location": null,
+      "author_joined_at": "2012-10-01T13:22:54Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/Thysrael/Horizon",
+        "https://github.com/iniwap/AIWriteX",
+        "https://github.com/Narcooo/inkos",
+        "https://github.com/doocs/md",
+        "https://github.com/lynote-ai/humanize-text",
+        "https://github.com/1Panel-dev/MaxKB"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 7,
+        "reposts": 1,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 7,
+        "views": 618
+      }
+    },
+    {
+      "post_id": "2130878354777936245",
+      "url": "https://x.com/zhanglin0829/status/2130878354777936245",
+      "created_at": "2026-12-10T04:12:44Z",
+      "text": "@aimusheng 存了。说真的，开源工具最烦的不是装，是Key一换全得重配。有没有人试过把几个串成一条流水线？🤔",
+      "original_text": "@aimusheng 存了。说真的，开源工具最烦的不是装，是Key一换全得重配。有没有人试过把几个串成一条流水线？🤔",
+      "translation_zh": "@aimusheng 存了。说真的，开源工具最烦的不是装，是Key一换全得重配。有没有人试过把几个串成一条流水线？🤔",
+      "translation_status": "source_chinese",
+      "author_name": "阿哲创客",
+      "author_handle": "zhanglin0829",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2116426379759853568/tVmmN78D_normal.jpg",
+      "author_followers": 3045,
+      "author_following": 3860,
+      "author_bio": "80后创客｜天天挖新鲜事｜AI 实测与搞钱观察",
+      "author_location": "山东",
+      "author_joined_at": "2026-08-29T15:48:54Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 10
+      }
+    },
+    {
+      "post_id": "2130888478661702034",
+      "url": "https://x.com/likebookmark/status/2130888478661702034",
+      "created_at": "2026-12-10T04:52:57Z",
+      "text": "@aimusheng 我最耗的是选题，Horizon这个打分去重听着挺实用。",
+      "original_text": "@aimusheng 我最耗的是选题，Horizon这个打分去重听着挺实用。",
+      "translation_zh": "@aimusheng 我最耗的是选题，Horizon这个打分去重听着挺实用。",
+      "translation_status": "source_chinese",
+      "author_name": "likebookmark.com",
+      "author_handle": "likebookmark",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1587451501990944768/tSzVgTmM_normal.jpg",
+      "author_followers": 8088,
+      "author_following": 6699,
+      "author_bio": "11年跨境营销老兵\nX运营经验丨Ai付费玩家丨非币圈投资\n蓝 V 账号 & 粉丝账号内容诊断测评第一人\n活人互动丨新人交流丨原创内容丨副业搞钱",
+      "author_location": null,
+      "author_joined_at": "2014-11-16T09:11:45Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 8
+      }
+    }
+  ]
+}

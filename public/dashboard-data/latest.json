@@ -1,202 +1,83 @@
 {
   "title": "Brand X Intelligence Radar",
-  "generated_at": "2026-12-10T00:02:44Z",
-  "generated_at_label": "2026-12-10 08:02 BJT",
-  "report_date": "2026-12-10",
+  "generated_at": "2026-12-11T00:03:18Z",
+  "generated_at_label": "2026-12-11 08:03 BJT",
+  "report_date": "2026-12-11",
   "report_window": "Past 24 hours",
-  "window_label": "2026-12-09 08:00 BJT - 2026-12-10 08:00 BJT",
+  "window_label": "2026-12-10 08:00 BJT - 2026-12-11 08:00 BJT",
   "health": "normal",
   "metrics": {
-    "effective_intelligence": 5,
-    "high_risk": 1,
-    "needs_review": 1,
-    "primary_volume": 44,
-    "primary_candidate_volume": 54,
-    "competitor_volume": 10,
-    "negative_share": 20
+    "effective_intelligence": 6,
+    "high_risk": 0,
+    "needs_review": 0,
+    "primary_volume": 45,
+    "primary_candidate_volume": 56,
+    "competitor_volume": 19,
+    "negative_share": 17
   },
   "executive_summary": {
-    "headline": "今日最高优先级主品牌舆情为：Fulfillment and after-sales risk discussion。",
-    "risk": "Overall risk is high with IPS 78.",
-    "action": "建议动作：PR 准备回应。样例竞品基线讨论涉及 refund and delivery。"
+    "headline": "今日最高优先级主品牌舆情为：Corporate, market and strategy discussion。",
+    "risk": "Overall risk is medium with IPS 73.",
+    "action": "建议动作：背景观察。样例竞品基线讨论涉及 refund and delivery。"
   },
   "top_intelligence": [
     {
-      "cluster_id": "primary-signal-003",
-      "title": "Fulfillment and after-sales risk discussion",
-      "summary": "2 related posts discuss refund, return, delivery or after-sales issues.",
-      "summary_zh": "相关讨论涉及退款、退货、配送或售后体验风险。",
-      "lead_post": {
-        "post_id": "2130725490004504743",
-        "created_at": "2026-12-09T18:05:18Z",
-        "author": {
-          "id": "1196536988523999237",
-          "handle": "flintpostoffice",
-          "name": "Flint Post Office",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1208128838296842244/rAt-kwE1_normal.png",
-          "followers": 4,
-          "following": 15,
-          "bio": "Flint Post Office is your local friendly Post Office that will cater for all you everyday needs from postage, banking, travel and much more!",
-          "location": "39-41 Church Street, CH65AD",
-          "joined_at": "2019-11-18T21:13:55Z",
-          "verified": false
-        },
-        "author_name": "Flint Post Office",
-        "author_handle": "flintpostoffice",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/1208128838296842244/rAt-kwE1_normal.png",
-        "author_followers": 4,
-        "author_following": 15,
-        "author_bio": "Flint Post Office is your local friendly Post Office that will cater for all you everyday needs from postage, banking, travel and much more!",
-        "author_location": "39-41 Church Street, CH65AD",
-        "author_joined_at": "2019-11-18T21:13:55Z",
-        "author_verified": false,
-        "url": "https://x.com/flintpostoffice/status/2130725490004504743",
-        "reply_to_post_id": null,
-        "reply_to_handle": null,
-        "quoted_post_id": null,
-        "conversation_id": "2130725490004504743",
-        "conversation_context": {},
-        "language": "en",
-        "text": "Shopping with Joybuy?\n\nWe're excited to say that you can now collect and return parcels right here at our branch. \n\nChoose our Post Office at the Joybuy checkout, collect when it's convenient, and let us take care of the rest. https://t.co/sKT6LcQiay",
-        "clean_text": "Shopping with Joybuy?\n\nWe're excited to say that you can now collect and return parcels right here at our branch. \n\nChoose our Post Office at the Joybuy checkout, collect when it's convenient, and let us take care of the rest.",
-        "links": [],
-        "translation_zh": "在 Joybuy 购物？\n\n我们很高兴地宣布，你现在可以就在我们的网点领取和退回包裹。\n\n在 Joybuy 结账时选择我们的 Post Office，方便时来领取，剩下的就交给我们。",
-        "translation_status": "translated",
-        "summary_zh": "用户讨论物流、配送或包裹追踪体验。",
-        "metrics": {
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
-          "quotes": 0,
-          "bookmarks": 0,
-          "views": 0
-        },
-        "media": [
-          {
-            "url": "https://pbs.twimg.com/media/HZHbiokXsAAT7aU.jpg",
-            "type": "photo",
-            "preview_image_url": "https://pbs.twimg.com/media/HZHbiokXsAAT7aU.jpg",
-            "media_url_https": "https://pbs.twimg.com/media/HZHbiokXsAAT7aU.jpg",
-            "expanded_url": "https://x.com/flintpostoffice/status/2130725490004504743/photo/1"
-          }
-        ]
-      },
-      "topic": "fulfillment_risk",
-      "risk_types": [
-        "fulfillment",
-        "after_sales",
-        "delivery"
-      ],
-      "opportunity_types": [],
-      "post_count": 2,
-      "first_seen_at": "2026-12-09T02:40:00Z",
-      "last_seen_at": "2026-12-09T18:05:18Z",
-      "metrics": {
-        "total_likes": 354,
-        "total_reposts": 53,
-        "total_replies": 23,
-        "total_quotes": 1,
-        "total_bookmarks": 461,
-        "total_views": 89622,
-        "max_author_followers": 204,
-        "public_interactions": 431
-      },
-      "score": {
-        "ips": 78,
-        "level": "high",
-        "brand_relevance": 90,
-        "risk_or_opportunity_intensity": 78,
-        "current_impact": 70,
-        "future_potential": 56,
-        "credibility": 84,
-        "business_impact": 86,
-        "urgency": 85,
-        "sentiment": "negative",
-        "confidence": 0.81,
-        "recommended_action": "PR 准备回应",
-        "risk_labels": [
-          "fulfillment",
-          "after_sales",
-          "delivery"
-        ],
-        "opportunity_labels": [],
-        "special_flags": [],
-        "explanation": "退款议题直接影响信任与支付体验，当前影响力 70，未来发酵潜力 56，可信度 84。"
-      },
-      "evidence_counts": {
-        "origin": 1,
-        "stakeholders": 0,
-        "popular": 2,
-        "amplifiers": 0,
-        "latest": 2,
-        "supporting_evidence": 0,
-        "contradicting_evidence": 0
-      }
-    },
-    {
-      "cluster_id": "primary-signal-001",
+      "cluster_id": "primary-signal-002",
       "title": "Corporate, market and strategy discussion",
-      "summary": "10 related posts discuss corporate, market or strategy context.",
+      "summary": "8 related posts discuss corporate, market or strategy context.",
       "summary_zh": "相关讨论涉及公司、资本市场、战略或行业报告背景。",
       "lead_post": {
-        "post_id": "2130668882994286618",
-        "created_at": "2026-12-09T14:20:22Z",
+        "post_id": "2130829895655927883",
+        "created_at": "2026-12-10T01:00:10Z",
         "author": {
-          "id": "1423269876718731276",
-          "handle": "MSBIntel",
-          "name": "MSB Intel",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2033834177288945664/xx3Jq-Am_normal.jpg",
-          "followers": 48597,
-          "following": 84,
-          "bio": "Industry leading commentary on markets, macro, and emerging tech.\nEmail us: contact@msbintel.com",
-          "location": null,
-          "joined_at": "2021-08-05T13:09:41Z",
+          "id": "1189879401640382466",
+          "handle": "Team1JP",
+          "name": "Team1 Japan",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2110313780693598208/tXbhAUkF_normal.jpg",
+          "followers": 5282,
+          "following": 166,
+          "bio": "Building the home for community, builders, and startups in Japan.\n\nAccount managed by @avaxteam1",
+          "location": "日本",
+          "joined_at": "2019-10-31T12:19:00Z",
           "verified": false
         },
-        "author_name": "MSB Intel",
-        "author_handle": "MSBIntel",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/2033834177288945664/xx3Jq-Am_normal.jpg",
-        "author_followers": 48597,
-        "author_following": 84,
-        "author_bio": "Industry leading commentary on markets, macro, and emerging tech.\nEmail us: contact@msbintel.com",
-        "author_location": null,
-        "author_joined_at": "2021-08-05T13:09:41Z",
+        "author_name": "Team1 Japan",
+        "author_handle": "Team1JP",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/2110313780693598208/tXbhAUkF_normal.jpg",
+        "author_followers": 5282,
+        "author_following": 166,
+        "author_bio": "Building the home for community, builders, and startups in Japan.\n\nAccount managed by @avaxteam1",
+        "author_location": "日本",
+        "author_joined_at": "2019-10-31T12:19:00Z",
         "author_verified": false,
-        "url": "https://x.com/MSBIntel/status/2130668882994286618",
+        "url": "https://x.com/Team1JP/status/2130829895655927883",
         "reply_to_post_id": null,
         "reply_to_handle": null,
         "quoted_post_id": null,
-        "conversation_id": "2130668882994286618",
+        "conversation_id": "2130829895655927883",
         "conversation_context": {},
-        "language": "en",
-        "text": "JD, No. 41 on the 2026 Fortune Global 500 with $187.2B in revenue last year, is building on Avalanche through JINGDONG Technology.\n\nIt will develop and test supply chain and logistics applications built on verifiable records, access controls and secure information sharing, with cross-border trade a possible next step.\n\n@avax @JD_Corporate",
-        "clean_text": "JD, No. 41 on the 2026 Fortune Global 500 with $187.2B in revenue last year, is building on Avalanche through JINGDONG Technology.\n\nIt will develop and test supply chain and logistics applications built on verifiable records, access controls and secure information sharing, with cross-border trade a possible next step.\n\n@avax @JD_Corporate",
+        "language": "ja",
+        "text": "Avalancheで、世界最大級のサプライチェーン事業者が開発を始めます\n\nFortune Global 500企業JD. comの一員であるJINGDONG Technology（JD Technology）が、サプライチェーンと物流の企業向けアプリケーションを構築する基盤に、Avalancheを選びました。 https://t.co/9WyuXMDOc2",
+        "clean_text": "Avalancheで、世界最大級のサプライチェーン事業者が開発を始めます\n\nFortune Global 500企業JD. comの一員であるJINGDONG Technology（JD Technology）が、サプライチェーンと物流の企業向けアプリケーションを構築する基盤に、Avalancheを選びました。",
         "links": [],
-        "translation_zh": "JD 在 2026 年《财富》世界 500 强中排名第 41，去年营收达 $187.2B，正通过 JINGDONG Technology 在 Avalanche 上进行建设。\n\n它将开发和测试基于可验证记录、访问控制和安全信息共享构建的供应链和物流应用，跨境贸易可能是下一步。\n\n@avax @JD_Corporate",
+        "translation_zh": "在 Avalanche 上，世界最大级别的供应链运营商之一将开始开发\n\nFortune Global 500 企业 JD. com 的一员 JINGDONG Technology（JD Technology）选择 Avalanche 作为构建供应链与物流企业级应用的基础。",
         "translation_status": "translated",
         "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
         "metrics": {
-          "likes": 79,
-          "reposts": 15,
-          "replies": 5,
-          "quotes": 1,
-          "bookmarks": 0,
-          "views": 3818
+          "likes": 26,
+          "reposts": 7,
+          "replies": 2,
+          "quotes": 2,
+          "bookmarks": 1,
+          "views": 788
         },
         "media": [
           {
-            "url": "https://pbs.twimg.com/media/HZGn9GhaUAA_7HB.png",
+            "url": "https://pbs.twimg.com/media/HZI6b5raUAA93jl.jpg",
             "type": "photo",
-            "preview_image_url": "https://pbs.twimg.com/media/HZGn9GhaUAA_7HB.png",
-            "media_url_https": "https://pbs.twimg.com/media/HZGn9GhaUAA_7HB.png",
-            "expanded_url": "https://x.com/MSBIntel/status/2130668882994286618/photo/1"
-          },
-          {
-            "url": "https://pbs.twimg.com/media/HZGn9HibAAApiGx.png",
-            "type": "photo",
-            "preview_image_url": "https://pbs.twimg.com/media/HZGn9HibAAApiGx.png",
-            "media_url_https": "https://pbs.twimg.com/media/HZGn9HibAAApiGx.png",
-            "expanded_url": "https://x.com/MSBIntel/status/2130668882994286618/photo/2"
+            "preview_image_url": "https://pbs.twimg.com/media/HZI6b5raUAA93jl.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZI6b5raUAA93jl.jpg",
+            "expanded_url": "https://x.com/Team1JP/status/2130829895655927883/photo/1"
           }
         ]
       },
@@ -205,26 +86,26 @@
       "opportunity_types": [
         "corporate_context"
       ],
-      "post_count": 10,
-      "first_seen_at": "2026-12-09T14:16:17Z",
-      "last_seen_at": "2026-12-09T23:00:33Z",
+      "post_count": 8,
+      "first_seen_at": "2026-12-10T01:00:10Z",
+      "last_seen_at": "2026-12-10T18:59:23Z",
       "metrics": {
-        "total_likes": 266,
-        "total_reposts": 56,
-        "total_replies": 37,
-        "total_quotes": 1,
-        "total_bookmarks": 2,
-        "total_views": 20576,
-        "max_author_followers": 474852,
-        "public_interactions": 360
+        "total_likes": 76,
+        "total_reposts": 21,
+        "total_replies": 7,
+        "total_quotes": 2,
+        "total_bookmarks": 1,
+        "total_views": 3214,
+        "max_author_followers": 570553,
+        "public_interactions": 106
       },
       "score": {
-        "ips": 76,
+        "ips": 73,
         "level": "medium",
         "brand_relevance": 100,
         "risk_or_opportunity_intensity": 56,
-        "current_impact": 83,
-        "future_potential": 81,
+        "current_impact": 59,
+        "future_potential": 83,
         "credibility": 86,
         "business_impact": 56,
         "urgency": 49,
@@ -239,78 +120,99 @@
           "potential_viral",
           "high_influence_account"
         ],
-        "explanation": "公司、资本市场或战略背景信息对品牌心智有间接影响，当前综合优先级为 76。"
+        "explanation": "公司、资本市场或战略背景信息对品牌心智有间接影响，当前综合优先级为 73。"
       },
       "evidence_counts": {
         "origin": 1,
         "stakeholders": 0,
         "popular": 3,
-        "amplifiers": 3,
+        "amplifiers": 1,
         "latest": 3,
         "supporting_evidence": 0,
         "contradicting_evidence": 0
       }
     },
     {
-      "cluster_id": "primary-signal-005",
+      "cluster_id": "primary-signal-006",
       "title": "Product, deal and availability discussion",
-      "summary": "16 related posts mention product availability, deals or affiliate promotion.",
+      "summary": "17 related posts mention product availability, deals or affiliate promotion.",
       "summary_zh": "相关讨论集中在商品上架、优惠导购或库存信息。",
       "lead_post": {
-        "post_id": "2130558672182919378",
-        "created_at": "2026-12-09T07:02:25Z",
+        "post_id": "2130948973988909522",
+        "created_at": "2026-12-10T08:53:21Z",
         "author": {
-          "id": "3238748839",
-          "handle": "AlertEtGo",
-          "name": "Alert&Go",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1686708896121888769/h4sv-Env_normal.jpg",
-          "followers": 170090,
-          "following": 1434,
-          "bio": "Bons plans et préco Jeux vidéo, cartes Pokémon, Disney Lorcana, produits rares ! Discord ➡️ https://t.co/asusoOAWQj\nCertains liens sont affiliés #publicité",
-          "location": "France",
-          "joined_at": "2015-06-07T09:34:27Z",
+          "id": "349026323",
+          "handle": "Ed_collector",
+          "name": "EditionCollector.fr",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1521550772927934465/yl6Tox6E_normal.jpg",
+          "followers": 13418,
+          "following": 437,
+          "bio": "Toute l'actu des éditions collector, limitées, steelbook et goodies de jeux vidéo/ films avec des news et bons plans quotidien pour compléter vos collections !",
+          "location": "Auxerre ",
+          "joined_at": "2011-08-05T12:17:15Z",
           "verified": false
         },
-        "author_name": "Alert&Go",
-        "author_handle": "AlertEtGo",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/1686708896121888769/h4sv-Env_normal.jpg",
-        "author_followers": 170090,
-        "author_following": 1434,
-        "author_bio": "Bons plans et préco Jeux vidéo, cartes Pokémon, Disney Lorcana, produits rares ! Discord ➡️ https://t.co/asusoOAWQj\nCertains liens sont affiliés #publicité",
-        "author_location": "France",
-        "author_joined_at": "2015-06-07T09:34:27Z",
+        "author_name": "EditionCollector.fr",
+        "author_handle": "Ed_collector",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/1521550772927934465/yl6Tox6E_normal.jpg",
+        "author_followers": 13418,
+        "author_following": 437,
+        "author_bio": "Toute l'actu des éditions collector, limitées, steelbook et goodies de jeux vidéo/ films avec des news et bons plans quotidien pour compléter vos collections !",
+        "author_location": "Auxerre ",
+        "author_joined_at": "2011-08-05T12:17:15Z",
         "author_verified": false,
-        "url": "https://x.com/AlertEtGo/status/2130558672182919378",
+        "url": "https://x.com/Ed_collector/status/2130948973988909522",
         "reply_to_post_id": null,
         "reply_to_handle": null,
         "quoted_post_id": null,
-        "conversation_id": "2130558672182919378",
+        "conversation_id": "2130948973988909522",
         "conversation_context": {},
         "language": "fr",
-        "text": "HORI Ocarina du Temps électrique pour Nintendo Switch 2 est dispo sur Joybuy à 69.99 €  ! \n► https://t.co/j759XUCfJc\nBons plans du jour ici ►  https://t.co/pr68l9DIav https://t.co/cZrbpUTKIO",
-        "clean_text": "HORI Ocarina du Temps électrique pour Nintendo Switch 2 est dispo sur Joybuy à 69.99 € ! \n► awin1.com/cread.php\nBons plans du jour ici ► alertetgo.com",
+        "text": "La réplique LEGO de la 𝐏𝐥𝐚𝐲𝐒𝐭𝐚𝐭𝐢𝐨𝐧 𝟏 est en promo à ~130€ sur Joybuy (au lieu de 160€ sur la boutique officielle)\n\nJoybuy = https://t.co/T5ZwRiEa9q\n\n+de bon plan sur le blog = https://t.co/5GhO1mMIDB\n\n#lego #playstation (liens affiliés) https://t.co/MyuZPKeM40",
+        "clean_text": "La réplique LEGO de la 𝐏𝐥𝐚𝐲𝐒𝐭𝐚𝐭𝐢𝐨𝐧 𝟏 est en promo à ~130€ sur Joybuy (au lieu de 160€ sur la boutique officielle)\n\nJoybuy = edcol.fr/w7Wc\n\n+de bon plan sur le blog = edcol.fr/promo\n\n#lego #playstation (liens affiliés)",
         "links": [
-          "https://www.awin1.com/cread.php?awinmid=123928&awinaffid=300117&platform=dl&ued=https%3A%2F%2Fwww.joybuy.fr%2Fdp%2Fhori-ocarina-du-temps-%C3%A9lectrique-pour%2F100024175008686",
-          "https://alertetgo.com/?1796799743"
+          "https://edcol.fr/w7Wc",
+          "https://edcol.fr/promo"
         ],
-        "translation_zh": "HORI Ocarina du Temps 电动版 Nintendo Switch 2 在 Joybuy 有售，价格 69.99 €！\n► awin1.com/cread.php\n今日优惠在这里 ► alertetgo.com",
+        "translation_zh": "LEGO 版 𝐏𝐥𝐚𝐲𝐒𝐭𝐚𝐭𝐢𝐨𝐧 𝟏 复刻模型在 Joybuy 促销价约 130€（官方商店售价为 160€）\n\nJoybuy = edcol.fr/w7Wc\n\n更多好价在博客 = edcol.fr/promo\n\n#lego #playstation（联盟链接）",
         "translation_status": "translated",
-        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
+        "summary_zh": "用户讨论价格、优惠或正向购物体验。",
         "metrics": {
-          "likes": 7,
-          "reposts": 1,
-          "replies": 2,
+          "likes": 3,
+          "reposts": 2,
+          "replies": 0,
           "quotes": 0,
-          "bookmarks": 1,
-          "views": 6457
+          "bookmarks": 0,
+          "views": 1864
         },
         "media": [
           {
-            "url": "https://pbs.twimg.com/media/HZFD0pYXMAAfbGl.jpg",
+            "url": "https://pbs.twimg.com/media/HZKmyIYWcAAnH5s.jpg",
             "type": "photo",
-            "preview_image_url": "https://pbs.twimg.com/media/HZFD0pYXMAAfbGl.jpg",
-            "media_url_https": "https://pbs.twimg.com/media/HZFD0pYXMAAfbGl.jpg",
-            "expanded_url": "https://x.com/AlertEtGo/status/2130558672182919378/photo/1"
+            "preview_image_url": "https://pbs.twimg.com/media/HZKmyIYWcAAnH5s.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZKmyIYWcAAnH5s.jpg",
+            "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/1"
+          },
+          {
+            "url": "https://pbs.twimg.com/media/HZKmyX3XcAAgSQH.jpg",
+            "type": "photo",
+            "preview_image_url": "https://pbs.twimg.com/media/HZKmyX3XcAAgSQH.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZKmyX3XcAAgSQH.jpg",
+            "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/2"
+          },
+          {
+            "url": "https://pbs.twimg.com/media/HZKmyu3WIAAcn5L.jpg",
+            "type": "photo",
+            "preview_image_url": "https://pbs.twimg.com/media/HZKmyu3WIAAcn5L.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZKmyu3WIAAcn5L.jpg",
+            "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/3"
+          },
+          {
+            "url": "https://pbs.twimg.com/media/HZKmzAGW8AAHhBe.jpg",
+            "type": "photo",
+            "preview_image_url": "https://pbs.twimg.com/media/HZKmzAGW8AAHhBe.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZKmzAGW8AAHhBe.jpg",
+            "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/4"
           }
         ]
       },
@@ -320,25 +222,25 @@
         "product_interest",
         "promotion"
       ],
-      "post_count": 16,
-      "first_seen_at": "2026-12-09T02:57:06Z",
-      "last_seen_at": "2026-12-09T23:11:06Z",
+      "post_count": 17,
+      "first_seen_at": "2026-12-10T00:55:06Z",
+      "last_seen_at": "2026-12-10T21:00:27Z",
       "metrics": {
-        "total_likes": 10,
-        "total_reposts": 1,
-        "total_replies": 3,
+        "total_likes": 23,
+        "total_reposts": 5,
+        "total_replies": 5,
         "total_quotes": 0,
-        "total_bookmarks": 1,
-        "total_views": 10693,
-        "max_author_followers": 170090,
-        "public_interactions": 14
+        "total_bookmarks": 4,
+        "total_views": 55378,
+        "max_author_followers": 170121,
+        "public_interactions": 33
       },
       "score": {
-        "ips": 71,
+        "ips": 73,
         "level": "medium",
         "brand_relevance": 100,
         "risk_or_opportunity_intensity": 60,
-        "current_impact": 53,
+        "current_impact": 62,
         "future_potential": 78,
         "credibility": 86,
         "business_impact": 50,
@@ -354,26 +256,130 @@
         "special_flags": [
           "high_influence_account"
         ],
-        "explanation": "商品、优惠或库存信息可反映自然需求与转化入口，综合优先级 71。"
+        "explanation": "商品、优惠或库存信息可反映自然需求与转化入口，综合优先级 73。"
       },
       "evidence_counts": {
         "origin": 1,
         "stakeholders": 0,
         "popular": 3,
-        "amplifiers": 2,
+        "amplifiers": 3,
         "latest": 3,
         "supporting_evidence": 0,
         "contradicting_evidence": 0
       }
     },
     {
-      "cluster_id": "primary-signal-002",
+      "cluster_id": "primary-signal-004",
+      "title": "Fulfillment and after-sales risk discussion",
+      "summary": "2 related posts discuss refund, return, delivery or after-sales issues.",
+      "summary_zh": "相关讨论涉及退款、退货、配送或售后体验风险。",
+      "lead_post": {
+        "post_id": "2131010895409275216",
+        "created_at": "2026-12-10T12:59:24Z",
+        "author": {
+          "id": "495617703",
+          "handle": "limulus6",
+          "name": "limulus",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1872245749741965312/UGmctSM0_normal.jpg",
+          "followers": 9455,
+          "following": 7830,
+          "bio": "LLM Agent开发者，专注AI智能体开发，一起探索AI落地与变现机会",
+          "location": null,
+          "joined_at": "2012-02-18T04:34:31Z",
+          "verified": false
+        },
+        "author_name": "limulus",
+        "author_handle": "limulus6",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/1872245749741965312/UGmctSM0_normal.jpg",
+        "author_followers": 9455,
+        "author_following": 7830,
+        "author_bio": "LLM Agent开发者，专注AI智能体开发，一起探索AI落地与变现机会",
+        "author_location": null,
+        "author_joined_at": "2012-02-18T04:34:31Z",
+        "author_verified": false,
+        "url": "https://x.com/limulus6/status/2131010895409275216",
+        "reply_to_post_id": null,
+        "reply_to_handle": null,
+        "quoted_post_id": null,
+        "conversation_id": "2131010895409275216",
+        "conversation_context": {},
+        "language": "zh",
+        "text": "PDD 下单，京东发货，现在已经是常规操作了吗？\n\n有朋友看中一台鹤6 Ultra 75英寸电视，蹲了很久。\n\n拼多多报价 4266 元，京东同款卖 4999 元，差了 733 元。\n\n他在拼多多下单，特意选了品牌好货店，没选价格更低的第三方小店。\n\n结果今天接到送货预约电话，居然是京东客服打来的。\n\n一问才知道，电视直接从上海京东仓库发货，后续还是走品牌官方售后。\n\n消费者在拼多多下单，京东仓库负责发货，同一台机器，价格却差了七百多。\n\n你遇到过这种情况吗？",
+        "clean_text": "PDD 下单，京东发货，现在已经是常规操作了吗？\n\n有朋友看中一台鹤6 Ultra 75英寸电视，蹲了很久。\n\n拼多多报价 4266 元，京东同款卖 4999 元，差了 733 元。\n\n他在拼多多下单，特意选了品牌好货店，没选价格更低的第三方小店。\n\n结果今天接到送货预约电话，居然是京东客服打来的。\n\n一问才知道，电视直接从上海京东仓库发货，后续还是走品牌官方售后。\n\n消费者在拼多多下单，京东仓库负责发货，同一台机器，价格却差了七百多。\n\n你遇到过这种情况吗？",
+        "links": [],
+        "translation_zh": "PDD 下单，京东发货，现在已经是常规操作了吗？\n\n有朋友看中一台鹤6 Ultra 75英寸电视，蹲了很久。\n\n拼多多报价 4266 元，京东同款卖 4999 元，差了 733 元。\n\n他在拼多多下单，特意选了品牌好货店，没选价格更低的第三方小店。\n\n结果今天接到送货预约电话，居然是京东客服打来的。\n\n一问才知道，电视直接从上海京东仓库发货，后续还是走品牌官方售后。\n\n消费者在拼多多下单，京东仓库负责发货，同一台机器，价格却差了七百多。\n\n你遇到过这种情况吗？",
+        "translation_status": "source_chinese",
+        "summary_zh": "用户讨论客服响应和售后体验。",
+        "metrics": {
+          "likes": 1,
+          "reposts": 0,
+          "replies": 3,
+          "quotes": 0,
+          "bookmarks": 0,
+          "views": 361
+        },
+        "media": []
+      },
+      "topic": "fulfillment_risk",
+      "risk_types": [
+        "fulfillment",
+        "after_sales",
+        "delivery"
+      ],
+      "opportunity_types": [],
+      "post_count": 2,
+      "first_seen_at": "2026-12-10T12:29:00Z",
+      "last_seen_at": "2026-12-10T12:59:24Z",
+      "metrics": {
+        "total_likes": 1,
+        "total_reposts": 0,
+        "total_replies": 3,
+        "total_quotes": 0,
+        "total_bookmarks": 0,
+        "total_views": 378,
+        "max_author_followers": 9455,
+        "public_interactions": 4
+      },
+      "score": {
+        "ips": 71,
+        "level": "medium",
+        "brand_relevance": 90,
+        "risk_or_opportunity_intensity": 78,
+        "current_impact": 29,
+        "future_potential": 58,
+        "credibility": 84,
+        "business_impact": 86,
+        "urgency": 82,
+        "sentiment": "negative",
+        "confidence": 0.81,
+        "recommended_action": "观察",
+        "risk_labels": [
+          "fulfillment",
+          "after_sales",
+          "delivery"
+        ],
+        "opportunity_labels": [],
+        "special_flags": [],
+        "explanation": "退款议题直接影响信任与支付体验，当前影响力 29，未来发酵潜力 58，可信度 84。"
+      },
+      "evidence_counts": {
+        "origin": 1,
+        "stakeholders": 1,
+        "popular": 2,
+        "amplifiers": 0,
+        "latest": 2,
+        "supporting_evidence": 0,
+        "contradicting_evidence": 0
+      }
+    },
+    {
+      "cluster_id": "primary-signal-003",
       "title": "Competitor comparison and substitution signals",
-      "summary": "2 related posts compare 主品牌 with other shopping platforms.",
+      "summary": "3 related posts compare 主品牌 with other shopping platforms.",
       "summary_zh": "相关讨论把主品牌与其他购物平台进行价格、配送或品类对比。",
       "lead_post": {
-        "post_id": "2130513283220222297",
-        "created_at": "2026-12-09T04:02:04Z",
+        "post_id": "2131049327707500636",
+        "created_at": "2026-12-10T15:32:07Z",
         "author": {
           "id": "795304566367592448",
           "handle": "dealfunfr",
@@ -395,19 +401,19 @@
         "author_location": null,
         "author_joined_at": "2016-11-06T16:39:19Z",
         "author_verified": false,
-        "url": "https://x.com/dealfunfr/status/2130513283220222297",
+        "url": "https://x.com/dealfunfr/status/2131049327707500636",
         "reply_to_post_id": null,
         "reply_to_handle": null,
         "quoted_post_id": null,
-        "conversation_id": "2130513283220222297",
+        "conversation_id": "2131049327707500636",
         "conversation_context": {},
-        "language": "fr",
-        "text": "🔎 MY HERO ACADEMIA: All's Justice (NINTENDO SWITCH 2) - Nintendo Switch 2 | 67,89 € chez Joybuy\n🛒 Avant achat, comparez avec Amazon FR à 49,99 €.\n\nhttps://t.co/nID4Y0ujJ5\n\n#DealFun #MYHEROACADEMIA #NintendoSwitch2",
-        "clean_text": "🔎 MY HERO ACADEMIA: All's Justice (NINTENDO SWITCH 2) - Nintendo Switch 2 | 67,89 € chez Joybuy\n🛒 Avant achat, comparez avec Amazon FR à 49,99 €.\n\ndealfun.fr/produit\n\n#DealFun #MYHEROACADEMIA #NintendoSwitch2",
+        "language": "en",
+        "text": "🔎 Minecraft Dungeons 2 - Nintendo Switch 2 - Deluxe | 34,24 € chez Joybuy\n🎮 Amazon FR fait mieux avec 34,24 €.\n\nhttps://t.co/MOyBXuu9sW\n\n#DealFun #Minecraft #NintendoSwitch2 https://t.co/6tvmuUaZUv",
+        "clean_text": "🔎 Minecraft Dungeons 2 - Nintendo Switch 2 - Deluxe | 34,24 € chez Joybuy\n🎮 Amazon FR fait mieux avec 34,24 €.\n\ndealfun.fr/produit\n\n#DealFun #Minecraft #NintendoSwitch2",
         "links": [
-          "https://www.dealfun.fr/produit/my-hero-academia-all-s-justice-nintendo-switch-2-nintendo-switch-2-standard?utm_source=x&utm_medium=social&utm_campaign=baisse_prix"
+          "https://www.dealfun.fr/produit/minecraft-dungeons-2-nintendo-switch-2-deluxe?utm_source=x&utm_medium=social&utm_campaign=baisse_prix"
         ],
-        "translation_zh": "🔎 MY HERO ACADEMIA: All's Justice (NINTENDO SWITCH 2) - Nintendo Switch 2 | Joybuy 售价 67,89 €\n🛒 购买前，请与 Amazon FR 的 49,99 € 进行比较。\n\ndealfun.fr/produit\n\n#DealFun #MYHEROACADEMIA #NintendoSwitch2",
+        "translation_zh": "🔎 Minecraft Dungeons 2 - Nintendo Switch 2 - Deluxe | Joybuy 售价 34,24 €\n🎮 Amazon FR 做得更好，价格为 34,24 €。\n\ndealfun.fr/produit\n\n#DealFun #Minecraft #NintendoSwitch2",
         "translation_status": "translated",
         "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
         "metrics": {
@@ -416,38 +422,46 @@
           "replies": 0,
           "quotes": 0,
           "bookmarks": 0,
-          "views": 198
+          "views": 222
         },
-        "media": []
+        "media": [
+          {
+            "url": "https://pbs.twimg.com/media/HZMCEhtW0AA8n3c.jpg",
+            "type": "photo",
+            "preview_image_url": "https://pbs.twimg.com/media/HZMCEhtW0AA8n3c.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZMCEhtW0AA8n3c.jpg",
+            "expanded_url": "https://x.com/dealfunfr/status/2131049327707500636/photo/1"
+          }
+        ]
       },
       "topic": "competitor_comparison",
       "risk_types": [],
       "opportunity_types": [
         "competitive_position"
       ],
-      "post_count": 2,
-      "first_seen_at": "2026-12-09T04:02:04Z",
-      "last_seen_at": "2026-12-09T16:34:47Z",
+      "post_count": 3,
+      "first_seen_at": "2026-12-10T08:01:39Z",
+      "last_seen_at": "2026-12-10T18:08:50Z",
       "metrics": {
-        "total_likes": 0,
+        "total_likes": 1,
         "total_reposts": 0,
         "total_replies": 1,
         "total_quotes": 0,
         "total_bookmarks": 0,
-        "total_views": 239,
+        "total_views": 305,
         "max_author_followers": 4039,
-        "public_interactions": 1
+        "public_interactions": 2
       },
       "score": {
-        "ips": 61,
+        "ips": 64,
         "level": "medium",
-        "brand_relevance": 90,
+        "brand_relevance": 100,
         "risk_or_opportunity_intensity": 60,
-        "current_impact": 26,
-        "future_potential": 51,
+        "current_impact": 27,
+        "future_potential": 55,
         "credibility": 76,
         "business_impact": 64,
-        "urgency": 53,
+        "urgency": 54,
         "sentiment": "neutral",
         "confidence": 0.81,
         "recommended_action": "竞品对照观察",
@@ -456,7 +470,109 @@
           "competitive_position"
         ],
         "special_flags": [],
-        "explanation": "用户将主品牌与其他平台对照，适合观察价格、配送或品类竞争位置。综合优先级 61。"
+        "explanation": "用户将主品牌与其他平台对照，适合观察价格、配送或品类竞争位置。综合优先级 64。"
+      },
+      "evidence_counts": {
+        "origin": 1,
+        "stakeholders": 0,
+        "popular": 3,
+        "amplifiers": 0,
+        "latest": 3,
+        "supporting_evidence": 0,
+        "contradicting_evidence": 0
+      }
+    },
+    {
+      "cluster_id": "primary-signal-001",
+      "title": "Channel, partner and campaign activity",
+      "summary": "2 related posts discuss channel, partner or campaign activity.",
+      "summary_zh": "相关讨论涉及渠道合作、站点更新、直播活动或市场推广。",
+      "lead_post": {
+        "post_id": "2130877930653745523",
+        "created_at": "2026-12-10T04:11:03Z",
+        "author": {
+          "id": "2002934013200314368",
+          "handle": "caminoclynlatam",
+          "name": "Caminantes Nocturnas 🦅Liu Yuning (刘宇宁) - LATAM🌻",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2090576277472182273/ehMsRoG9_normal.jpg",
+          "followers": 121,
+          "following": 52,
+          "bio": "🦅|Fan Club de Liu Yuning en Latinoamérica; espacio para compartir y disfrutar juntos su música, producciones y comunidad. 🌻|Todo en Latino 💛",
+          "location": null,
+          "joined_at": "2025-12-22T02:47:47Z",
+          "verified": false
+        },
+        "author_name": "Caminantes Nocturnas 🦅Liu Yuning (刘宇宁) - LATAM🌻",
+        "author_handle": "caminoclynlatam",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/2090576277472182273/ehMsRoG9_normal.jpg",
+        "author_followers": 121,
+        "author_following": 52,
+        "author_bio": "🦅|Fan Club de Liu Yuning en Latinoamérica; espacio para compartir y disfrutar juntos su música, producciones y comunidad. 🌻|Todo en Latino 💛",
+        "author_location": null,
+        "author_joined_at": "2025-12-22T02:47:47Z",
+        "author_verified": false,
+        "url": "https://x.com/caminoclynlatam/status/2130877930653745523",
+        "reply_to_post_id": null,
+        "reply_to_handle": null,
+        "quoted_post_id": null,
+        "conversation_id": "2130877928074301462",
+        "conversation_context": {},
+        "language": "pt",
+        "text": "🇨🇳 Hora de China | Tienda oficial P&amp;G en https://t.co/LmDL8PeZZ6.\n\n🇧🇷 [PT] – Liu Yuning &amp; Head &amp; Shoulders / Weibo\n\n💙 Um encontro de fim de ano com Ning para relembrar os melhores momentos e ganhar presentes!\n\n📅 10 de dezembro\n🛍️ Vendas: 10h | 🎥 Live: 20h",
+        "clean_text": "🇨🇳 Hora de China | Tienda oficial P&G en JD.com\n\n🇧🇷 [PT] – Liu Yuning & Head & Shoulders / Weibo\n\n💙 Um encontro de fim de ano com Ning para relembrar os melhores momentos e ganhar presentes!\n\n📅 10 de dezembro\n🛍️ Vendas: 10h | 🎥 Live: 20h",
+        "links": [
+          "https://JD.com"
+        ],
+        "translation_zh": "🇨🇳 中国时间 | JD.com 上的 P&G 官方店\n\n🇧🇷 [PT] – Liu Yuning & Head & Shoulders / Weibo\n\n💙 与宁一起的年末相聚，回顾最美好的时刻并赢取礼物！\n\n📅 12 月 10 日\n🛍️ 销售：10h | 🎥 直播：20h",
+        "translation_status": "translated",
+        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
+        "metrics": {
+          "likes": 0,
+          "reposts": 1,
+          "replies": 1,
+          "quotes": 0,
+          "bookmarks": 0,
+          "views": 21
+        },
+        "media": []
+      },
+      "topic": "channel_activity",
+      "risk_types": [],
+      "opportunity_types": [
+        "channel_expansion"
+      ],
+      "post_count": 2,
+      "first_seen_at": "2026-12-10T00:53:30Z",
+      "last_seen_at": "2026-12-10T04:11:03Z",
+      "metrics": {
+        "total_likes": 0,
+        "total_reposts": 1,
+        "total_replies": 1,
+        "total_quotes": 0,
+        "total_bookmarks": 0,
+        "total_views": 30,
+        "max_author_followers": 121,
+        "public_interactions": 2
+      },
+      "score": {
+        "ips": 58,
+        "level": "medium",
+        "brand_relevance": 90,
+        "risk_or_opportunity_intensity": 54,
+        "current_impact": 25,
+        "future_potential": 46,
+        "credibility": 76,
+        "business_impact": 58,
+        "urgency": 46,
+        "sentiment": "neutral",
+        "confidence": 0.81,
+        "recommended_action": "渠道观察",
+        "risk_labels": [],
+        "opportunity_labels": [
+          "channel_expansion"
+        ],
+        "special_flags": [],
+        "explanation": "渠道、合作或活动信息体现市场扩展动向，建议作为背景信号观察。综合优先级 58。"
       },
       "evidence_counts": {
         "origin": 1,
@@ -469,90 +585,80 @@
       }
     },
     {
-      "cluster_id": "primary-signal-004",
+      "cluster_id": "primary-signal-005",
       "title": "General 主品牌 overseas shopping discussion",
-      "summary": "14 related posts discuss 主品牌 overseas shopping context.",
+      "summary": "13 related posts discuss 主品牌 overseas shopping context.",
       "summary_zh": "相关讨论涉及 主品牌 海外购物的一般体验和认知问题。",
       "lead_post": {
-        "post_id": "2130563012251791528",
-        "created_at": "2026-12-09T07:19:40Z",
+        "post_id": "2131067022519746982",
+        "created_at": "2026-12-10T16:42:26Z",
         "author": {
-          "id": "1780919649225363456",
-          "handle": "ecomtrexx",
-          "name": "Ecomtrex",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2120500135692050432/6L1Kd1iH_normal.jpg",
-          "followers": 82,
-          "following": 30,
-          "bio": "Türkiye’den ve dünyadan E-Ticaret'e dair gelişmeleri @Ecomtrexx'ten takip edin.",
-          "location": "Türkiye",
-          "joined_at": "2024-04-18T11:21:55Z",
+          "id": "1228109626329227265",
+          "handle": "ck33O_",
+          "name": "uy $cvti",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1754270311376093184/-MD7UxVf_normal.jpg",
+          "followers": 83,
+          "following": 117,
+          "bio": "aigri tant que mon pays est tjr en guerre. #fcbarcelona 🇨🇩🇸🇳#wunna ⚛️",
+          "location": null,
+          "joined_at": "2020-02-14T00:12:16Z",
           "verified": false
         },
-        "author_name": "Ecomtrex",
-        "author_handle": "ecomtrexx",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/2120500135692050432/6L1Kd1iH_normal.jpg",
-        "author_followers": 82,
-        "author_following": 30,
-        "author_bio": "Türkiye’den ve dünyadan E-Ticaret'e dair gelişmeleri @Ecomtrexx'ten takip edin.",
-        "author_location": "Türkiye",
-        "author_joined_at": "2024-04-18T11:21:55Z",
+        "author_name": "uy $cvti",
+        "author_handle": "ck33O_",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/1754270311376093184/-MD7UxVf_normal.jpg",
+        "author_followers": 83,
+        "author_following": 117,
+        "author_bio": "aigri tant que mon pays est tjr en guerre. #fcbarcelona 🇨🇩🇸🇳#wunna ⚛️",
+        "author_location": null,
+        "author_joined_at": "2020-02-14T00:12:16Z",
         "author_verified": false,
-        "url": "https://x.com/ecomtrexx/status/2130563012251791528",
+        "url": "https://x.com/ck33O_/status/2131067022519746982",
         "reply_to_post_id": null,
         "reply_to_handle": null,
-        "quoted_post_id": null,
-        "conversation_id": "2130563012251791528",
+        "quoted_post_id": "2131018487837397095",
+        "conversation_id": "2131067022519746982",
         "conversation_context": {},
-        "language": "tr",
-        "text": "Joybuy siparişleri İngiltere'de 1.200 Post Office şubesinden teslim alınabilecek\n\nİngiltere'nin şube ağı Post Office, JD'nin Avrupa'daki e-ticaret platformu Joybuy ile kargo ortaklığı kurdu. \n\nhttps://t.co/UlNV60vK4g https://t.co/EN8emfCLtC",
-        "clean_text": "Joybuy siparişleri İngiltere'de 1.200 Post Office şubesinden teslim alınabilecek\n\nİngiltere'nin şube ağı Post Office, JD'nin Avrupa'daki e-ticaret platformu Joybuy ile kargo ortaklığı kurdu. \n\necomtrex.com/joybuy-post-office-ingiltere-1200-sube-teslim",
-        "links": [
-          "https://www.ecomtrex.com/joybuy-post-office-ingiltere-1200-sube-teslim/"
-        ],
-        "translation_zh": "Joybuy 订单将可在英国 1.200 家 Post Office 分支机构领取\n\n英国的网点网络 Post Office 与 JD 在欧洲的电商平台 Joybuy 建立了快递合作关系。\n\necomtrex.com/joybuy-post-office-ingiltere-1200-sube-teslim",
+        "language": "en",
+        "text": "Joybuy rigole",
+        "clean_text": "Joybuy rigole",
+        "links": [],
+        "translation_zh": "Joybuy 笑了",
         "translation_status": "translated",
         "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
         "metrics": {
           "likes": 0,
-          "reposts": 0,
-          "replies": 1,
+          "reposts": 1,
+          "replies": 0,
           "quotes": 0,
           "bookmarks": 1,
-          "views": 79
+          "views": 73
         },
-        "media": [
-          {
-            "url": "https://pbs.twimg.com/media/HZFHojMW8AA9TkY.jpg",
-            "type": "photo",
-            "preview_image_url": "https://pbs.twimg.com/media/HZFHojMW8AA9TkY.jpg",
-            "media_url_https": "https://pbs.twimg.com/media/HZFHojMW8AA9TkY.jpg",
-            "expanded_url": "https://x.com/ecomtrexx/status/2130563012251791528/photo/1"
-          }
-        ]
+        "media": []
       },
       "topic": "general_observation",
       "risk_types": [],
       "opportunity_types": [],
-      "post_count": 14,
-      "first_seen_at": "2026-12-09T01:30:01Z",
-      "last_seen_at": "2026-12-09T23:46:22Z",
+      "post_count": 13,
+      "first_seen_at": "2026-12-10T00:21:43Z",
+      "last_seen_at": "2026-12-10T20:45:02Z",
       "metrics": {
-        "total_likes": 63,
+        "total_likes": 17,
         "total_reposts": 5,
         "total_replies": 11,
-        "total_quotes": 2,
-        "total_bookmarks": 4,
-        "total_views": 3225,
-        "max_author_followers": 4791,
-        "public_interactions": 81
+        "total_quotes": 1,
+        "total_bookmarks": 3,
+        "total_views": 1171,
+        "max_author_followers": 3200,
+        "public_interactions": 34
       },
       "score": {
-        "ips": 59,
-        "level": "medium",
+        "ips": 57,
+        "level": "low",
         "brand_relevance": 100,
         "risk_or_opportunity_intensity": 40,
-        "current_impact": 34,
-        "future_potential": 58,
+        "current_impact": 29,
+        "future_potential": 55,
         "credibility": 76,
         "business_impact": 42,
         "urgency": 40,
@@ -562,11 +668,11 @@
         "risk_labels": [],
         "opportunity_labels": [],
         "special_flags": [],
-        "explanation": "该情报与 主品牌 海外购物相关，当前综合优先级为 59。"
+        "explanation": "该情报与 主品牌 海外购物相关，当前综合优先级为 57。"
       },
       "evidence_counts": {
         "origin": 1,
-        "stakeholders": 2,
+        "stakeholders": 1,
         "popular": 3,
         "amplifiers": 0,
         "latest": 3,
@@ -577,64 +683,56 @@
   ],
   "negative_top": [
     {
-      "cluster_id": "primary-signal-003",
+      "cluster_id": "primary-signal-004",
       "title": "Fulfillment and after-sales risk discussion",
       "summary": "2 related posts discuss refund, return, delivery or after-sales issues.",
       "summary_zh": "相关讨论涉及退款、退货、配送或售后体验风险。",
       "lead_post": {
-        "post_id": "2130725490004504743",
-        "created_at": "2026-12-09T18:05:18Z",
+        "post_id": "2131010895409275216",
+        "created_at": "2026-12-10T12:59:24Z",
         "author": {
-          "id": "1196536988523999237",
-          "handle": "flintpostoffice",
-          "name": "Flint Post Office",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1208128838296842244/rAt-kwE1_normal.png",
-          "followers": 4,
-          "following": 15,
-          "bio": "Flint Post Office is your local friendly Post Office that will cater for all you everyday needs from postage, banking, travel and much more!",
-          "location": "39-41 Church Street, CH65AD",
-          "joined_at": "2019-11-18T21:13:55Z",
+          "id": "495617703",
+          "handle": "limulus6",
+          "name": "limulus",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1872245749741965312/UGmctSM0_normal.jpg",
+          "followers": 9455,
+          "following": 7830,
+          "bio": "LLM Agent开发者，专注AI智能体开发，一起探索AI落地与变现机会",
+          "location": null,
+          "joined_at": "2012-02-18T04:34:31Z",
           "verified": false
         },
-        "author_name": "Flint Post Office",
-        "author_handle": "flintpostoffice",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/1208128838296842244/rAt-kwE1_normal.png",
-        "author_followers": 4,
-        "author_following": 15,
-        "author_bio": "Flint Post Office is your local friendly Post Office that will cater for all you everyday needs from postage, banking, travel and much more!",
-        "author_location": "39-41 Church Street, CH65AD",
-        "author_joined_at": "2019-11-18T21:13:55Z",
+        "author_name": "limulus",
+        "author_handle": "limulus6",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/1872245749741965312/UGmctSM0_normal.jpg",
+        "author_followers": 9455,
+        "author_following": 7830,
+        "author_bio": "LLM Agent开发者，专注AI智能体开发，一起探索AI落地与变现机会",
+        "author_location": null,
+        "author_joined_at": "2012-02-18T04:34:31Z",
         "author_verified": false,
-        "url": "https://x.com/flintpostoffice/status/2130725490004504743",
+        "url": "https://x.com/limulus6/status/2131010895409275216",
         "reply_to_post_id": null,
         "reply_to_handle": null,
         "quoted_post_id": null,
-        "conversation_id": "2130725490004504743",
+        "conversation_id": "2131010895409275216",
         "conversation_context": {},
-        "language": "en",
-        "text": "Shopping with Joybuy?\n\nWe're excited to say that you can now collect and return parcels right here at our branch. \n\nChoose our Post Office at the Joybuy checkout, collect when it's convenient, and let us take care of the rest. https://t.co/sKT6LcQiay",
-        "clean_text": "Shopping with Joybuy?\n\nWe're excited to say that you can now collect and return parcels right here at our branch. \n\nChoose our Post Office at the Joybuy checkout, collect when it's convenient, and let us take care of the rest.",
+        "language": "zh",
+        "text": "PDD 下单，京东发货，现在已经是常规操作了吗？\n\n有朋友看中一台鹤6 Ultra 75英寸电视，蹲了很久。\n\n拼多多报价 4266 元，京东同款卖 4999 元，差了 733 元。\n\n他在拼多多下单，特意选了品牌好货店，没选价格更低的第三方小店。\n\n结果今天接到送货预约电话，居然是京东客服打来的。\n\n一问才知道，电视直接从上海京东仓库发货，后续还是走品牌官方售后。\n\n消费者在拼多多下单，京东仓库负责发货，同一台机器，价格却差了七百多。\n\n你遇到过这种情况吗？",
+        "clean_text": "PDD 下单，京东发货，现在已经是常规操作了吗？\n\n有朋友看中一台鹤6 Ultra 75英寸电视，蹲了很久。\n\n拼多多报价 4266 元，京东同款卖 4999 元，差了 733 元。\n\n他在拼多多下单，特意选了品牌好货店，没选价格更低的第三方小店。\n\n结果今天接到送货预约电话，居然是京东客服打来的。\n\n一问才知道，电视直接从上海京东仓库发货，后续还是走品牌官方售后。\n\n消费者在拼多多下单，京东仓库负责发货，同一台机器，价格却差了七百多。\n\n你遇到过这种情况吗？",
         "links": [],
-        "translation_zh": "在 Joybuy 购物？\n\n我们很高兴地宣布，你现在可以就在我们的网点领取和退回包裹。\n\n在 Joybuy 结账时选择我们的 Post Office，方便时来领取，剩下的就交给我们。",
-        "translation_status": "translated",
-        "summary_zh": "用户讨论物流、配送或包裹追踪体验。",
+        "translation_zh": "PDD 下单，京东发货，现在已经是常规操作了吗？\n\n有朋友看中一台鹤6 Ultra 75英寸电视，蹲了很久。\n\n拼多多报价 4266 元，京东同款卖 4999 元，差了 733 元。\n\n他在拼多多下单，特意选了品牌好货店，没选价格更低的第三方小店。\n\n结果今天接到送货预约电话，居然是京东客服打来的。\n\n一问才知道，电视直接从上海京东仓库发货，后续还是走品牌官方售后。\n\n消费者在拼多多下单，京东仓库负责发货，同一台机器，价格却差了七百多。\n\n你遇到过这种情况吗？",
+        "translation_status": "source_chinese",
+        "summary_zh": "用户讨论客服响应和售后体验。",
         "metrics": {
-          "likes": 0,
+          "likes": 1,
           "reposts": 0,
-          "replies": 0,
+          "replies": 3,
           "quotes": 0,
           "bookmarks": 0,
-          "views": 0
+          "views": 361
         },
-        "media": [
-          {
-            "url": "https://pbs.twimg.com/media/HZHbiokXsAAT7aU.jpg",
-            "type": "photo",
-            "preview_image_url": "https://pbs.twimg.com/media/HZHbiokXsAAT7aU.jpg",
-            "media_url_https": "https://pbs.twimg.com/media/HZHbiokXsAAT7aU.jpg",
-            "expanded_url": "https://x.com/flintpostoffice/status/2130725490004504743/photo/1"
-          }
-        ]
+        "media": []
       },
       "topic": "fulfillment_risk",
       "risk_types": [
@@ -644,31 +742,31 @@
       ],
       "opportunity_types": [],
       "post_count": 2,
-      "first_seen_at": "2026-12-09T02:40:00Z",
-      "last_seen_at": "2026-12-09T18:05:18Z",
+      "first_seen_at": "2026-12-10T12:29:00Z",
+      "last_seen_at": "2026-12-10T12:59:24Z",
       "metrics": {
-        "total_likes": 354,
-        "total_reposts": 53,
-        "total_replies": 23,
-        "total_quotes": 1,
-        "total_bookmarks": 461,
-        "total_views": 89622,
-        "max_author_followers": 204,
-        "public_interactions": 431
+        "total_likes": 1,
+        "total_reposts": 0,
+        "total_replies": 3,
+        "total_quotes": 0,
+        "total_bookmarks": 0,
+        "total_views": 378,
+        "max_author_followers": 9455,
+        "public_interactions": 4
       },
       "score": {
-        "ips": 78,
-        "level": "high",
+        "ips": 71,
+        "level": "medium",
         "brand_relevance": 90,
         "risk_or_opportunity_intensity": 78,
-        "current_impact": 70,
-        "future_potential": 56,
+        "current_impact": 29,
+        "future_potential": 58,
         "credibility": 84,
         "business_impact": 86,
-        "urgency": 85,
+        "urgency": 82,
         "sentiment": "negative",
         "confidence": 0.81,
-        "recommended_action": "PR 准备回应",
+        "recommended_action": "观察",
         "risk_labels": [
           "fulfillment",
           "after_sales",
@@ -676,11 +774,11 @@
         ],
         "opportunity_labels": [],
         "special_flags": [],
-        "explanation": "退款议题直接影响信任与支付体验，当前影响力 70，未来发酵潜力 56，可信度 84。"
+        "explanation": "退款议题直接影响信任与支付体验，当前影响力 29，未来发酵潜力 58，可信度 84。"
       },
       "evidence_counts": {
         "origin": 1,
-        "stakeholders": 0,
+        "stakeholders": 1,
         "popular": 2,
         "amplifiers": 0,
         "latest": 2,
@@ -691,65 +789,86 @@
   ],
   "opportunity_top": [
     {
-      "cluster_id": "primary-signal-005",
+      "cluster_id": "primary-signal-006",
       "title": "Product, deal and availability discussion",
-      "summary": "16 related posts mention product availability, deals or affiliate promotion.",
+      "summary": "17 related posts mention product availability, deals or affiliate promotion.",
       "summary_zh": "相关讨论集中在商品上架、优惠导购或库存信息。",
       "lead_post": {
-        "post_id": "2130558672182919378",
-        "created_at": "2026-12-09T07:02:25Z",
+        "post_id": "2130948973988909522",
+        "created_at": "2026-12-10T08:53:21Z",
         "author": {
-          "id": "3238748839",
-          "handle": "AlertEtGo",
-          "name": "Alert&Go",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1686708896121888769/h4sv-Env_normal.jpg",
-          "followers": 170090,
-          "following": 1434,
-          "bio": "Bons plans et préco Jeux vidéo, cartes Pokémon, Disney Lorcana, produits rares ! Discord ➡️ https://t.co/asusoOAWQj\nCertains liens sont affiliés #publicité",
-          "location": "France",
-          "joined_at": "2015-06-07T09:34:27Z",
+          "id": "349026323",
+          "handle": "Ed_collector",
+          "name": "EditionCollector.fr",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1521550772927934465/yl6Tox6E_normal.jpg",
+          "followers": 13418,
+          "following": 437,
+          "bio": "Toute l'actu des éditions collector, limitées, steelbook et goodies de jeux vidéo/ films avec des news et bons plans quotidien pour compléter vos collections !",
+          "location": "Auxerre ",
+          "joined_at": "2011-08-05T12:17:15Z",
           "verified": false
         },
-        "author_name": "Alert&Go",
-        "author_handle": "AlertEtGo",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/1686708896121888769/h4sv-Env_normal.jpg",
-        "author_followers": 170090,
-        "author_following": 1434,
-        "author_bio": "Bons plans et préco Jeux vidéo, cartes Pokémon, Disney Lorcana, produits rares ! Discord ➡️ https://t.co/asusoOAWQj\nCertains liens sont affiliés #publicité",
-        "author_location": "France",
-        "author_joined_at": "2015-06-07T09:34:27Z",
+        "author_name": "EditionCollector.fr",
+        "author_handle": "Ed_collector",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/1521550772927934465/yl6Tox6E_normal.jpg",
+        "author_followers": 13418,
+        "author_following": 437,
+        "author_bio": "Toute l'actu des éditions collector, limitées, steelbook et goodies de jeux vidéo/ films avec des news et bons plans quotidien pour compléter vos collections !",
+        "author_location": "Auxerre ",
+        "author_joined_at": "2011-08-05T12:17:15Z",
         "author_verified": false,
-        "url": "https://x.com/AlertEtGo/status/2130558672182919378",
+        "url": "https://x.com/Ed_collector/status/2130948973988909522",
         "reply_to_post_id": null,
         "reply_to_handle": null,
         "quoted_post_id": null,
-        "conversation_id": "2130558672182919378",
+        "conversation_id": "2130948973988909522",
         "conversation_context": {},
         "language": "fr",
-        "text": "HORI Ocarina du Temps électrique pour Nintendo Switch 2 est dispo sur Joybuy à 69.99 €  ! \n► https://t.co/j759XUCfJc\nBons plans du jour ici ►  https://t.co/pr68l9DIav https://t.co/cZrbpUTKIO",
-        "clean_text": "HORI Ocarina du Temps électrique pour Nintendo Switch 2 est dispo sur Joybuy à 69.99 € ! \n► awin1.com/cread.php\nBons plans du jour ici ► alertetgo.com",
+        "text": "La réplique LEGO de la 𝐏𝐥𝐚𝐲𝐒𝐭𝐚𝐭𝐢𝐨𝐧 𝟏 est en promo à ~130€ sur Joybuy (au lieu de 160€ sur la boutique officielle)\n\nJoybuy = https://t.co/T5ZwRiEa9q\n\n+de bon plan sur le blog = https://t.co/5GhO1mMIDB\n\n#lego #playstation (liens affiliés) https://t.co/MyuZPKeM40",
+        "clean_text": "La réplique LEGO de la 𝐏𝐥𝐚𝐲𝐒𝐭𝐚𝐭𝐢𝐨𝐧 𝟏 est en promo à ~130€ sur Joybuy (au lieu de 160€ sur la boutique officielle)\n\nJoybuy = edcol.fr/w7Wc\n\n+de bon plan sur le blog = edcol.fr/promo\n\n#lego #playstation (liens affiliés)",
         "links": [
-          "https://www.awin1.com/cread.php?awinmid=123928&awinaffid=300117&platform=dl&ued=https%3A%2F%2Fwww.joybuy.fr%2Fdp%2Fhori-ocarina-du-temps-%C3%A9lectrique-pour%2F100024175008686",
-          "https://alertetgo.com/?1796799743"
+          "https://edcol.fr/w7Wc",
+          "https://edcol.fr/promo"
         ],
-        "translation_zh": "HORI Ocarina du Temps 电动版 Nintendo Switch 2 在 Joybuy 有售，价格 69.99 €！\n► awin1.com/cread.php\n今日优惠在这里 ► alertetgo.com",
+        "translation_zh": "LEGO 版 𝐏𝐥𝐚𝐲𝐒𝐭𝐚𝐭𝐢𝐨𝐧 𝟏 复刻模型在 Joybuy 促销价约 130€（官方商店售价为 160€）\n\nJoybuy = edcol.fr/w7Wc\n\n更多好价在博客 = edcol.fr/promo\n\n#lego #playstation（联盟链接）",
         "translation_status": "translated",
-        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
+        "summary_zh": "用户讨论价格、优惠或正向购物体验。",
         "metrics": {
-          "likes": 7,
-          "reposts": 1,
-          "replies": 2,
+          "likes": 3,
+          "reposts": 2,
+          "replies": 0,
           "quotes": 0,
-          "bookmarks": 1,
-          "views": 6457
+          "bookmarks": 0,
+          "views": 1864
         },
         "media": [
           {
-            "url": "https://pbs.twimg.com/media/HZFD0pYXMAAfbGl.jpg",
+            "url": "https://pbs.twimg.com/media/HZKmyIYWcAAnH5s.jpg",
             "type": "photo",
-            "preview_image_url": "https://pbs.twimg.com/media/HZFD0pYXMAAfbGl.jpg",
-            "media_url_https": "https://pbs.twimg.com/media/HZFD0pYXMAAfbGl.jpg",
-            "expanded_url": "https://x.com/AlertEtGo/status/2130558672182919378/photo/1"
+            "preview_image_url": "https://pbs.twimg.com/media/HZKmyIYWcAAnH5s.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZKmyIYWcAAnH5s.jpg",
+            "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/1"
+          },
+          {
+            "url": "https://pbs.twimg.com/media/HZKmyX3XcAAgSQH.jpg",
+            "type": "photo",
+            "preview_image_url": "https://pbs.twimg.com/media/HZKmyX3XcAAgSQH.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZKmyX3XcAAgSQH.jpg",
+            "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/2"
+          },
+          {
+            "url": "https://pbs.twimg.com/media/HZKmyu3WIAAcn5L.jpg",
+            "type": "photo",
+            "preview_image_url": "https://pbs.twimg.com/media/HZKmyu3WIAAcn5L.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZKmyu3WIAAcn5L.jpg",
+            "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/3"
+          },
+          {
+            "url": "https://pbs.twimg.com/media/HZKmzAGW8AAHhBe.jpg",
+            "type": "photo",
+            "preview_image_url": "https://pbs.twimg.com/media/HZKmzAGW8AAHhBe.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZKmzAGW8AAHhBe.jpg",
+            "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/4"
           }
         ]
       },
@@ -759,25 +878,25 @@
         "product_interest",
         "promotion"
       ],
-      "post_count": 16,
-      "first_seen_at": "2026-12-09T02:57:06Z",
-      "last_seen_at": "2026-12-09T23:11:06Z",
+      "post_count": 17,
+      "first_seen_at": "2026-12-10T00:55:06Z",
+      "last_seen_at": "2026-12-10T21:00:27Z",
       "metrics": {
-        "total_likes": 10,
-        "total_reposts": 1,
-        "total_replies": 3,
+        "total_likes": 23,
+        "total_reposts": 5,
+        "total_replies": 5,
         "total_quotes": 0,
-        "total_bookmarks": 1,
-        "total_views": 10693,
-        "max_author_followers": 170090,
-        "public_interactions": 14
+        "total_bookmarks": 4,
+        "total_views": 55378,
+        "max_author_followers": 170121,
+        "public_interactions": 33
       },
       "score": {
-        "ips": 71,
+        "ips": 73,
         "level": "medium",
         "brand_relevance": 100,
         "risk_or_opportunity_intensity": 60,
-        "current_impact": 53,
+        "current_impact": 62,
         "future_potential": 78,
         "credibility": 86,
         "business_impact": 50,
@@ -793,13 +912,13 @@
         "special_flags": [
           "high_influence_account"
         ],
-        "explanation": "商品、优惠或库存信息可反映自然需求与转化入口，综合优先级 71。"
+        "explanation": "商品、优惠或库存信息可反映自然需求与转化入口，综合优先级 73。"
       },
       "evidence_counts": {
         "origin": 1,
         "stakeholders": 0,
         "popular": 3,
-        "amplifiers": 2,
+        "amplifiers": 3,
         "latest": 3,
         "supporting_evidence": 0,
         "contradicting_evidence": 0
@@ -808,53 +927,74 @@
   ],
   "featured_items": [
     {
-      "id": "featured-primary-cluster-005",
+      "id": "featured-primary-cluster-006",
       "brand": "primary",
-      "cluster_id": "primary-signal-005",
+      "cluster_id": "primary-signal-006",
       "source_type": "公开舆情",
-      "source_name": "主品牌 · @AlertEtGo",
-      "author_name": "Alert&Go",
-      "author_handle": "AlertEtGo",
-      "author_avatar_url": "https://pbs.twimg.com/profile_images/1686708896121888769/h4sv-Env_normal.jpg",
-      "author_followers": 170090,
-      "author_following": 1434,
-      "author_bio": "Bons plans et préco Jeux vidéo, cartes Pokémon, Disney Lorcana, produits rares ! Discord ➡️ https://t.co/asusoOAWQj\nCertains liens sont affiliés #publicité",
-      "author_location": "France",
-      "author_joined_at": "2015-06-07T09:34:27Z",
+      "source_name": "主品牌 · @Ed_collector",
+      "author_name": "EditionCollector.fr",
+      "author_handle": "Ed_collector",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1521550772927934465/yl6Tox6E_normal.jpg",
+      "author_followers": 13418,
+      "author_following": 437,
+      "author_bio": "Toute l'actu des éditions collector, limitées, steelbook et goodies de jeux vidéo/ films avec des news et bons plans quotidien pour compléter vos collections !",
+      "author_location": "Auxerre ",
+      "author_joined_at": "2011-08-05T12:17:15Z",
       "author_verified": false,
-      "post_url": "https://x.com/AlertEtGo/status/2130558672182919378",
+      "post_url": "https://x.com/Ed_collector/status/2130948973988909522",
       "reply_to_post_id": null,
       "reply_to_handle": null,
       "quoted_post_id": null,
-      "conversation_id": "2130558672182919378",
+      "conversation_id": "2130948973988909522",
       "conversation_context": {},
-      "created_at": "2026-12-09T07:02:25Z",
+      "created_at": "2026-12-10T08:53:21Z",
       "language": "fr",
       "title": "Product, deal and availability discussion",
       "display_title": "相关讨论集中在商品上架、优惠导购或库存信息。",
-      "original_text": "HORI Ocarina du Temps électrique pour Nintendo Switch 2 est dispo sur Joybuy à 69.99 €  ! \n► https://t.co/j759XUCfJc\nBons plans du jour ici ►  https://t.co/pr68l9DIav https://t.co/cZrbpUTKIO",
-      "translation_zh": "HORI Ocarina du Temps 电动版 Nintendo Switch 2 在 Joybuy 有售，价格 69.99 €！\n► awin1.com/cread.php\n今日优惠在这里 ► alertetgo.com",
+      "original_text": "La réplique LEGO de la 𝐏𝐥𝐚𝐲𝐒𝐭𝐚𝐭𝐢𝐨𝐧 𝟏 est en promo à ~130€ sur Joybuy (au lieu de 160€ sur la boutique officielle)\n\nJoybuy = https://t.co/T5ZwRiEa9q\n\n+de bon plan sur le blog = https://t.co/5GhO1mMIDB\n\n#lego #playstation (liens affiliés) https://t.co/MyuZPKeM40",
+      "translation_zh": "LEGO 版 𝐏𝐥𝐚𝐲𝐒𝐭𝐚𝐭𝐢𝐨𝐧 𝟏 复刻模型在 Joybuy 促销价约 130€（官方商店售价为 160€）\n\nJoybuy = edcol.fr/w7Wc\n\n更多好价在博客 = edcol.fr/promo\n\n#lego #playstation（联盟链接）",
       "translation_status": "translated",
       "summary_zh": "相关讨论集中在商品上架、优惠导购或库存信息。",
       "links": [
-        "https://www.awin1.com/cread.php?awinmid=123928&awinaffid=300117&platform=dl&ued=https%3A%2F%2Fwww.joybuy.fr%2Fdp%2Fhori-ocarina-du-temps-%C3%A9lectrique-pour%2F100024175008686",
-        "https://alertetgo.com/?1796799743"
+        "https://edcol.fr/w7Wc",
+        "https://edcol.fr/promo"
       ],
       "media": [
         {
-          "url": "https://pbs.twimg.com/media/HZFD0pYXMAAfbGl.jpg",
+          "url": "https://pbs.twimg.com/media/HZKmyIYWcAAnH5s.jpg",
           "type": "photo",
-          "preview_image_url": "https://pbs.twimg.com/media/HZFD0pYXMAAfbGl.jpg",
-          "media_url_https": "https://pbs.twimg.com/media/HZFD0pYXMAAfbGl.jpg",
-          "expanded_url": "https://x.com/AlertEtGo/status/2130558672182919378/photo/1"
+          "preview_image_url": "https://pbs.twimg.com/media/HZKmyIYWcAAnH5s.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HZKmyIYWcAAnH5s.jpg",
+          "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/1"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZKmyX3XcAAgSQH.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HZKmyX3XcAAgSQH.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HZKmyX3XcAAgSQH.jpg",
+          "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/2"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZKmyu3WIAAcn5L.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HZKmyu3WIAAcn5L.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HZKmyu3WIAAcn5L.jpg",
+          "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/3"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZKmzAGW8AAHhBe.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HZKmzAGW8AAHhBe.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HZKmzAGW8AAHhBe.jpg",
+          "expanded_url": "https://x.com/Ed_collector/status/2130948973988909522/photo/4"
         }
       ],
       "score": {
-        "ips": 71,
+        "ips": 73,
         "level": "medium",
         "brand_relevance": 100,
         "risk_or_opportunity_intensity": 60,
-        "current_impact": 53,
+        "current_impact": 62,
         "future_potential": 78,
         "credibility": 86,
         "business_impact": 50,
@@ -870,9 +1010,9 @@
         "special_flags": [
           "high_influence_account"
         ],
-        "explanation": "商品、优惠或库存信息可反映自然需求与转化入口，综合优先级 71。"
+        "explanation": "商品、优惠或库存信息可反映自然需求与转化入口，综合优先级 73。"
       },
-      "score_value": 71,
+      "score_value": 73,
       "score_label": "IPS",
       "tags": [
         "product_deal",
@@ -882,85 +1022,78 @@
         "高影响力账号"
       ],
       "metrics": {
-        "total_likes": 10,
-        "total_reposts": 1,
-        "total_replies": 3,
+        "total_likes": 23,
+        "total_reposts": 5,
+        "total_replies": 5,
         "total_quotes": 0,
-        "total_bookmarks": 1,
-        "total_views": 10693,
-        "max_author_followers": 170090,
-        "public_interactions": 14
+        "total_bookmarks": 4,
+        "total_views": 55378,
+        "max_author_followers": 170121,
+        "public_interactions": 33
       },
       "post_metrics": {
-        "likes": 7,
-        "reposts": 1,
-        "replies": 2,
+        "likes": 3,
+        "reposts": 2,
+        "replies": 0,
         "quotes": 0,
-        "bookmarks": 1,
-        "views": 6457
+        "bookmarks": 0,
+        "views": 1864
       },
-      "source_count": 16,
-      "related_sources": 15,
-      "selected_reason": "内容指向价格促销与导购：内容强调优惠、低价、券包或导购入口；作者具备较高影响力（170090 followers），当前 10 次赞评转引、6457 浏览，同日相似讨论 16 条；研判：可评估是否存在可借势传播的价格/活动卖点。",
+      "source_count": 17,
+      "related_sources": 16,
+      "selected_reason": "内容指向价格促销与导购：内容强调优惠、低价、券包或导购入口；当前 5 次赞评转引、1864 浏览，同日相似讨论 17 条；研判：可评估是否存在可借势传播的价格/活动卖点。",
       "recommended_action": "传播机会",
       "href": "",
-      "external_href": "https://x.com/AlertEtGo/status/2130558672182919378",
+      "external_href": "https://x.com/Ed_collector/status/2130948973988909522",
       "sentiment": "positive",
       "level": "medium"
     },
     {
-      "id": "featured-primary-cluster-001",
+      "id": "featured-primary-cluster-002",
       "brand": "primary",
-      "cluster_id": "primary-signal-001",
+      "cluster_id": "primary-signal-002",
       "source_type": "公开舆情",
-      "source_name": "主品牌 · @MSBIntel",
-      "author_name": "MSB Intel",
-      "author_handle": "MSBIntel",
-      "author_avatar_url": "https://pbs.twimg.com/profile_images/2033834177288945664/xx3Jq-Am_normal.jpg",
-      "author_followers": 48597,
-      "author_following": 84,
-      "author_bio": "Industry leading commentary on markets, macro, and emerging tech.\nEmail us: contact@msbintel.com",
-      "author_location": null,
-      "author_joined_at": "2021-08-05T13:09:41Z",
+      "source_name": "主品牌 · @Team1JP",
+      "author_name": "Team1 Japan",
+      "author_handle": "Team1JP",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2110313780693598208/tXbhAUkF_normal.jpg",
+      "author_followers": 5282,
+      "author_following": 166,
+      "author_bio": "Building the home for community, builders, and startups in Japan.\n\nAccount managed by @avaxteam1",
+      "author_location": "日本",
+      "author_joined_at": "2019-10-31T12:19:00Z",
       "author_verified": false,
-      "post_url": "https://x.com/MSBIntel/status/2130668882994286618",
+      "post_url": "https://x.com/Team1JP/status/2130829895655927883",
       "reply_to_post_id": null,
       "reply_to_handle": null,
       "quoted_post_id": null,
-      "conversation_id": "2130668882994286618",
+      "conversation_id": "2130829895655927883",
       "conversation_context": {},
-      "created_at": "2026-12-09T14:20:22Z",
-      "language": "en",
+      "created_at": "2026-12-10T01:00:10Z",
+      "language": "ja",
       "title": "Corporate, market and strategy discussion",
       "display_title": "相关讨论涉及公司、资本市场、战略或行业报告背景。",
-      "original_text": "JD, No. 41 on the 2026 Fortune Global 500 with $187.2B in revenue last year, is building on Avalanche through JINGDONG Technology.\n\nIt will develop and test supply chain and logistics applications built on verifiable records, access controls and secure information sharing, with cross-border trade a possible next step.\n\n@avax @JD_Corporate",
-      "translation_zh": "JD 在 2026 年《财富》世界 500 强中排名第 41，去年营收达 $187.2B，正通过 JINGDONG Technology 在 Avalanche 上进行建设。\n\n它将开发和测试基于可验证记录、访问控制和安全信息共享构建的供应链和物流应用，跨境贸易可能是下一步。\n\n@avax @JD_Corporate",
+      "original_text": "Avalancheで、世界最大級のサプライチェーン事業者が開発を始めます\n\nFortune Global 500企業JD. comの一員であるJINGDONG Technology（JD Technology）が、サプライチェーンと物流の企業向けアプリケーションを構築する基盤に、Avalancheを選びました。 https://t.co/9WyuXMDOc2",
+      "translation_zh": "在 Avalanche 上，世界最大级别的供应链运营商之一将开始开发\n\nFortune Global 500 企业 JD. com 的一员 JINGDONG Technology（JD Technology）选择 Avalanche 作为构建供应链与物流企业级应用的基础。",
       "translation_status": "translated",
       "summary_zh": "相关讨论涉及公司、资本市场、战略或行业报告背景。",
       "links": [],
       "media": [
         {
-          "url": "https://pbs.twimg.com/media/HZGn9GhaUAA_7HB.png",
+          "url": "https://pbs.twimg.com/media/HZI6b5raUAA93jl.jpg",
           "type": "photo",
-          "preview_image_url": "https://pbs.twimg.com/media/HZGn9GhaUAA_7HB.png",
-          "media_url_https": "https://pbs.twimg.com/media/HZGn9GhaUAA_7HB.png",
-          "expanded_url": "https://x.com/MSBIntel/status/2130668882994286618/photo/1"
-        },
-        {
-          "url": "https://pbs.twimg.com/media/HZGn9HibAAApiGx.png",
-          "type": "photo",
-          "preview_image_url": "https://pbs.twimg.com/media/HZGn9HibAAApiGx.png",
-          "media_url_https": "https://pbs.twimg.com/media/HZGn9HibAAApiGx.png",
-          "expanded_url": "https://x.com/MSBIntel/status/2130668882994286618/photo/2"
+          "preview_image_url": "https://pbs.twimg.com/media/HZI6b5raUAA93jl.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HZI6b5raUAA93jl.jpg",
+          "expanded_url": "https://x.com/Team1JP/status/2130829895655927883/photo/1"
         }
       ],
       "score": {
-        "ips": 76,
+        "ips": 73,
         "level": "medium",
         "brand_relevance": 100,
         "risk_or_opportunity_intensity": 56,
-        "current_impact": 83,
-        "future_potential": 81,
+        "current_impact": 59,
+        "future_potential": 83,
         "credibility": 86,
         "business_impact": 56,
         "urgency": 49,
@@ -975,9 +1108,9 @@
           "potential_viral",
           "high_influence_account"
         ],
-        "explanation": "公司、资本市场或战略背景信息对品牌心智有间接影响，当前综合优先级为 76。"
+        "explanation": "公司、资本市场或战略背景信息对品牌心智有间接影响，当前综合优先级为 73。"
       },
-      "score_value": 76,
+      "score_value": 73,
       "score_label": "IPS",
       "tags": [
         "company_market",
@@ -986,36 +1119,124 @@
         "高影响力账号"
       ],
       "metrics": {
-        "total_likes": 266,
-        "total_reposts": 56,
-        "total_replies": 37,
-        "total_quotes": 1,
-        "total_bookmarks": 2,
-        "total_views": 20576,
-        "max_author_followers": 474852,
-        "public_interactions": 360
+        "total_likes": 76,
+        "total_reposts": 21,
+        "total_replies": 7,
+        "total_quotes": 2,
+        "total_bookmarks": 1,
+        "total_views": 3214,
+        "max_author_followers": 570553,
+        "public_interactions": 106
       },
       "post_metrics": {
-        "likes": 79,
-        "reposts": 15,
-        "replies": 5,
-        "quotes": 1,
-        "bookmarks": 0,
-        "views": 3818
+        "likes": 26,
+        "reposts": 7,
+        "replies": 2,
+        "quotes": 2,
+        "bookmarks": 1,
+        "views": 788
       },
-      "source_count": 10,
-      "related_sources": 9,
-      "selected_reason": "内容指向公司/资本市场信息：内容涉及公司战略、资本市场、行业报告或管理层动态；作者具备较高影响力（48597 followers），当前 100 次赞评转引、3818 浏览，同日相似讨论 10 条；研判：对品牌心智有间接影响，应与消费者体验类舆情分开阅读。",
+      "source_count": 8,
+      "related_sources": 7,
+      "selected_reason": "内容指向公司/资本市场信息：内容涉及公司战略、资本市场、行业报告或管理层动态；转引信号相对突出，当前 37 次赞评转引、788 浏览，同日相似讨论 8 条；研判：对品牌心智有间接影响，应与消费者体验类舆情分开阅读。",
       "recommended_action": "背景观察",
       "href": "",
-      "external_href": "https://x.com/MSBIntel/status/2130668882994286618",
+      "external_href": "https://x.com/Team1JP/status/2130829895655927883",
       "sentiment": "neutral",
       "level": "medium"
     },
     {
-      "id": "featured-primary-cluster-002",
+      "id": "featured-primary-cluster-004",
       "brand": "primary",
-      "cluster_id": "primary-signal-002",
+      "cluster_id": "primary-signal-004",
+      "source_type": "公开舆情",
+      "source_name": "主品牌 · @limulus6",
+      "author_name": "limulus",
+      "author_handle": "limulus6",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1872245749741965312/UGmctSM0_normal.jpg",
+      "author_followers": 9455,
+      "author_following": 7830,
+      "author_bio": "LLM Agent开发者，专注AI智能体开发，一起探索AI落地与变现机会",
+      "author_location": null,
+      "author_joined_at": "2012-02-18T04:34:31Z",
+      "author_verified": false,
+      "post_url": "https://x.com/limulus6/status/2131010895409275216",
+      "reply_to_post_id": null,
+      "reply_to_handle": null,
+      "quoted_post_id": null,
+      "conversation_id": "2131010895409275216",
+      "conversation_context": {},
+      "created_at": "2026-12-10T12:59:24Z",
+      "language": "zh",
+      "title": "Fulfillment and after-sales risk discussion",
+      "display_title": "相关讨论涉及退款、退货、配送或售后体验风险。",
+      "original_text": "PDD 下单，京东发货，现在已经是常规操作了吗？\n\n有朋友看中一台鹤6 Ultra 75英寸电视，蹲了很久。\n\n拼多多报价 4266 元，京东同款卖 4999 元，差了 733 元。\n\n他在拼多多下单，特意选了品牌好货店，没选价格更低的第三方小店。\n\n结果今天接到送货预约电话，居然是京东客服打来的。\n\n一问才知道，电视直接从上海京东仓库发货，后续还是走品牌官方售后。\n\n消费者在拼多多下单，京东仓库负责发货，同一台机器，价格却差了七百多。\n\n你遇到过这种情况吗？",
+      "translation_zh": "PDD 下单，京东发货，现在已经是常规操作了吗？\n\n有朋友看中一台鹤6 Ultra 75英寸电视，蹲了很久。\n\n拼多多报价 4266 元，京东同款卖 4999 元，差了 733 元。\n\n他在拼多多下单，特意选了品牌好货店，没选价格更低的第三方小店。\n\n结果今天接到送货预约电话，居然是京东客服打来的。\n\n一问才知道，电视直接从上海京东仓库发货，后续还是走品牌官方售后。\n\n消费者在拼多多下单，京东仓库负责发货，同一台机器，价格却差了七百多。\n\n你遇到过这种情况吗？",
+      "translation_status": "source_chinese",
+      "summary_zh": "相关讨论涉及退款、退货、配送或售后体验风险。",
+      "links": [],
+      "media": [],
+      "score": {
+        "ips": 71,
+        "level": "medium",
+        "brand_relevance": 90,
+        "risk_or_opportunity_intensity": 78,
+        "current_impact": 29,
+        "future_potential": 58,
+        "credibility": 84,
+        "business_impact": 86,
+        "urgency": 82,
+        "sentiment": "negative",
+        "confidence": 0.81,
+        "recommended_action": "观察",
+        "risk_labels": [
+          "fulfillment",
+          "after_sales",
+          "delivery"
+        ],
+        "opportunity_labels": [],
+        "special_flags": [],
+        "explanation": "退款议题直接影响信任与支付体验，当前影响力 29，未来发酵潜力 58，可信度 84。"
+      },
+      "score_value": 71,
+      "score_label": "IPS",
+      "tags": [
+        "fulfillment_risk",
+        "fulfillment",
+        "after_sales",
+        "delivery"
+      ],
+      "metrics": {
+        "total_likes": 1,
+        "total_reposts": 0,
+        "total_replies": 3,
+        "total_quotes": 0,
+        "total_bookmarks": 0,
+        "total_views": 378,
+        "max_author_followers": 9455,
+        "public_interactions": 4
+      },
+      "post_metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 361
+      },
+      "source_count": 2,
+      "related_sources": 1,
+      "selected_reason": "内容指向退款/售后体验：用户明确提到退款、退货或售后处理；评论参与高于普通样本，当前 4 次赞评转引、361 浏览，同日相似讨论 2 条；研判：主品牌的信任成本会被放大，需关注是否出现更多相似投诉。",
+      "recommended_action": "观察",
+      "href": "",
+      "external_href": "https://x.com/limulus6/status/2131010895409275216",
+      "sentiment": "negative",
+      "level": "medium"
+    },
+    {
+      "id": "featured-primary-cluster-003",
+      "brand": "primary",
+      "cluster_id": "primary-signal-003",
       "source_type": "公开舆情",
       "source_name": "主品牌 · @dealfunfr",
       "author_name": "DealFun",
@@ -1027,34 +1248,42 @@
       "author_location": null,
       "author_joined_at": "2016-11-06T16:39:19Z",
       "author_verified": false,
-      "post_url": "https://x.com/dealfunfr/status/2130513283220222297",
+      "post_url": "https://x.com/dealfunfr/status/2131049327707500636",
       "reply_to_post_id": null,
       "reply_to_handle": null,
       "quoted_post_id": null,
-      "conversation_id": "2130513283220222297",
+      "conversation_id": "2131049327707500636",
       "conversation_context": {},
-      "created_at": "2026-12-09T04:02:04Z",
-      "language": "fr",
+      "created_at": "2026-12-10T15:32:07Z",
+      "language": "en",
       "title": "Competitor comparison and substitution signals",
       "display_title": "相关讨论把主品牌与其他购物平台进行价格、配送或品类对比。",
-      "original_text": "🔎 MY HERO ACADEMIA: All's Justice (NINTENDO SWITCH 2) - Nintendo Switch 2 | 67,89 € chez Joybuy\n🛒 Avant achat, comparez avec Amazon FR à 49,99 €.\n\nhttps://t.co/nID4Y0ujJ5\n\n#DealFun #MYHEROACADEMIA #NintendoSwitch2",
-      "translation_zh": "🔎 MY HERO ACADEMIA: All's Justice (NINTENDO SWITCH 2) - Nintendo Switch 2 | Joybuy 售价 67,89 €\n🛒 购买前，请与 Amazon FR 的 49,99 € 进行比较。\n\ndealfun.fr/produit\n\n#DealFun #MYHEROACADEMIA #NintendoSwitch2",
+      "original_text": "🔎 Minecraft Dungeons 2 - Nintendo Switch 2 - Deluxe | 34,24 € chez Joybuy\n🎮 Amazon FR fait mieux avec 34,24 €.\n\nhttps://t.co/MOyBXuu9sW\n\n#DealFun #Minecraft #NintendoSwitch2 https://t.co/6tvmuUaZUv",
+      "translation_zh": "🔎 Minecraft Dungeons 2 - Nintendo Switch 2 - Deluxe | Joybuy 售价 34,24 €\n🎮 Amazon FR 做得更好，价格为 34,24 €。\n\ndealfun.fr/produit\n\n#DealFun #Minecraft #NintendoSwitch2",
       "translation_status": "translated",
       "summary_zh": "相关讨论把主品牌与其他购物平台进行价格、配送或品类对比。",
       "links": [
-        "https://www.dealfun.fr/produit/my-hero-academia-all-s-justice-nintendo-switch-2-nintendo-switch-2-standard?utm_source=x&utm_medium=social&utm_campaign=baisse_prix"
+        "https://www.dealfun.fr/produit/minecraft-dungeons-2-nintendo-switch-2-deluxe?utm_source=x&utm_medium=social&utm_campaign=baisse_prix"
       ],
-      "media": [],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZMCEhtW0AA8n3c.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HZMCEhtW0AA8n3c.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HZMCEhtW0AA8n3c.jpg",
+          "expanded_url": "https://x.com/dealfunfr/status/2131049327707500636/photo/1"
+        }
+      ],
       "score": {
-        "ips": 61,
+        "ips": 64,
         "level": "medium",
-        "brand_relevance": 90,
+        "brand_relevance": 100,
         "risk_or_opportunity_intensity": 60,
-        "current_impact": 26,
-        "future_potential": 51,
+        "current_impact": 27,
+        "future_potential": 55,
         "credibility": 76,
         "business_impact": 64,
-        "urgency": 53,
+        "urgency": 54,
         "sentiment": "neutral",
         "confidence": 0.81,
         "recommended_action": "竞品对照观察",
@@ -1063,23 +1292,23 @@
           "competitive_position"
         ],
         "special_flags": [],
-        "explanation": "用户将主品牌与其他平台对照，适合观察价格、配送或品类竞争位置。综合优先级 61。"
+        "explanation": "用户将主品牌与其他平台对照，适合观察价格、配送或品类竞争位置。综合优先级 64。"
       },
-      "score_value": 61,
+      "score_value": 64,
       "score_label": "IPS",
       "tags": [
         "competitor_comparison",
         "competitive_position"
       ],
       "metrics": {
-        "total_likes": 0,
+        "total_likes": 1,
         "total_reposts": 0,
         "total_replies": 1,
         "total_quotes": 0,
         "total_bookmarks": 0,
-        "total_views": 239,
+        "total_views": 305,
         "max_author_followers": 4039,
-        "public_interactions": 1
+        "public_interactions": 2
       },
       "post_metrics": {
         "likes": 0,
@@ -1087,65 +1316,55 @@
         "replies": 0,
         "quotes": 0,
         "bookmarks": 0,
-        "views": 198
+        "views": 222
       },
-      "source_count": 2,
-      "related_sources": 1,
-      "selected_reason": "内容指向竞品对照与替代选择：用户把主品牌与其他平台进行价格、配送或品类对比；当前传播仍弱，198 浏览且暂无赞评转引，同日相似讨论 2 条；研判：适合观察主品牌在海外用户购物选择中的竞争位置。",
+      "source_count": 3,
+      "related_sources": 2,
+      "selected_reason": "内容指向竞品对照与替代选择：用户把主品牌与其他平台进行价格、配送或品类对比；当前传播仍弱，222 浏览且暂无赞评转引，同日相似讨论 3 条；研判：适合观察主品牌在海外用户购物选择中的竞争位置。",
       "recommended_action": "竞品对照观察",
       "href": "",
-      "external_href": "https://x.com/dealfunfr/status/2130513283220222297",
+      "external_href": "https://x.com/dealfunfr/status/2131049327707500636",
       "sentiment": "neutral",
       "level": "medium"
     },
     {
-      "id": "featured-primary-cluster-004",
+      "id": "featured-primary-cluster-005",
       "brand": "primary",
-      "cluster_id": "primary-signal-004",
+      "cluster_id": "primary-signal-005",
       "source_type": "公开舆情",
-      "source_name": "主品牌 · @ecomtrexx",
-      "author_name": "Ecomtrex",
-      "author_handle": "ecomtrexx",
-      "author_avatar_url": "https://pbs.twimg.com/profile_images/2120500135692050432/6L1Kd1iH_normal.jpg",
-      "author_followers": 82,
-      "author_following": 30,
-      "author_bio": "Türkiye’den ve dünyadan E-Ticaret'e dair gelişmeleri @Ecomtrexx'ten takip edin.",
-      "author_location": "Türkiye",
-      "author_joined_at": "2024-04-18T11:21:55Z",
+      "source_name": "主品牌 · @ck33O_",
+      "author_name": "uy $cvti",
+      "author_handle": "ck33O_",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1754270311376093184/-MD7UxVf_normal.jpg",
+      "author_followers": 83,
+      "author_following": 117,
+      "author_bio": "aigri tant que mon pays est tjr en guerre. #fcbarcelona 🇨🇩🇸🇳#wunna ⚛️",
+      "author_location": null,
+      "author_joined_at": "2020-02-14T00:12:16Z",
       "author_verified": false,
-      "post_url": "https://x.com/ecomtrexx/status/2130563012251791528",
+      "post_url": "https://x.com/ck33O_/status/2131067022519746982",
       "reply_to_post_id": null,
       "reply_to_handle": null,
-      "quoted_post_id": null,
-      "conversation_id": "2130563012251791528",
+      "quoted_post_id": "2131018487837397095",
+      "conversation_id": "2131067022519746982",
       "conversation_context": {},
-      "created_at": "2026-12-09T07:19:40Z",
-      "language": "tr",
+      "created_at": "2026-12-10T16:42:26Z",
+      "language": "en",
       "title": "General 主品牌 overseas shopping discussion",
       "display_title": "相关讨论涉及 主品牌 海外购物的一般体验和认知问题。",
-      "original_text": "Joybuy siparişleri İngiltere'de 1.200 Post Office şubesinden teslim alınabilecek\n\nİngiltere'nin şube ağı Post Office, JD'nin Avrupa'daki e-ticaret platformu Joybuy ile kargo ortaklığı kurdu. \n\nhttps://t.co/UlNV60vK4g https://t.co/EN8emfCLtC",
-      "translation_zh": "Joybuy 订单将可在英国 1.200 家 Post Office 分支机构领取\n\n英国的网点网络 Post Office 与 JD 在欧洲的电商平台 Joybuy 建立了快递合作关系。\n\necomtrex.com/joybuy-post-office-ingiltere-1200-sube-teslim",
+      "original_text": "Joybuy rigole",
+      "translation_zh": "Joybuy 笑了",
       "translation_status": "translated",
       "summary_zh": "相关讨论涉及 主品牌 海外购物的一般体验和认知问题。",
-      "links": [
-        "https://www.ecomtrex.com/joybuy-post-office-ingiltere-1200-sube-teslim/"
-      ],
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HZFHojMW8AA9TkY.jpg",
-          "type": "photo",
-          "preview_image_url": "https://pbs.twimg.com/media/HZFHojMW8AA9TkY.jpg",
-          "media_url_https": "https://pbs.twimg.com/media/HZFHojMW8AA9TkY.jpg",
-          "expanded_url": "https://x.com/ecomtrexx/status/2130563012251791528/photo/1"
-        }
-      ],
+      "links": [],
+      "media": [],
       "score": {
-        "ips": 59,
-        "level": "medium",
+        "ips": 57,
+        "level": "low",
         "brand_relevance": 100,
         "risk_or_opportunity_intensity": 40,
-        "current_impact": 34,
-        "future_potential": 58,
+        "current_impact": 29,
+        "future_potential": 55,
         "credibility": 76,
         "business_impact": 42,
         "urgency": 40,
@@ -1155,203 +1374,279 @@
         "risk_labels": [],
         "opportunity_labels": [],
         "special_flags": [],
-        "explanation": "该情报与 主品牌 海外购物相关，当前综合优先级为 59。"
+        "explanation": "该情报与 主品牌 海外购物相关，当前综合优先级为 57。"
       },
-      "score_value": 59,
+      "score_value": 57,
       "score_label": "IPS",
       "tags": [
         "general_observation"
       ],
       "metrics": {
-        "total_likes": 63,
+        "total_likes": 17,
         "total_reposts": 5,
         "total_replies": 11,
-        "total_quotes": 2,
-        "total_bookmarks": 4,
-        "total_views": 3225,
-        "max_author_followers": 4791,
-        "public_interactions": 81
-      },
-      "post_metrics": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 1,
-        "quotes": 0,
-        "bookmarks": 1,
-        "views": 79
-      },
-      "source_count": 14,
-      "related_sources": 13,
-      "selected_reason": "内容指向购买意向与日常购物：用户表达下单、加购或尝试购买意向；当前 1 次赞评转引、79 浏览，同日相似讨论 14 条；研判：可用于判断主品牌是否被真实用户纳入购买选择。",
-      "recommended_action": "观察",
-      "href": "",
-      "external_href": "https://x.com/ecomtrexx/status/2130563012251791528",
-      "sentiment": "neutral",
-      "level": "medium"
-    },
-    {
-      "id": "featured-primary-cluster-003",
-      "brand": "primary",
-      "cluster_id": "primary-signal-003",
-      "source_type": "公开舆情",
-      "source_name": "主品牌 · @flintpostoffice",
-      "author_name": "Flint Post Office",
-      "author_handle": "flintpostoffice",
-      "author_avatar_url": "https://pbs.twimg.com/profile_images/1208128838296842244/rAt-kwE1_normal.png",
-      "author_followers": 4,
-      "author_following": 15,
-      "author_bio": "Flint Post Office is your local friendly Post Office that will cater for all you everyday needs from postage, banking, travel and much more!",
-      "author_location": "39-41 Church Street, CH65AD",
-      "author_joined_at": "2019-11-18T21:13:55Z",
-      "author_verified": false,
-      "post_url": "https://x.com/flintpostoffice/status/2130725490004504743",
-      "reply_to_post_id": null,
-      "reply_to_handle": null,
-      "quoted_post_id": null,
-      "conversation_id": "2130725490004504743",
-      "conversation_context": {},
-      "created_at": "2026-12-09T18:05:18Z",
-      "language": "en",
-      "title": "Fulfillment and after-sales risk discussion",
-      "display_title": "相关讨论涉及退款、退货、配送或售后体验风险。",
-      "original_text": "Shopping with Joybuy?\n\nWe're excited to say that you can now collect and return parcels right here at our branch. \n\nChoose our Post Office at the Joybuy checkout, collect when it's convenient, and let us take care of the rest. https://t.co/sKT6LcQiay",
-      "translation_zh": "在 Joybuy 购物？\n\n我们很高兴地宣布，你现在可以就在我们的网点领取和退回包裹。\n\n在 Joybuy 结账时选择我们的 Post Office，方便时来领取，剩下的就交给我们。",
-      "translation_status": "translated",
-      "summary_zh": "相关讨论涉及退款、退货、配送或售后体验风险。",
-      "links": [],
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HZHbiokXsAAT7aU.jpg",
-          "type": "photo",
-          "preview_image_url": "https://pbs.twimg.com/media/HZHbiokXsAAT7aU.jpg",
-          "media_url_https": "https://pbs.twimg.com/media/HZHbiokXsAAT7aU.jpg",
-          "expanded_url": "https://x.com/flintpostoffice/status/2130725490004504743/photo/1"
-        }
-      ],
-      "score": {
-        "ips": 78,
-        "level": "high",
-        "brand_relevance": 90,
-        "risk_or_opportunity_intensity": 78,
-        "current_impact": 70,
-        "future_potential": 56,
-        "credibility": 84,
-        "business_impact": 86,
-        "urgency": 85,
-        "sentiment": "negative",
-        "confidence": 0.81,
-        "recommended_action": "PR 准备回应",
-        "risk_labels": [
-          "fulfillment",
-          "after_sales",
-          "delivery"
-        ],
-        "opportunity_labels": [],
-        "special_flags": [],
-        "explanation": "退款议题直接影响信任与支付体验，当前影响力 70，未来发酵潜力 56，可信度 84。"
-      },
-      "score_value": 78,
-      "score_label": "IPS",
-      "tags": [
-        "fulfillment_risk",
-        "fulfillment",
-        "after_sales",
-        "delivery",
-        "需处置"
-      ],
-      "metrics": {
-        "total_likes": 354,
-        "total_reposts": 53,
-        "total_replies": 23,
         "total_quotes": 1,
-        "total_bookmarks": 461,
-        "total_views": 89622,
-        "max_author_followers": 204,
-        "public_interactions": 431
+        "total_bookmarks": 3,
+        "total_views": 1171,
+        "max_author_followers": 3200,
+        "public_interactions": 34
       },
       "post_metrics": {
         "likes": 0,
-        "reposts": 0,
+        "reposts": 1,
         "replies": 0,
         "quotes": 0,
-        "bookmarks": 0,
-        "views": 0
+        "bookmarks": 1,
+        "views": 73
       },
-      "source_count": 2,
-      "related_sources": 1,
-      "selected_reason": "内容指向退款/售后体验：用户明确提到退款、退货或售后处理；当前尚未形成可见互动，同日相似讨论 2 条；研判：主品牌的信任成本会被放大，需关注是否出现更多相似投诉。",
-      "recommended_action": "PR 准备回应",
+      "source_count": 13,
+      "related_sources": 12,
+      "selected_reason": "内容指向购买意向与日常购物：用户表达下单、加购或尝试购买意向；当前 1 次赞评转引、73 浏览，同日相似讨论 13 条；研判：可用于判断主品牌是否被真实用户纳入购买选择。",
+      "recommended_action": "观察",
       "href": "",
-      "external_href": "https://x.com/flintpostoffice/status/2130725490004504743",
-      "sentiment": "negative",
-      "level": "high"
+      "external_href": "https://x.com/ck33O_/status/2131067022519746982",
+      "sentiment": "neutral",
+      "level": "low"
     },
     {
-      "id": "featured-competitor-2130756435386765442",
+      "id": "featured-competitor-2131038041963692343",
       "brand": "competitor",
       "cluster_id": "",
       "source_type": "竞品异常",
-      "source_name": "样例竞品 · @DFA_TheArmhater",
-      "author_name": "◇DFA◇ #fireytwt",
-      "author_handle": "DFA_TheArmhater",
-      "author_avatar_url": "https://pbs.twimg.com/profile_images/2116990890463952896/6PmpFtkN_normal.jpg",
-      "author_followers": 201,
-      "author_following": 386,
-      "author_bio": "Proud OSC member. Minor. I'm open to new friends! \nPfp by @GingerDragonArt\nA beautiful intersex enby\n\nFirey Enthusiast 🔥\nDandy's World Enjoyer\npriv: @armhates",
-      "author_location": "Guess nigga",
-      "author_joined_at": "2023-10-25T20:10:03Z",
+      "source_name": "样例竞品 · @Talk2meeh",
+      "author_name": "Zahra B",
+      "author_handle": "Talk2meeh",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2130020371625598976/pkEdulgN_normal.jpg",
+      "author_followers": 16887,
+      "author_following": 10074,
+      "author_bio": "HR, Product Manager, i sell shoes @blisssonn : investor/; i enjoy for a living. i make customized jewelry",
+      "author_location": "Lagos, Nigeria",
+      "author_joined_at": "2022-01-01T11:02:56Z",
       "author_verified": false,
-      "post_url": "https://x.com/DFA_TheArmhater/status/2130756435386765442",
+      "post_url": "https://x.com/Talk2meeh/status/2131038041963692343",
       "reply_to_post_id": null,
       "reply_to_handle": null,
       "quoted_post_id": null,
-      "conversation_id": "2130756435386765442",
+      "conversation_id": "2131038041963692343",
       "conversation_context": {
         "posts": []
       },
-      "created_at": "2026-12-09T20:08:16Z",
+      "created_at": "2026-12-10T14:47:16Z",
       "language": "en",
       "title": "样例竞品购买意向与日常购物进入竞品观察",
       "display_title": "样例竞品购买意向与日常购物进入竞品观察",
-      "original_text": "I'm crying yo how is my temu order already on the way",
-      "translation_zh": "我哭了哟，我的 temu 订单怎么已经在路上了",
+      "original_text": "My temu order finally arrived🥳💃🏼",
+      "translation_zh": "我的 Temu 订单终于到了🥳💃🏼",
       "translation_status": "translated",
       "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
       "links": [],
-      "media": [],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131037998691000320/img/iRVQaK8QJ7ZuzVc_.jpg",
+          "type": "video",
+          "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131037998691000320/img/iRVQaK8QJ7ZuzVc_.jpg",
+          "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2131037998691000320/img/iRVQaK8QJ7ZuzVc_.jpg",
+          "video_info": {
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration_millis": 2290,
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2131037998691000320/pl/-3x9o473x_ylH-1W.m3u8"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2131037998691000320/vid/avc1/320x568/BJsX7UU8Rtm4lPxm.mp4"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2131037998691000320/vid/avc1/480x852/Hkl5L-hrn2-YCaXV.mp4"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2131037998691000320/vid/avc1/720x1280/4B9eDQvMjIwL1A1C.mp4"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2131037998691000320/vid/avc1/1080x1920/Ef4061DkQAXq5C73.mp4"
+              }
+            ]
+          },
+          "expanded_url": "https://x.com/Talk2meeh/status/2131038041963692343/video/1"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131037999215353857/img/VMpvifCGbZpZPXAR.jpg",
+          "type": "video",
+          "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131037999215353857/img/VMpvifCGbZpZPXAR.jpg",
+          "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2131037999215353857/img/VMpvifCGbZpZPXAR.jpg",
+          "video_info": {
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration_millis": 450,
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2131037999215353857/pl/HdZ50eWEnwa5vp96.m3u8"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2131037999215353857/vid/avc1/320x568/xizjyc6FEBcL3mdw.mp4"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2131037999215353857/vid/avc1/480x852/zfxN21Eo4-cvowHg.mp4"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2131037999215353857/vid/avc1/720x1280/mUV8wQ_R4KQNqMEJ.mp4"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2131037999215353857/vid/avc1/1080x1920/riRohpUnrdSXr17m.mp4"
+              }
+            ]
+          },
+          "expanded_url": "https://x.com/Talk2meeh/status/2131038041963692343/video/2"
+        }
+      ],
       "score": {
-        "ips": 56,
+        "ips": 59,
+        "level": "medium",
+        "sentiment": "positive"
+      },
+      "score_value": 59,
+      "score_label": "CSI",
+      "tags": [
+        "竞品",
+        "positive"
+      ],
+      "metrics": {
+        "likes": 18,
+        "reposts": 9,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 444
+      },
+      "post_metrics": {
+        "likes": 18,
+        "reposts": 9,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 444
+      },
+      "source_count": 1,
+      "related_sources": 0,
+      "selected_reason": "内容指向购买意向与日常购物：用户表达下单、加购或尝试购买意向；转引信号相对突出，当前 30 次赞评转引、444 浏览；研判：可作为竞品自然需求与用户使用场景样本，需结合互动与浏览判断是否异常。",
+      "recommended_action": "纳入竞品基线观察",
+      "href": "",
+      "external_href": "https://x.com/Talk2meeh/status/2131038041963692343",
+      "sentiment": "positive",
+      "level": "medium"
+    },
+    {
+      "id": "featured-competitor-2130956864003133566",
+      "brand": "competitor",
+      "cluster_id": "",
+      "source_type": "竞品异常",
+      "source_name": "样例竞品 · @ttakibr",
+      "author_name": "Lena",
+      "author_handle": "ttakibr",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2108954144463601666/AXKaaami_normal.jpg",
+      "author_followers": 6186,
+      "author_following": 4074,
+      "author_bio": "descomplicando a vida com ofertas e cupons",
+      "author_location": null,
+      "author_joined_at": "2024-03-23T23:39:39Z",
+      "author_verified": false,
+      "post_url": "https://x.com/ttakibr/status/2130956864003133566",
+      "reply_to_post_id": null,
+      "reply_to_handle": null,
+      "quoted_post_id": null,
+      "conversation_id": "2130956864003133566",
+      "conversation_context": {
+        "posts": []
+      },
+      "created_at": "2026-12-10T09:24:42Z",
+      "language": "pt",
+      "title": "样例竞品价格促销与导购进入竞品观察",
+      "display_title": "样例竞品价格促销与导购进入竞品观察",
+      "original_text": "CUPOM TEMU LIBERADO \n\n⭐️acr837069\n⭐️acw434452\n\nColoca um por vez na lupa do app, e resgata os cupons \n\nAtiva sempre aqui\ntemu.to/m",
+      "translation_zh": "TEMU 优惠券已开放\n\n⭐️acr837069\n⭐️acw434452\n\n在 App 的搜索栏里一次输入一个，并领取优惠券\n\n始终在这里激活\ntemu.to/m",
+      "translation_status": "translated",
+      "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
+      "links": [
+        "https://temu.to/m/uisszjvedzm"
+      ],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HZKt92SWoAABRci.jpg",
+          "type": "animated_gif",
+          "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZKt92SWoAABRci.jpg",
+          "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HZKt92SWoAABRci.jpg",
+          "video_info": {
+            "aspect_ratio": [
+              1,
+              1
+            ],
+            "variants": [
+              {
+                "bitrate": 0,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/tweet_video/HZKt92SWoAABRci.mp4"
+              }
+            ]
+          },
+          "expanded_url": "https://x.com/ttakibr/status/2130956864003133566/photo/1"
+        }
+      ],
+      "score": {
+        "ips": 58,
         "level": "medium",
         "sentiment": "neutral"
       },
-      "score_value": 56,
+      "score_value": 58,
       "score_label": "CSI",
       "tags": [
         "竞品",
         "neutral"
       ],
       "metrics": {
-        "likes": 4,
-        "reposts": 1,
-        "replies": 0,
+        "likes": 10,
+        "reposts": 9,
+        "replies": 5,
         "quotes": 0,
         "bookmarks": 0,
-        "views": 132
+        "views": 229
       },
       "post_metrics": {
-        "likes": 4,
-        "reposts": 1,
-        "replies": 0,
+        "likes": 10,
+        "reposts": 9,
+        "replies": 5,
         "quotes": 0,
         "bookmarks": 0,
-        "views": 132
+        "views": 229
       },
       "source_count": 1,
       "related_sources": 0,
-      "selected_reason": "内容指向购买意向与日常购物：用户表达下单、加购或尝试购买意向；当前 5 次赞评转引、132 浏览；研判：可作为竞品自然需求与用户使用场景样本，需结合互动与浏览判断是否异常。",
+      "selected_reason": "内容指向价格促销与导购：内容强调优惠、低价、券包或导购入口；转引信号相对突出，当前 24 次赞评转引、229 浏览；研判：有助于观察样例竞品拉新促销话术及垃圾推广占比。",
       "recommended_action": "纳入竞品基线观察",
       "href": "",
-      "external_href": "https://x.com/DFA_TheArmhater/status/2130756435386765442",
+      "external_href": "https://x.com/ttakibr/status/2130956864003133566",
       "sentiment": "neutral",
       "level": "medium"
     }
@@ -1360,283 +1655,155 @@
     {
       "rank": 1,
       "title": "相关讨论集中在商品上架、优惠导购或库存信息。",
-      "cluster_id": "primary-signal-005",
-      "score_value": 71,
+      "cluster_id": "primary-signal-006",
+      "score_value": 73,
       "level": "medium",
-      "source_count": 16,
-      "count_label": "16 条同日相似讨论",
-      "reason": "内容指向价格促销与导购：内容强调优惠、低价、券包或导购入口；作者具备较高影响力（170090 followers），当前 10 次赞评转引、6457 浏览，同日相似讨论 16 条；研判：可评估是否存在可借势传播的价格/活动卖点。"
+      "source_count": 17,
+      "count_label": "17 条同日相似讨论",
+      "reason": "内容指向价格促销与导购：内容强调优惠、低价、券包或导购入口；当前 5 次赞评转引、1864 浏览，同日相似讨论 17 条；研判：可评估是否存在可借势传播的价格/活动卖点。"
     },
     {
       "rank": 2,
       "title": "相关讨论涉及公司、资本市场、战略或行业报告背景。",
-      "cluster_id": "primary-signal-001",
-      "score_value": 76,
+      "cluster_id": "primary-signal-002",
+      "score_value": 73,
       "level": "medium",
-      "source_count": 10,
-      "count_label": "10 条同日相似讨论",
-      "reason": "内容指向公司/资本市场信息：内容涉及公司战略、资本市场、行业报告或管理层动态；作者具备较高影响力（48597 followers），当前 100 次赞评转引、3818 浏览，同日相似讨论 10 条；研判：对品牌心智有间接影响，应与消费者体验类舆情分开阅读。"
+      "source_count": 8,
+      "count_label": "8 条同日相似讨论",
+      "reason": "内容指向公司/资本市场信息：内容涉及公司战略、资本市场、行业报告或管理层动态；转引信号相对突出，当前 37 次赞评转引、788 浏览，同日相似讨论 8 条；研判：对品牌心智有间接影响，应与消费者体验类舆情分开阅读。"
     },
     {
       "rank": 3,
-      "title": "相关讨论把主品牌与其他购物平台进行价格、配送或品类对比。",
-      "cluster_id": "primary-signal-002",
-      "score_value": 61,
+      "title": "相关讨论涉及退款、退货、配送或售后体验风险。",
+      "cluster_id": "primary-signal-004",
+      "score_value": 71,
       "level": "medium",
       "source_count": 2,
       "count_label": "2 条同日相似讨论",
-      "reason": "内容指向竞品对照与替代选择：用户把主品牌与其他平台进行价格、配送或品类对比；当前传播仍弱，198 浏览且暂无赞评转引，同日相似讨论 2 条；研判：适合观察主品牌在海外用户购物选择中的竞争位置。"
+      "reason": "内容指向退款/售后体验：用户明确提到退款、退货或售后处理；评论参与高于普通样本，当前 4 次赞评转引、361 浏览，同日相似讨论 2 条；研判：主品牌的信任成本会被放大，需关注是否出现更多相似投诉。"
     },
     {
       "rank": 4,
-      "title": "相关讨论涉及 主品牌 海外购物的一般体验和认知问题。",
-      "cluster_id": "primary-signal-004",
-      "score_value": 59,
+      "title": "相关讨论把主品牌与其他购物平台进行价格、配送或品类对比。",
+      "cluster_id": "primary-signal-003",
+      "score_value": 64,
       "level": "medium",
-      "source_count": 14,
-      "count_label": "14 条同日相似讨论",
-      "reason": "内容指向购买意向与日常购物：用户表达下单、加购或尝试购买意向；当前 1 次赞评转引、79 浏览，同日相似讨论 14 条；研判：可用于判断主品牌是否被真实用户纳入购买选择。"
+      "source_count": 3,
+      "count_label": "3 条同日相似讨论",
+      "reason": "内容指向竞品对照与替代选择：用户把主品牌与其他平台进行价格、配送或品类对比；当前传播仍弱，222 浏览且暂无赞评转引，同日相似讨论 3 条；研判：适合观察主品牌在海外用户购物选择中的竞争位置。"
     },
     {
       "rank": 5,
-      "title": "相关讨论涉及退款、退货、配送或售后体验风险。",
-      "cluster_id": "primary-signal-003",
-      "score_value": 78,
-      "level": "high",
-      "source_count": 2,
-      "count_label": "2 条同日相似讨论",
-      "reason": "内容指向退款/售后体验：用户明确提到退款、退货或售后处理；当前尚未形成可见互动，同日相似讨论 2 条；研判：主品牌的信任成本会被放大，需关注是否出现更多相似投诉。"
+      "title": "相关讨论涉及 主品牌 海外购物的一般体验和认知问题。",
+      "cluster_id": "primary-signal-005",
+      "score_value": 57,
+      "level": "low",
+      "source_count": 13,
+      "count_label": "13 条同日相似讨论",
+      "reason": "内容指向购买意向与日常购物：用户表达下单、加购或尝试购买意向；当前 1 次赞评转引、73 浏览，同日相似讨论 13 条；研判：可用于判断主品牌是否被真实用户纳入购买选择。"
     }
   ],
   "competitor": {
     "brand": "competitor",
-    "volume": 10,
+    "volume": 19,
     "sentiment": {
-      "negative": 0,
-      "neutral": 10,
-      "positive": 0
+      "negative": 1,
+      "neutral": 17,
+      "positive": 1
     },
     "top_terms": [
       {
         "term": "delivery",
-        "count": 2
+        "count": 1
+      },
+      {
+        "term": "refund",
+        "count": 1
+      },
+      {
+        "term": "customer service",
+        "count": 1
+      },
+      {
+        "term": "fake",
+        "count": 1
+      },
+      {
+        "term": "arrived",
+        "count": 1
       }
     ],
     "top_posts": [
       {
-        "post_id": "2130661886349709604",
-        "url": "https://x.com/ms_khayy/status/2130661886349709604",
-        "text": "Finally got my order from temu… and half of it is what i want vs what i got",
-        "original_text": "Finally got my order from temu… and half of it is what i want vs what i got",
+        "post_id": "2131038041963692343",
+        "url": "https://x.com/Talk2meeh/status/2131038041963692343",
+        "text": "My temu order finally arrived🥳💃🏼",
+        "original_text": "My temu order finally arrived🥳💃🏼 https://t.co/ieny0oOjIS",
         "links": [],
-        "translation_zh": "终于收到我在 temu 下的订单了……结果有一半都是“我想要的 vs 我拿到的”",
+        "translation_zh": "我的 Temu 订单终于到了🥳💃🏼",
         "translation_status": "translated",
         "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
-        "author_name": "cocosheen ᢉ𐭩🦚",
-        "author_handle": "ms_khayy",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/2124970841666428928/X8DrztZZ_normal.jpg",
-        "author_followers": 4847,
-        "author_following": 3499,
-        "author_bio": "Esq👩‍⚖️ one of one🌸\n\nEle Ajóké",
-        "author_location": "Here,sometimes",
-        "author_joined_at": "2018-07-20T12:03:06Z",
+        "author_name": "Zahra B",
+        "author_handle": "Talk2meeh",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/2130020371625598976/pkEdulgN_normal.jpg",
+        "author_followers": 16887,
+        "author_following": 10074,
+        "author_bio": "HR, Product Manager, i sell shoes @blisssonn : investor/; i enjoy for a living. i make customized jewelry",
+        "author_location": "Lagos, Nigeria",
+        "author_joined_at": "2022-01-01T11:02:56Z",
         "author_verified": false,
-        "created_at": "2026-12-09T13:52:34Z",
+        "created_at": "2026-12-10T14:47:16Z",
         "reply_to_post_id": null,
         "reply_to_handle": null,
         "quoted_post_id": null,
-        "conversation_id": "2130661886349709604",
-        "conversation_context": {},
-        "language": "en",
-        "media": [],
-        "metrics": {
-          "likes": 3,
-          "reposts": 0,
-          "replies": 5,
-          "quotes": 0,
-          "bookmarks": 0,
-          "views": 563
-        },
-        "sentiment": "neutral",
-        "matched_terms": []
-      },
-      {
-        "post_id": "2130756435386765442",
-        "url": "https://x.com/DFA_TheArmhater/status/2130756435386765442",
-        "text": "I'm crying yo how is my temu order already on the way",
-        "original_text": "I'm crying yo how is my temu order already on the way",
-        "links": [],
-        "translation_zh": "我哭了哟，我的 temu 订单怎么已经在路上了",
-        "translation_status": "translated",
-        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
-        "author_name": "◇DFA◇ #fireytwt",
-        "author_handle": "DFA_TheArmhater",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/2116990890463952896/6PmpFtkN_normal.jpg",
-        "author_followers": 201,
-        "author_following": 386,
-        "author_bio": "Proud OSC member. Minor. I'm open to new friends! \nPfp by @GingerDragonArt\nA beautiful intersex enby\n\nFirey Enthusiast 🔥\nDandy's World Enjoyer\npriv: @armhates",
-        "author_location": "Guess nigga",
-        "author_joined_at": "2023-10-25T20:10:03Z",
-        "author_verified": false,
-        "created_at": "2026-12-09T20:08:16Z",
-        "reply_to_post_id": null,
-        "reply_to_handle": null,
-        "quoted_post_id": null,
-        "conversation_id": "2130756435386765442",
-        "conversation_context": {},
-        "language": "en",
-        "media": [],
-        "metrics": {
-          "likes": 4,
-          "reposts": 1,
-          "replies": 0,
-          "quotes": 0,
-          "bookmarks": 0,
-          "views": 132
-        },
-        "sentiment": "neutral",
-        "matched_terms": []
-      },
-      {
-        "post_id": "2130561261360517249",
-        "url": "https://x.com/jiwashiboo/status/2130561261360517249",
-        "text": "@shoptemu Ticket ID: 1796400711037442\n\nDoes Temu Customer Support actually understand customers’ problems, or do they simply send irrelevant, scripted responses?\n\nI clearly explained my return issue and asked for specific assistance, but the responses were completely unrelated",
-        "original_text": "@shoptemu Ticket ID: 1796400711037442\n\nDoes Temu Customer Support actually understand customers’ problems, or do they simply send irrelevant, scripted responses?\n\nI clearly explained my return issue and asked for specific assistance, but the responses were completely unrelated https://t.co/8rH8MGA1GT",
-        "links": [],
-        "translation_zh": "@shoptemu 工单 ID：1796400711037442\n\nTemu 客服真的理解顾客的问题吗，还是只是发送不相关的、照本宣科的回复？\n\n我已经清楚说明了我的退货问题，并请求具体协助，但回复完全不相关",
-        "translation_status": "translated",
-        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
-        "author_name": "Dowin Jiwa Shiboo",
-        "author_handle": "jiwashiboo",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/805648675343134720/GVLWsJQm_normal.jpg",
-        "author_followers": 33,
-        "author_following": 23,
-        "author_bio": "Challenges drive me.",
-        "author_location": "Ontario, Canada",
-        "author_joined_at": "2010-06-11T06:24:44Z",
-        "author_verified": false,
-        "created_at": "2026-12-09T07:12:43Z",
-        "reply_to_post_id": null,
-        "reply_to_handle": null,
-        "quoted_post_id": null,
-        "conversation_id": "2130561261360517249",
+        "conversation_id": "2131038041963692343",
         "conversation_context": {},
         "language": "en",
         "media": [
           {
+            "additional_media_info": {
+              "monetizable": false
+            },
             "allow_download_status": {
               "allow_download": true
             },
-            "display_url": "pic.x.com/8rH8MGA1GT",
-            "expanded_url": "https://x.com/jiwashiboo/status/2130561261360517249/photo/1",
+            "display_url": "pic.x.com/ieny0oOjIS",
+            "expanded_url": "https://x.com/Talk2meeh/status/2131038041963692343/video/1",
             "ext_media_availability": {
               "status": "Available"
             },
-            "features": {
-              "large": {
-                "faces": [
-                  {
-                    "h": 309,
-                    "w": 309,
-                    "x": 733,
-                    "y": 1305
-                  }
-                ]
-              },
-              "medium": {
-                "faces": [
-                  {
-                    "h": 186,
-                    "w": 186,
-                    "x": 441,
-                    "y": 786
-                  }
-                ]
-              },
-              "orig": {
-                "faces": [
-                  {
-                    "h": 309,
-                    "w": 309,
-                    "x": 733,
-                    "y": 1305
-                  }
-                ]
-              },
-              "small": {
-                "faces": [
-                  {
-                    "h": 105,
-                    "w": 105,
-                    "x": 250,
-                    "y": 445
-                  }
-                ]
-              }
-            },
-            "id_str": "2130561256884948992",
+            "id_str": "2131037998691000320",
             "indices": [
-              278,
-              301
+              33,
+              56
             ],
-            "media_key": "3_2130561256884948992",
+            "media_key": "13_2131037998691000320",
             "media_results": {
               "result": {
-                "media_key": "3_2130561256884948992"
+                "media_key": "13_2131037998691000320"
               }
             },
-            "media_url_https": "https://pbs.twimg.com/media/HZFGLMjWUAA_Dye.jpg",
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2131037998691000320/img/iRVQaK8QJ7ZuzVc_.jpg",
             "original_info": {
-              "focus_rects": [
-                {
-                  "h": 675,
-                  "w": 1206,
-                  "x": 0,
-                  "y": 210
-                },
-                {
-                  "h": 1206,
-                  "w": 1206,
-                  "x": 0,
-                  "y": 0
-                },
-                {
-                  "h": 1375,
-                  "w": 1206,
-                  "x": 0,
-                  "y": 0
-                },
-                {
-                  "h": 1992,
-                  "w": 996,
-                  "x": 148,
-                  "y": 0
-                },
-                {
-                  "h": 1992,
-                  "w": 1206,
-                  "x": 0,
-                  "y": 0
-                }
-              ],
-              "height": 1992,
-              "width": 1206
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
             },
             "sizes": {
               "large": {
-                "h": 1992,
+                "h": 1920,
                 "resize": "fit",
-                "w": 1206
+                "w": 1080
               },
               "medium": {
                 "h": 1200,
                 "resize": "fit",
-                "w": 727
+                "w": 675
               },
               "small": {
                 "h": 680,
                 "resize": "fit",
-                "w": 412
+                "w": 383
               },
               "thumb": {
                 "h": 150,
@@ -1644,123 +1811,83 @@
                 "w": 150
               }
             },
-            "type": "photo",
-            "url": "https://t.co/8rH8MGA1GT"
+            "type": "video",
+            "url": "https://t.co/ieny0oOjIS",
+            "video_info": {
+              "aspect_ratio": [
+                9,
+                16
+              ],
+              "duration_millis": 2290,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2131037998691000320/pl/-3x9o473x_ylH-1W.m3u8"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2131037998691000320/vid/avc1/320x568/BJsX7UU8Rtm4lPxm.mp4"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2131037998691000320/vid/avc1/480x852/Hkl5L-hrn2-YCaXV.mp4"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2131037998691000320/vid/avc1/720x1280/4B9eDQvMjIwL1A1C.mp4"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2131037998691000320/vid/avc1/1080x1920/Ef4061DkQAXq5C73.mp4"
+                }
+              ]
+            }
           },
           {
-            "allow_download_status": {
-              "allow_download": true
+            "additional_media_info": {
+              "monetizable": false
             },
-            "display_url": "pic.x.com/8rH8MGA1GT",
-            "expanded_url": "https://x.com/jiwashiboo/status/2130561261360517249/photo/2",
+            "display_url": "pic.x.com/ieny0oOjIS",
+            "expanded_url": "https://x.com/Talk2meeh/status/2131038041963692343/video/2",
             "ext_media_availability": {
               "status": "Available"
             },
-            "features": {
-              "large": {
-                "faces": [
-                  {
-                    "h": 197,
-                    "w": 197,
-                    "x": 580,
-                    "y": 1612
-                  }
-                ]
-              },
-              "medium": {
-                "faces": [
-                  {
-                    "h": 121,
-                    "w": 121,
-                    "x": 358,
-                    "y": 995
-                  }
-                ]
-              },
-              "orig": {
-                "faces": [
-                  {
-                    "h": 197,
-                    "w": 197,
-                    "x": 580,
-                    "y": 1612
-                  }
-                ]
-              },
-              "small": {
-                "faces": [
-                  {
-                    "h": 68,
-                    "w": 68,
-                    "x": 202,
-                    "y": 564
-                  }
-                ]
-              }
-            },
-            "id_str": "2130561256884940800",
+            "id_str": "2131037999215353857",
             "indices": [
-              278,
-              301
+              33,
+              56
             ],
-            "media_key": "3_2130561256884940800",
+            "media_key": "13_2131037999215353857",
             "media_results": {
               "result": {
-                "media_key": "3_2130561256884940800"
+                "media_key": "13_2131037999215353857"
               }
             },
-            "media_url_https": "https://pbs.twimg.com/media/HZFGLMjWMAAbyMp.jpg",
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2131037999215353857/img/VMpvifCGbZpZPXAR.jpg",
             "original_info": {
-              "focus_rects": [
-                {
-                  "h": 675,
-                  "w": 1206,
-                  "x": 0,
-                  "y": 1165
-                },
-                {
-                  "h": 1206,
-                  "w": 1206,
-                  "x": 0,
-                  "y": 736
-                },
-                {
-                  "h": 1375,
-                  "w": 1206,
-                  "x": 0,
-                  "y": 567
-                },
-                {
-                  "h": 1942,
-                  "w": 971,
-                  "x": 48,
-                  "y": 0
-                },
-                {
-                  "h": 1942,
-                  "w": 1206,
-                  "x": 0,
-                  "y": 0
-                }
-              ],
-              "height": 1942,
-              "width": 1206
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
             },
             "sizes": {
               "large": {
-                "h": 1942,
+                "h": 1920,
                 "resize": "fit",
-                "w": 1206
+                "w": 1080
               },
               "medium": {
                 "h": 1200,
                 "resize": "fit",
-                "w": 745
+                "w": 675
               },
               "small": {
                 "h": 680,
                 "resize": "fit",
-                "w": 422
+                "w": 383
               },
               "thumb": {
                 "h": 150,
@@ -1768,91 +1895,258 @@
                 "w": 150
               }
             },
-            "type": "photo",
-            "url": "https://t.co/8rH8MGA1GT"
+            "type": "video",
+            "url": "https://t.co/ieny0oOjIS",
+            "video_info": {
+              "aspect_ratio": [
+                9,
+                16
+              ],
+              "duration_millis": 450,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2131037999215353857/pl/HdZ50eWEnwa5vp96.m3u8"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2131037999215353857/vid/avc1/320x568/xizjyc6FEBcL3mdw.mp4"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2131037999215353857/vid/avc1/480x852/zfxN21Eo4-cvowHg.mp4"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2131037999215353857/vid/avc1/720x1280/mUV8wQ_R4KQNqMEJ.mp4"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2131037999215353857/vid/avc1/1080x1920/riRohpUnrdSXr17m.mp4"
+                }
+              ]
+            }
           }
         ],
         "metrics": {
-          "likes": 0,
-          "reposts": 0,
-          "replies": 1,
+          "likes": 18,
+          "reposts": 9,
+          "replies": 3,
           "quotes": 0,
           "bookmarks": 0,
-          "views": 40
+          "views": 444
         },
-        "sentiment": "neutral",
-        "matched_terms": [
-          "return"
-        ]
+        "sentiment": "positive",
+        "matched_terms": []
       },
       {
-        "post_id": "2130738343558217730",
-        "url": "https://x.com/ArnesGamingExpe/status/2130738343558217730",
-        "text": "🛒 Temu 30% OFF — Just use code: \"rfb014549\"\nGrab the Temu app, apply the code at checkout, and enjoy 30% off your entire order.\nSimple, clean, no fuss — just solid savings. Perfect for everything from home essentials to gadgets.",
-        "original_text": "🛒 Temu 30% OFF — Just use code: \"rfb014549\"\nGrab the Temu app, apply the code at checkout, and enjoy 30% off your entire order.\nSimple, clean, no fuss — just solid savings. Perfect for everything from home essentials to gadgets.",
-        "links": [],
-        "translation_zh": "🛒 Temu 30% 折扣——只需使用代码：“rfb014549”\n下载 Temu 应用，在结账时输入代码，即可享受整单 30% 折扣。\n简单、清爽、不麻烦——就是实实在在的省钱。从家居必需品到小工具，什么都很适合。",
+        "post_id": "2130956864003133566",
+        "url": "https://x.com/ttakibr/status/2130956864003133566",
+        "text": "CUPOM TEMU LIBERADO \n\n⭐️acr837069\n⭐️acw434452\n\nColoca um por vez na lupa do app, e resgata os cupons \n\nAtiva sempre aqui\ntemu.to/m",
+        "original_text": "CUPOM TEMU LIBERADO \n\n⭐️acr837069\n⭐️acw434452\n\nColoca um por vez na lupa do app, e resgata os cupons \n\nAtiva sempre aqui\nhttps://t.co/7kiNsjLE76 https://t.co/DXL4vs3CI7",
+        "links": [
+          "https://temu.to/m/uisszjvedzm"
+        ],
+        "translation_zh": "TEMU 优惠券已开放\n\n⭐️acr837069\n⭐️acw434452\n\n在 App 的搜索栏里一次输入一个，并领取优惠券\n\n始终在这里激活\ntemu.to/m",
         "translation_status": "translated",
         "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
-        "author_name": "World Football News And Updates",
-        "author_handle": "ArnesGamingExpe",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/1891742800774828033/o8U-QkGt_normal.jpg",
-        "author_followers": 21,
-        "author_following": 131,
-        "author_bio": "I'm listening to The World Football News And UpdatesPodcast on Podbean, check it out!",
+        "author_name": "Lena",
+        "author_handle": "ttakibr",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/2108954144463601666/AXKaaami_normal.jpg",
+        "author_followers": 6186,
+        "author_following": 4074,
+        "author_bio": "descomplicando a vida com ofertas e cupons",
         "author_location": null,
-        "author_joined_at": "2024-03-09T05:48:59Z",
+        "author_joined_at": "2024-03-23T23:39:39Z",
         "author_verified": false,
-        "created_at": "2026-12-09T18:56:22Z",
+        "created_at": "2026-12-10T09:24:42Z",
         "reply_to_post_id": null,
         "reply_to_handle": null,
         "quoted_post_id": null,
-        "conversation_id": "2130738343558217730",
+        "conversation_id": "2130956864003133566",
         "conversation_context": {},
-        "language": "en",
-        "media": [],
+        "language": "pt",
+        "media": [
+          {
+            "display_url": "pic.x.com/DXL4vs3CI7",
+            "expanded_url": "https://x.com/ttakibr/status/2130956864003133566/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2130956851755786240",
+            "indices": [
+              145,
+              168
+            ],
+            "media_key": "16_2130956851755786240",
+            "media_results": {
+              "result": {
+                "media_key": "16_2130956851755786240"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HZKt92SWoAABRci.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 480,
+              "width": 480
+            },
+            "sizes": {
+              "large": {
+                "h": 480,
+                "resize": "fit",
+                "w": 480
+              },
+              "medium": {
+                "h": 480,
+                "resize": "fit",
+                "w": 480
+              },
+              "small": {
+                "h": 480,
+                "resize": "fit",
+                "w": 480
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "animated_gif",
+            "url": "https://t.co/DXL4vs3CI7",
+            "video_info": {
+              "aspect_ratio": [
+                1,
+                1
+              ],
+              "variants": [
+                {
+                  "bitrate": 0,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/tweet_video/HZKt92SWoAABRci.mp4"
+                }
+              ]
+            }
+          }
+        ],
         "metrics": {
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
+          "likes": 10,
+          "reposts": 9,
+          "replies": 5,
           "quotes": 0,
           "bookmarks": 0,
-          "views": 5
+          "views": 229
         },
         "sentiment": "neutral",
         "matched_terms": []
       },
       {
-        "post_id": "2130744227118137529",
-        "url": "https://x.com/Quick8989/status/2130744227118137529",
-        "text": "🛍️ Get $0 gifts with Temu!\nVisit temu.to/k search rfa475681 in the app, and redeem rfc282595 for 30% off your order.\nPlus, enjoy free returns within 90 days.\n⚠️ Only for app users with qualifying orders. T&Cs apply.",
-        "original_text": "🛍️ Get $0 gifts with Temu!\nVisit https://t.co/OiFxHbXLPb search rfa475681 in the app, and redeem rfc282595 for 30% off your order.\nPlus, enjoy free returns within 90 days.\n⚠️ Only for app users with qualifying orders. T&amp;Cs apply. https://t.co/SEcAirgWEY",
-        "links": [
-          "https://temu.to/k/pyw7majj68f"
-        ],
-        "translation_zh": "🛍️ 在 Temu 获得 $0 礼品！\n访问 temu.to/k，在应用中搜索 rfa475681，并兑换 rfc282595，享受订单 30% 折扣。\n此外，还可享受 90 天内免费退货。\n⚠️ 仅限应用用户且订单符合条件。适用条款和条件。",
+        "post_id": "2131021569204101190",
+        "url": "https://x.com/Zaynab_busayo/status/2131021569204101190",
+        "text": "Temu never ship my order, my secret Santa gift is inside 😭😭😭😭 esin ti de.",
+        "original_text": "Temu never ship my order, my secret Santa gift is inside 😭😭😭😭 esin ti de.",
+        "links": [],
+        "translation_zh": "Temu 一直不发我的订单，我的神秘圣诞老人礼物在里面 😭😭😭😭 esin ti de。",
         "translation_status": "translated",
         "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
-        "author_name": "MindBeenGone",
-        "author_handle": "Quick8989",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/1564975302996119552/y-Sj3KM2_normal.jpg",
-        "author_followers": 455,
-        "author_following": 468,
-        "author_bio": "My Heart Must Be Coded & Encrypted In Hyroglifics Cause I Feel Like Nobody Understands All The Love I Have 2 Give Cashapp - $Quick8989\n#RoboticGang\n#StayBlessed",
-        "author_location": "NC",
-        "author_joined_at": "2016-08-17T17:59:14Z",
+        "author_name": "presido zainab🦄🦄🦄",
+        "author_handle": "Zaynab_busayo",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/2008550354799976448/iSDzfopz_normal.jpg",
+        "author_followers": 6109,
+        "author_following": 3711,
+        "author_bio": "A gold digger A human A woman A Muslimah.",
+        "author_location": "Lagos, Nigeria",
+        "author_joined_at": "2012-05-03T03:00:46Z",
         "author_verified": false,
-        "created_at": "2026-12-09T19:19:45Z",
+        "created_at": "2026-12-10T13:41:49Z",
         "reply_to_post_id": null,
         "reply_to_handle": null,
         "quoted_post_id": null,
-        "conversation_id": "2130744227118137529",
+        "conversation_id": "2131021569204101190",
+        "conversation_context": {},
+        "language": "en",
+        "media": [],
+        "metrics": {
+          "likes": 17,
+          "reposts": 0,
+          "replies": 6,
+          "quotes": 0,
+          "bookmarks": 0,
+          "views": 1713
+        },
+        "sentiment": "neutral",
+        "matched_terms": []
+      },
+      {
+        "post_id": "2130933776150651254",
+        "url": "https://x.com/ERM700/status/2130933776150651254",
+        "text": "🏆👑💰\nTEMU Rabattcode 30% für neue Nutzer 🇩🇪\n💶 TEMU Gutschein – 30% Rabatt\n💰 TEMU Aktionscode jetzt aktiv\n👉 Code: ALi342708 \n📱 Gib den Code in die Suchleiste der App ein\n🆕 Perfekt für neue Konten",
+        "original_text": "🏆👑💰\nTEMU Rabattcode 30% für neue Nutzer 🇩🇪\n💶 TEMU Gutschein – 30% Rabatt\n💰 TEMU Aktionscode jetzt aktiv\n👉 Code: ALi342708 \n📱 Gib den Code in die Suchleiste der App ein\n🆕 Perfekt für neue Konten",
+        "links": [],
+        "translation_zh": "🏆👑💰\nTEMU 新用户 30% 折扣码 🇩🇪\n💶 TEMU 优惠券 – 30% 折扣\n💰 TEMU 促销码现已生效\n👉 代码：ALi342708 \n📱 在 App 的搜索栏中输入该代码\n🆕 非常适合新账户",
+        "translation_status": "translated",
+        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
+        "author_name": "ERM Ⓧ ",
+        "author_handle": "ERM700",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/2121601659654529024/OQFHsMR8_normal.jpg",
+        "author_followers": 616,
+        "author_following": 1699,
+        "author_bio": null,
+        "author_location": "Mars",
+        "author_joined_at": "2025-08-28T14:17:33Z",
+        "author_verified": false,
+        "created_at": "2026-12-10T07:52:57Z",
+        "reply_to_post_id": null,
+        "reply_to_handle": null,
+        "quoted_post_id": null,
+        "conversation_id": "2130933776150651254",
+        "conversation_context": {},
+        "language": "de",
+        "media": [],
+        "metrics": {
+          "likes": 3,
+          "reposts": 3,
+          "replies": 5,
+          "quotes": 2,
+          "bookmarks": 0,
+          "views": 17
+        },
+        "sentiment": "neutral",
+        "matched_terms": []
+      },
+      {
+        "post_id": "2131059738385453185",
+        "url": "https://x.com/nossoorgulhoth/status/2131059738385453185",
+        "text": "🦠\n\nTemu discount code for both new and existing users! 🎉 Use code acs583731 to get up🥲to 85% off, including free shipping. 🛍️✨",
+        "original_text": "🦠\n\nTemu discount code for both new and existing users! 🎉 Use code acs583731 to get up🥲to 85% off, including free shipping. 🛍️✨ https://t.co/6xiLcNCNDg",
+        "links": [],
+        "translation_zh": "🦠\n\nTemu 新用户和老用户都能用的折扣码！🎉 使用代码 acs583731，可获得高🥲达 85% 的折扣，还包括免运费。🛍️✨",
+        "translation_status": "translated",
+        "summary_zh": "用户讨论物流、配送或包裹追踪体验。",
+        "author_name": "ㅤlary",
+        "author_handle": "nossoorgulhoth",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/983907142989156353/kawsMCFv_normal.jpg",
+        "author_followers": 1402,
+        "author_following": 730,
+        "author_bio": "é com y né, eu sei || ❥",
+        "author_location": "+55 011",
+        "author_joined_at": "2012-10-14T02:22:57Z",
+        "author_verified": false,
+        "created_at": "2026-12-10T16:13:29Z",
+        "reply_to_post_id": null,
+        "reply_to_handle": null,
+        "quoted_post_id": null,
+        "conversation_id": "2131059738385453185",
         "conversation_context": {},
         "language": "en",
         "media": [
           {
-            "display_url": "pic.x.com/SEcAirgWEY",
-            "expanded_url": "https://x.com/Quick8989/status/2130744227118137529/photo/1",
+            "display_url": "pic.x.com/6xiLcNCNDg",
+            "expanded_url": "https://x.com/nossoorgulhoth/status/2131059738385453185/video/1",
             "ext_media_availability": {
               "status": "Available"
             },
@@ -1870,18 +2164,382 @@
                 "faces": []
               }
             },
-            "id_str": "2130744223603261440",
+            "id_str": "2131059703341793280",
             "indices": [
-              234,
-              257
+              127,
+              150
             ],
-            "media_key": "3_2130744223603261440",
+            "media_key": "3_2131059703341793280",
             "media_results": {
               "result": {
-                "media_key": "3_2130744223603261440"
+                "media_key": "3_2131059703341793280"
               }
             },
-            "media_url_https": "https://pbs.twimg.com/media/HZHslQsWgAAWfJl.jpg",
+            "media_url_https": "https://pbs.twimg.com/media/HZMLgmTWQAASey6.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 806,
+                  "w": 1440,
+                  "x": 0,
+                  "y": 281
+                },
+                {
+                  "h": 1440,
+                  "w": 1440,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1440,
+                  "w": 1263,
+                  "x": 125,
+                  "y": 0
+                },
+                {
+                  "h": 1440,
+                  "w": 720,
+                  "x": 396,
+                  "y": 0
+                },
+                {
+                  "h": 1440,
+                  "w": 1440,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 1440,
+              "width": 1440
+            },
+            "sizes": {
+              "large": {
+                "h": 1440,
+                "resize": "fit",
+                "w": 1440
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/6xiLcNCNDg"
+          },
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "display_url": "pic.x.com/6xiLcNCNDg",
+            "expanded_url": "https://x.com/nossoorgulhoth/status/2131059738385453185/video/2",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2131059719859052544",
+            "indices": [
+              127,
+              150
+            ],
+            "media_key": "7_2131059719859052544",
+            "media_results": {
+              "result": {
+                "media_key": "7_2131059719859052544"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/2131059719859052544/pu/img/Dgu45cf7W3dtk3-m.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1254,
+              "width": 1254
+            },
+            "sizes": {
+              "large": {
+                "h": 1254,
+                "resize": "fit",
+                "w": 1254
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/6xiLcNCNDg",
+            "video_info": {
+              "aspect_ratio": [
+                1,
+                1
+              ],
+              "duration_millis": 4083,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/ext_tw_video/2131059719859052544/pu/pl/u__sou8w7V8UgVXr.m3u8?tag=12"
+                },
+                {
+                  "bitrate": 432000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/ext_tw_video/2131059719859052544/pu/vid/avc1/318x320/MyGwuy8e4DUHSH8j.mp4?tag=12"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/ext_tw_video/2131059719859052544/pu/vid/avc1/540x540/txZCasvsAo2WHKDv.mp4?tag=12"
+                },
+                {
+                  "bitrate": 1280000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/ext_tw_video/2131059719859052544/pu/vid/avc1/720x720/LubQpgUGVuJAamD6.mp4?tag=12"
+                }
+              ]
+            }
+          }
+        ],
+        "metrics": {
+          "likes": 3,
+          "reposts": 3,
+          "replies": 3,
+          "quotes": 0,
+          "bookmarks": 0,
+          "views": 20
+        },
+        "sentiment": "neutral",
+        "matched_terms": []
+      },
+      {
+        "post_id": "2131144124397154366",
+        "url": "https://x.com/crwnmarie/status/2131144124397154366",
+        "text": "I’m finna order a quad off Temu, update when it comes! 🤭",
+        "original_text": "I’m finna order a quad off Temu, update when it comes! 🤭",
+        "links": [],
+        "translation_zh": "我打算在 Temu 上订一辆四轮摩托，到了再更新！🤭",
+        "translation_status": "translated",
+        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
+        "author_name": "🫧flocka",
+        "author_handle": "crwnmarie",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/2051151315771023360/JLJYUcEQ_normal.jpg",
+        "author_followers": 758,
+        "author_following": 725,
+        "author_bio": "sei luv",
+        "author_location": "its dark & hell is hot",
+        "author_joined_at": "2009-07-10T07:03:45Z",
+        "author_verified": false,
+        "created_at": "2026-12-10T21:48:48Z",
+        "reply_to_post_id": null,
+        "reply_to_handle": null,
+        "quoted_post_id": null,
+        "conversation_id": "2131144124397154366",
+        "conversation_context": {},
+        "language": "en",
+        "media": [],
+        "metrics": {
+          "likes": 1,
+          "reposts": 0,
+          "replies": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "views": 77
+        },
+        "sentiment": "neutral",
+        "matched_terms": []
+      },
+      {
+        "post_id": "2131157017758773522",
+        "url": "https://x.com/chudluv2009/status/2131157017758773522",
+        "text": "One must ask, does Temu next day home delivery?",
+        "original_text": "One must ask, does Temu next day home delivery?",
+        "links": [],
+        "translation_zh": "不禁要问，Temu 能次日送货上门吗？",
+        "translation_status": "translated",
+        "summary_zh": "用户讨论物流、配送或包裹追踪体验。",
+        "author_name": "Chudluv2022",
+        "author_handle": "chudluv2009",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/1505427365068894213/FJHUcWeM_normal.jpg",
+        "author_followers": 62,
+        "author_following": 475,
+        "author_bio": "PNW area. Battling The big C. Which leads itself to lots of downtime. Libertarian by vote, G_d by faith. Helper of my brother’s peace.",
+        "author_location": null,
+        "author_joined_at": "2022-02-27T11:49:16Z",
+        "author_verified": false,
+        "created_at": "2026-12-10T22:40:02Z",
+        "reply_to_post_id": null,
+        "reply_to_handle": null,
+        "quoted_post_id": null,
+        "conversation_id": "2131157017758773522",
+        "conversation_context": {},
+        "language": "en",
+        "media": [],
+        "metrics": {
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "views": 2
+        },
+        "sentiment": "neutral",
+        "matched_terms": [
+          "delivery"
+        ]
+      },
+      {
+        "post_id": "2131168428379574302",
+        "url": "https://x.com/Trayyuwnt/status/2131168428379574302",
+        "text": "🛒 Temu 30% OFF — Just use code: \"rfc203308\"\nGrab the Temu app, apply the code at checkout, and enjoy 30% off your entire order.\nSimple, clean, no fuss — just solid savings. Perfect for everything from home essentials to gadgets.",
+        "original_text": "🛒 Temu 30% OFF — Just use code: \"rfc203308\"\nGrab the Temu app, apply the code at checkout, and enjoy 30% off your entire order.\nSimple, clean, no fuss — just solid savings. Perfect for everything from home essentials to gadgets.",
+        "links": [],
+        "translation_zh": "🛒 Temu 7 折优惠 — 只需使用代码：\"rfc203308\"\n下载 Temu 应用，在结账时使用该代码，即可享受整单 7 折优惠。\n简单、清爽、不麻烦 — 就是实实在在的省钱。从家居必需品到小工具都很适合。",
+        "translation_status": "translated",
+        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
+        "author_name": "Trayy",
+        "author_handle": "Trayyuwnt",
+        "author_avatar_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "author_followers": 1,
+        "author_following": 3,
+        "author_bio": null,
+        "author_location": null,
+        "author_joined_at": "2026-08-16T02:00:19Z",
+        "author_verified": false,
+        "created_at": "2026-12-10T23:25:23Z",
+        "reply_to_post_id": null,
+        "reply_to_handle": null,
+        "quoted_post_id": null,
+        "conversation_id": "2131168428379574302",
+        "conversation_context": {},
+        "language": "en",
+        "media": [],
+        "metrics": {
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "views": 4
+        },
+        "sentiment": "neutral",
+        "matched_terms": []
+      },
+      {
+        "post_id": "2131155805474848823",
+        "url": "https://x.com/TobyNew50040739/status/2131155805474848823",
+        "text": "🎁Complete daily claims to earn $1,000 rewards!\n temu.to/k \nEnter the promotion with a qualifying order. Place multiple qualifying orders to unlock and claim rewards including Temu Credits, coupons and free gifts over the consecutive claim period. AD",
+        "original_text": "🎁Complete daily claims to earn $1,000 rewards!\n https://t.co/c9pmee3krx \nEnter the promotion with a qualifying order. Place multiple qualifying orders to unlock and claim rewards including Temu Credits, coupons and free gifts over the consecutive claim period. AD",
+        "links": [
+          "https://temu.to/k/p04jl2vah0f"
+        ],
+        "translation_zh": "🎁完成每日领取，即可赢取 $1,000 奖励！\n temu.to/k \n通过一笔符合条件的订单参与促销。在连续领取期内，下多笔符合条件的订单以解锁并领取奖励，包括 Temu Credits、优惠券和免费礼品。广告",
+        "translation_status": "translated",
+        "summary_zh": "用户讨论价格、优惠或正向购物体验。",
+        "author_name": "Toby Newton",
+        "author_handle": "TobyNew50040739",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/1509913556338290688/rhKSghs2_normal.png",
+        "author_followers": 0,
+        "author_following": 7,
+        "author_bio": null,
+        "author_location": null,
+        "author_joined_at": "2022-04-01T15:20:19Z",
+        "author_verified": false,
+        "created_at": "2026-12-10T22:35:13Z",
+        "reply_to_post_id": null,
+        "reply_to_handle": null,
+        "quoted_post_id": null,
+        "conversation_id": "2131155805474848823",
+        "conversation_context": {},
+        "language": "en",
+        "media": [],
+        "metrics": {
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0,
+          "quotes": 0,
+          "bookmarks": 0,
+          "views": 0
+        },
+        "sentiment": "neutral",
+        "matched_terms": []
+      },
+      {
+        "post_id": "2131153990658474270",
+        "url": "https://x.com/kwtchy/status/2131153990658474270",
+        "text": "🔥 Want £0 gifts? Go to temu.to/k and search rfb816455 in the Temu App.\nUse rfa563314 to get 30% off your order, with free returns within 90 days.\n⚠️ Only for app users with qualifying orders. T&Cs apply. Ad.",
+        "original_text": "🔥 Want £0 gifts? Go to https://t.co/EjhSxhU9hw and search rfb816455 in the Temu App.\nUse rfa563314 to get 30% off your order, with free returns within 90 days.\n⚠️ Only for app users with qualifying orders. T&amp;Cs apply. Ad. https://t.co/co1pzkXPn8",
+        "links": [
+          "https://temu.to/k/ek24wif3dr3"
+        ],
+        "translation_zh": "🔥 想要 £0 礼品吗？前往 temu.to/k，并在 Temu App 中搜索 rfb816455。\n使用 rfa563314 可享订单 7 折优惠，并享受 90 天内免费退货。\n⚠️ 仅限有符合条件订单的应用用户。适用条款与条件。广告。",
+        "translation_status": "translated",
+        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
+        "author_name": "Pura Felices",
+        "author_handle": "kwtchy",
+        "author_avatar_url": "https://pbs.twimg.com/profile_images/556823335762272257/Md6Bu9jX_normal.png",
+        "author_followers": 25,
+        "author_following": 74,
+        "author_bio": null,
+        "author_location": null,
+        "author_joined_at": "2012-04-20T21:14:19Z",
+        "author_verified": false,
+        "created_at": "2026-12-10T22:28:00Z",
+        "reply_to_post_id": null,
+        "reply_to_handle": null,
+        "quoted_post_id": null,
+        "conversation_id": "2131153990658474270",
+        "conversation_context": {},
+        "language": "en",
+        "media": [
+          {
+            "display_url": "pic.x.com/co1pzkXPn8",
+            "expanded_url": "https://x.com/kwtchy/status/2131153990658474270/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "medium": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              },
+              "small": {
+                "faces": []
+              }
+            },
+            "id_str": "2131153986132566016",
+            "indices": [
+              226,
+              249
+            ],
+            "media_key": "3_2131153986132566016",
+            "media_results": {
+              "result": {
+                "media_key": "3_2131153986132566016"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/HZNhQlEW4AAp7BY.jpg",
             "original_info": {
               "focus_rects": [
                 {
@@ -1941,7 +2599,7 @@
               }
             },
             "type": "photo",
-            "url": "https://t.co/SEcAirgWEY"
+            "url": "https://t.co/co1pzkXPn8"
           }
         ],
         "metrics": {
@@ -1950,221 +2608,32 @@
           "replies": 0,
           "quotes": 0,
           "bookmarks": 0,
-          "views": 5
+          "views": 1
         },
         "sentiment": "neutral",
         "matched_terms": [
           "return"
         ]
-      },
-      {
-        "post_id": "2130577754135449627",
-        "url": "https://x.com/Pain0_Chocolaat/status/2130577754135449627",
-        "text": "Pretty sure Temu read my complaint because my delivery updates since have been INSTANTANEOUS!",
-        "original_text": "Pretty sure Temu read my complaint because my delivery updates since have been INSTANTANEOUS!",
-        "links": [],
-        "translation_zh": "我很确定 Temu 看到了我的投诉，因为从那以后我的配送更新都是即时的！",
-        "translation_status": "translated",
-        "summary_zh": "用户讨论物流、配送或包裹追踪体验。",
-        "author_name": "Knee Deep In The Hoopla!",
-        "author_handle": "Pain0_Chocolaat",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/2015068946093789184/mUw5qxtv_normal.jpg",
-        "author_followers": 379,
-        "author_following": 324,
-        "author_bio": "«Insert pretentious nonsense in bio»",
-        "author_location": "MYOB",
-        "author_joined_at": "2021-05-12T17:28:11Z",
-        "author_verified": false,
-        "created_at": "2026-12-09T08:18:15Z",
-        "reply_to_post_id": null,
-        "reply_to_handle": null,
-        "quoted_post_id": "2122671710100988229",
-        "conversation_id": "2130577754135449627",
-        "conversation_context": {},
-        "language": "en",
-        "media": [],
-        "metrics": {
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
-          "quotes": 0,
-          "bookmarks": 0,
-          "views": 36
-        },
-        "sentiment": "neutral",
-        "matched_terms": [
-          "delivery"
-        ]
-      },
-      {
-        "post_id": "2130790225035083793",
-        "url": "https://x.com/ToyHartaBai/status/2130790225035083793",
-        "text": "quería hacer mi haul de temu pero todo lo que me pedí está horrible",
-        "original_text": "quería hacer mi haul de temu pero todo lo que me pedí está horrible",
-        "links": [],
-        "translation_zh": "我本来想做我的 Temu 购物分享，但我买的所有东西都很糟糕",
-        "translation_status": "translated",
-        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
-        "author_name": "Chivirita",
-        "author_handle": "ToyHartaBai",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/2045499254521655296/QdB7KAIN_normal.jpg",
-        "author_followers": 1023,
-        "author_following": 564,
-        "author_bio": "Querías show? Pues yo no soy ya parte de tu show",
-        "author_location": "Lima, Perú",
-        "author_joined_at": "2011-11-27T18:12:28Z",
-        "author_verified": false,
-        "created_at": "2026-12-09T22:22:32Z",
-        "reply_to_post_id": null,
-        "reply_to_handle": null,
-        "quoted_post_id": null,
-        "conversation_id": "2130790225035083793",
-        "conversation_context": {},
-        "language": "es",
-        "media": [],
-        "metrics": {
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
-          "quotes": 0,
-          "bookmarks": 0,
-          "views": 24
-        },
-        "sentiment": "neutral",
-        "matched_terms": []
-      },
-      {
-        "post_id": "2130495034101256343",
-        "url": "https://x.com/Pakistaniaccou1/status/2130495034101256343",
-        "text": "TEMU TEAM\nTEAMI have made several phone calls to PostEx on #009242 111 786 227 for a return order number PO-153-02812681733752530-D01 No one has come to pickup the return parcel for the last 12 days. PostEx promises each time but they don't collect. \n@shoptemu",
-        "original_text": "TEMU TEAM\nTEAMI have made several phone calls to PostEx on #009242 111 786 227 for a return order number PO-153-02812681733752530-D01 No one has come to pickup the return parcel for the last 12 days. PostEx promises each time but they don't collect. \n@shoptemu",
-        "links": [],
-        "translation_zh": "TEMU 团队\nTEAM 我已经多次拨打 PostEx 的电话 #009242 111 786 227，询问退货订单号 PO-153-02812681733752530-D01。过去 12 天里没有人来取退货包裹。PostEx 每次都承诺，但他们就是不来收。\n@shoptemu",
-        "translation_status": "translated",
-        "summary_zh": "用户讨论物流、配送或包裹追踪体验。",
-        "author_name": "Pakistani account",
-        "author_handle": "Pakistaniaccou1",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/1805954574962085888/gOXyXnKF_normal.jpg",
-        "author_followers": 466,
-        "author_following": 709,
-        "author_bio": null,
-        "author_location": null,
-        "author_joined_at": "2022-04-21T05:11:13Z",
-        "author_verified": false,
-        "created_at": "2026-12-09T02:49:33Z",
-        "reply_to_post_id": null,
-        "reply_to_handle": null,
-        "quoted_post_id": null,
-        "conversation_id": "2130495034101256343",
-        "conversation_context": {},
-        "language": "en",
-        "media": [],
-        "metrics": {
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
-          "quotes": 0,
-          "bookmarks": 0,
-          "views": 19
-        },
-        "sentiment": "neutral",
-        "matched_terms": [
-          "return"
-        ]
-      },
-      {
-        "post_id": "2130592583135232082",
-        "url": "https://x.com/darlinggg_x/status/2130592583135232082",
-        "text": "Temu delivery would heal me rn",
-        "original_text": "Temu delivery would heal me rn",
-        "links": [],
-        "translation_zh": "Temu 的配送现在会治愈我",
-        "translation_status": "translated",
-        "summary_zh": "用户讨论物流、配送或包裹追踪体验。",
-        "author_name": "Darling❦",
-        "author_handle": "darlinggg_x",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/2129920781245206528/F4p9dSSN_normal.jpg",
-        "author_followers": 73,
-        "author_following": 156,
-        "author_bio": "all or nothing. both. | Feminist",
-        "author_location": "Abjay",
-        "author_joined_at": "2025-08-22T16:02:01Z",
-        "author_verified": false,
-        "created_at": "2026-12-09T09:17:10Z",
-        "reply_to_post_id": null,
-        "reply_to_handle": null,
-        "quoted_post_id": null,
-        "conversation_id": "2130592583135232082",
-        "conversation_context": {},
-        "language": "en",
-        "media": [],
-        "metrics": {
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
-          "quotes": 0,
-          "bookmarks": 0,
-          "views": 26
-        },
-        "sentiment": "neutral",
-        "matched_terms": [
-          "delivery"
-        ]
-      },
-      {
-        "post_id": "2130745032143429632",
-        "url": "https://x.com/buwygfrn/status/2130745032143429632",
-        "text": "TEMU WHERE THE FUCK IS MY PACKAGE BITCH",
-        "original_text": "TEMU WHERE THE FUCK IS MY PACKAGE BITCH",
-        "links": [],
-        "translation_zh": "TEMU，我的包裹他妈的到底在哪儿，婊子",
-        "translation_status": "translated",
-        "summary_zh": "用户在 公开社媒上讨论与品牌相关的购物体验。",
-        "author_name": "scotty لا",
-        "author_handle": "buwygfrn",
-        "author_avatar_url": "https://pbs.twimg.com/profile_images/2128323177319202816/GGiz5zwE_normal.jpg",
-        "author_followers": 1457,
-        "author_following": 1516,
-        "author_bio": "make him a sandwich.",
-        "author_location": "he",
-        "author_joined_at": "2019-03-16T13:28:47Z",
-        "author_verified": false,
-        "created_at": "2026-12-09T19:22:57Z",
-        "reply_to_post_id": null,
-        "reply_to_handle": null,
-        "quoted_post_id": null,
-        "conversation_id": "2130745032143429632",
-        "conversation_context": {},
-        "language": "en",
-        "media": [],
-        "metrics": {
-          "likes": 0,
-          "reposts": 0,
-          "replies": 0,
-          "quotes": 0,
-          "bookmarks": 0,
-          "views": 87
-        },
-        "sentiment": "neutral",
-        "matched_terms": []
       }
     ],
-    "anomalies": []
+    "anomalies": [
+      "样例竞品 fake discount discussion has higher interaction than other competitor topics."
+    ]
   },
   "source_status": {
     "status": "normal",
-    "raw_posts_collected": 64,
-    "effective_posts": 54,
+    "raw_posts_collected": 75,
+    "effective_posts": 64,
     "brand_breakdown": {
-      "primary_candidates": 54,
-      "primary_effective": 44,
-      "competitor_candidates": 10,
-      "competitor_effective": 10
+      "primary_candidates": 56,
+      "primary_effective": 45,
+      "competitor_candidates": 19,
+      "competitor_effective": 19
     },
     "translation": {
       "counts": {
-        "translated": 55,
-        "source_chinese": 9
+        "translated": 65,
+        "source_chinese": 10
       },
       "missing_count": 0,
       "fallback_original_count": 0
