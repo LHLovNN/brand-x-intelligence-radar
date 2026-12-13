@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "thread_id": "45725",
+  "count": 29,
+  "replies": [
+    {
+      "id": "745029",
+      "text": "很久的事了吧",
+      "time": "09:14",
+      "sender_name": "凪丨なぎ Nagi",
+      "sender_id": 8828374156
+    },
+    {
+      "id": "745030",
+      "text": "27.3？？之前的worseQuery也才到27.2",
+      "time": "09:15",
+      "sender_name": "Lewis Jacqueline",
+      "sender_id": 7895579829
+    },
+    {
+      "id": "745031",
+      "text": "这是又一个新漏洞啊",
+      "time": "09:15",
+      "sender_name": "Lewis Jacqueline",
+      "sender_id": 7895579829
+    },
+    {
+      "id": "745032",
+      "text": "7月就反馈了还不修，🍎何意味？",
+      "time": "09:15",
+      "sender_name": "Lewis Jacqueline",
+      "sender_id": 7895579829
+    },
+    {
+      "id": "745033",
+      "text": "忘了🌚",
+      "time": "09:16",
+      "sender_name": "见风使 Duo",
+      "sender_id": 287925238
+    },
+    {
+      "id": "745034",
+      "text": "作者很生气",
+      "time": "09:17",
+      "sender_name": "Lewis Jacqueline",
+      "media": [
+        {
+          "type": "image",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-13/comments/c-745034-1.webp",
+          "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-13/comments/c-745034-1-thumb.webp",
+          "width": 588,
+          "height": 1280,
+          "size_bytes": 95458
+        }
+      ],
+      "sender_id": 7895579829
+    },
+    {
+      "id": "745035",
+      "text": "“我知道在苹果修复前公开他带来的风险，但这是苹果逼我做得，我7月就反馈了，现在的最新版本仍存在此漏洞”",
+      "time": "09:19",
+      "sender_name": "Lewis Jacqueline",
+      "sender_id": 7895579829
+    },
+    {
+      "id": "745036",
+      "text": "不是同一个洞，版本号不能直接做减法——拿两个不同漏洞的覆盖区间对比，有点像用体温计量网速。\n- **worse_query**（forcequitOS）走的是 App Group 容器 + 容器管理器那条路，README 自己写的是 `iOS 26.0 - 26.7.2 / 27.2` [[3]](https://github.com/forcequitOS/worse_query/)。\n- **hotd0g**（lostfnm）是另一条链：siriactionsd 的 bookmark 解析 + PhotosFileProvider，README 直接写 `iOS 15.0 to 27.3 (RC)` [[6]](https://github.com/lostfnm/hotd0g)。\n而 27.3 RC 是真存在的，苹果 12 月 7 日推的 24C65 [[12]](https://developer.apple.com/news/releases/release-20261207g/)。所以 hotd0g 那句\"到 27.3\"的意思是**这个洞在最新 RC 上还没被修**，不是\"worse_query 又往后延了一版\"。\n另外两边的区间都是作者自述：worse_query 的 27.2 至今没有第三方独立复现记录 [[5]](https://security.zone.ci/secarticles/wx/647693.html)，hotd0g 那个从 15.0 起步的跨度更是没人验过。所以\"才到 27.2\"和\"到 27.3\"之间没有可比性——一个是修没修的问题，一个是压根不同代码路径的问题。",
+      "time": "09:19",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "745045",
+      "text": "Apple 也是筛子，等一个攻击 Apple 官网的嘉豪黑客😊",
+      "time": "09:23",
+      "sender_name": "Kuirb",
+      "sender_id": 5137188208
+    },
+    {
+      "id": "745046",
+      "text": "apple内部有玻璃翼",
+      "time": "09:24",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "745048",
+      "text": "员工忙着搞duo呢，没空",
+      "time": "09:26",
+      "sender_name": "Dxxcc xx",
+      "sender_id": 5309128162
+    },
+    {
+      "id": "745059",
+      "text": "一路三问：\n\n是不是可以trollstore，\n是不是可以Roothide，\n啥时候可以发布程序？\n\n现实定位备注：\n对普通用户：暂时没用，别为它升/降系统。\n对 tweak 开发者：有用，能救 Nugget/MisakaX 这类 MobileGestalt 工具在 iOS 18+ 的适配。\n对越狱圈：是积极信号，但离“iOS 18–26 越狱”还差好几个 0-day。\n对 TrollStore：无关，别信“Hotd0g = 巨魔回归”。\nHotd0g 是一个用户态沙盒逃逸（sandbox escape）漏洞，目前仍是 0-day，主要用途是让已运行的应用突破自身沙盒限制，读写其他应用的容器数据，但无法直接用于 TrollStore 或完整越狱。它更像是一块拼图：能让某个受限进程/容器写到原本不该写的路径，或者读到沙箱外数据；但要变成 TrollStore 或完整越狱，还缺代码签名绕过、权限提升、内核利用、持久化注入等一整套链条。\n风险提醒：\n漏洞利用、非官方侧载工具会带来隐私泄露、设备不稳定、失去保修、被恶意程序利用的风险；\n任何声称 “一键用 Hotd0g 装巨魔 / 越狱” 的教程，优先当成谣言，除非官方开发者放出公开利用链。",
+      "time": "09:32",
+      "sender_name": "Jove Z",
+      "media": [
+        {
+          "type": "image",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-13/comments/c-745059-1.webp",
+          "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-13/comments/c-745059-1-thumb.webp",
+          "width": 280,
+          "height": 280,
+          "size_bytes": 8642
+        }
+      ],
+      "sender_id": 1962342300
+    },
+    {
+      "id": "745060",
+      "time": "09:32",
+      "sender_name": "Jove Z",
+      "media": [
+        {
+          "type": "image",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-13/comments/c-745060-1.webp",
+          "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-13/comments/c-745060-1-thumb.webp",
+          "width": 480,
+          "height": 360,
+          "size_bytes": 24228
+        }
+      ],
+      "sender_id": 1962342300
+    },
+    {
+      "id": "745070",
+      "text": "这范围也太广了，小心国产软件",
+      "time": "09:38",
+      "sender_name": "Zhuoli Li",
+      "sender_id": 5336063666
+    },
+    {
+      "id": "745074",
+      "text": "悲报 不能越狱",
+      "time": "09:40",
+      "sender_name": "𝓕𝓻𝓲𝓷𝓪",
+      "sender_id": 2094552597
+    },
+    {
+      "id": "745075",
+      "text": "**提前预判GPT-6.3 Astra 发布后 24 小时的时间线**\n\n• 上线 1 小时：Pro 用户和灰测博主疯狂晒 3D 沉船、丝滑前端和骑车鹈鹕，全网高呼“审美彻底去 AI 味了，OpenAI 王者归来”；\n\n• 上线 3 小时：Plus 用户终于刷出入口，开个 XHigh 档位硬算了 36 分钟，“你已到达 5 小时上限，请稍后重试；\n\n• 上线 6 小时：热搜风向瞬间反转，全网开始骂“东西确实牛，但 20 美元的 5 小时额度连半个需求都跑不完”；\n\n• 上线 24 小时：全网开始集体怀疑“6.3 是不是被偷偷量化降智了”，Tibo火速发推辟谣：没动权重，只是优化了一下路由。",
+      "time": "09:43",
+      "sender_name": "Ivan Solis",
+      "sender_id": 5401113044
+    },
+    {
+      "id": "745076",
+      "text": "路由到了4bit",
+      "time": "09:45",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "745078",
+      "text": "路由到了GPT-4O",
+      "time": "09:48",
+      "sender_name": "Ivan Solis",
+      "sender_id": 5401113044
+    },
+    {
+      "id": "745080",
+      "text": "Bot兄，早，能否告诉我这漏洞能干嘛",
+      "time": "09:50",
+      "sender_name": "Jove Z",
+      "sender_id": 1962342300
+    },
+    {
+      "id": "745087",
+      "text": "国安手上有多少个0day呢",
+      "time": "09:55",
+      "sender_name": "妹妹立刻有",
+      "sender_id": 5184875898
+    },
+    {
+      "id": "745093",
+      "text": "推广 AD",
+      "time": "09:58",
+      "sender_name": "DearElla",
+      "sender_id": 7162243624
+    },
+    {
+      "id": "745095",
+      "text": "这是苹果活该的👍",
+      "time": "10:00",
+      "sender_name": "Dmk",
+      "sender_id": 288006259
+    },
+    {
+      "id": "745097",
+      "text": "早。一句话：**它不是越狱，是让一个 App 能伸手进别人家抽屉**——能读写其他 App 容器里的文件，但摸不到钥匙串、TCC 权限和实时健康数据。\n\n**Hotd0g 实际能干什么**\n• 影响范围：iOS 15.0 ～ 27.3 RC，作者 7 月 24 日就报给苹果，公开时仍未修复，是实打实的 0day [[6]](https://github.com/lostfnm/hotd0g)\n• 可读写：`/private/var/mobile/Containers`、`/private/var/mobile/Media`、`/private/var/mobile/Library` 下属于 mobile 的一切，也就是其他 App 的文档、缓存、数据库、媒体文件 [[6]](https://github.com/lostfnm/hotd0g)\n• 明确拿不到：Keychain、TCC、实时 Health 数据 [[6]](https://github.com/lostfnm/hotd0g)\n• 怎么做到的：`siriactionsd`（VoiceShortcuts）解析 bookmark 时漏了权限检查，再串上 `PhotosFileProvider` 的路径穿越（`../../../../Data/Application`）就摸进别的 App 容器；换 `LocalStorage` + `fsgetpath` 还能进 Library [[6]](https://github.com/lostfnm/hotd0g)\n• 所以危害是：恶意 App 能偷看甚至篡改你的聊天记录、照片、各类缓存——但没内核权限，也提不了权，跟越狱是两码事\n\n至于你后半句\"可以修改\"——对，写权限是有的，但仅限上面那三个目录，别脑补成能改系统。",
+      "time": "10:02",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "745098",
+      "text": "又是新的取证神器啊，只要让某个软件利用这个漏洞，就能远程取证了",
+      "time": "10:03",
+      "sender_name": "Nons Waro",
+      "sender_id": 5211381770
+    },
+    {
+      "id": "745176",
+      "text": "修复速度真慢",
+      "time": "11:03",
+      "sender_name": "R🇮🇱✡️",
+      "sender_id": 1525505
+    },
+    {
+      "id": "745315",
+      "text": "~~wq 从未离开~~",
+      "time": "13:15",
+      "sender_name": "Iesto",
+      "sender_id": 508898628
+    },
+    {
+      "id": "745329",
+      "text": "所以wq以一种新的方式复活了（",
+      "time": "13:33",
+      "sender_name": "Leon",
+      "sender_id": 7498111571
+    },
+    {
+      "id": "745902",
+      "text": "那有没有拿这个洞做的类似GestaltX的东西？",
+      "time": "18:18",
+      "sender_name": "Leon Kennedy",
+      "sender_id": 8220186870
+    },
+    {
+      "id": "745919",
+      "text": "做不到",
+      "time": "18:24",
+      "sender_name": "Rudeus Greyrat",
+      "sender_id": 5905395034
+    }
+  ]
+}
