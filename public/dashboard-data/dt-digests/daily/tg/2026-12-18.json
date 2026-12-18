@@ -1,0 +1,2439 @@
+{
+  "kind": "tg",
+  "kind_label": "TG 日报",
+  "date": "2026-12-18",
+  "file": "2026-12-18-tg-digest.html",
+  "title": "TG 频道日报",
+  "hero_date": "2026年12月18日 · 星期五 · 7 个频道 · 71 条内容",
+  "source_url": "https://codew1028.github.io/dt/2026-12-18-tg-digest.html",
+  "synced_at": "2026-12-18T00:30:29Z",
+  "original_item_count": 71,
+  "filtered_count": 0,
+  "filter_summary": [],
+  "item_count": 71,
+  "section_count": 1,
+  "sections": [
+    {
+      "title": "TG 频道精选",
+      "count_label": "71 条",
+      "items": [
+        {
+          "title": "这就是为何手输开机密码，已不再安全。",
+          "summary": "这就是为何手输开机密码，已不再安全。\nGPT-6.3 Astra 在 5 次拍摄人们，手输 iPhone 开机密码，解锁 iPhone 视频时。有 4 次成功通过手势，快速判断出对方手机的开屏密码。\n\nGitHub开源项目 @github1024\n打破信息茧房 @xxjf1024\n潜规则信息差 @mxg02",
+          "channel": "@aigc1024",
+          "time": "00:11",
+          "url": "https://t.me/aigc1024/28255",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28255",
+              "label": "这就是为何手输开机密码，已不再安全。"
+            },
+            {
+              "href": "https://t.me/aigc1024/28255",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "video",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28255-1.mp4",
+              "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28255-1-poster.webp",
+              "fallback_url": "https://t.me/aigc1024/28255",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 6092474,
+              "has_audio": true
+            }
+          ],
+          "id": "aigc1024-28255",
+          "message_id": "28255",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "这就是为何手输开机密码，已不再安全。",
+          "summary": "这就是为何手输开机密码，已不再安全。\nGPT-6.3 Astra 在 5 次拍摄人们，手输 iPhone 开机密码，解锁 iPhone 视频时。有 4 次成功通过手势，快速判断出对方手机的开屏密码。\n\nGitHub开源项目 @github1024\n打破信息茧房 @xxjf1024\n潜规则信息差 @mxg02",
+          "channel": "@inside1024",
+          "time": "00:11",
+          "url": "https://t.me/inside1024/93043",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93043",
+              "label": "这就是为何手输开机密码，已不再安全。"
+            },
+            {
+              "href": "https://t.me/inside1024/93043",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "video",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93043-1.mp4",
+              "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93043-1-poster.webp",
+              "fallback_url": "https://t.me/inside1024/93043",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 6092474,
+              "has_audio": true
+            }
+          ],
+          "id": "inside1024-93043",
+          "message_id": "93043",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "**Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令**",
+          "summary": "**Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令**\n\nOracle 在 12 月关键补丁更新中修复数据库高危漏洞 CVE-2026-127507（代号 Oracle24Shell），该漏洞潜伏约 24 年，攻击者无需账号即可经由网络在服务器执行系统命令，CVSS 评分达 9.8（满分 10）。漏洞位于 Oracle XML DB 组件，解析 HTTP 认证头时因整数下溢引发越界写，除常规 Web 接口外，也可通过默认 1521 端口的数据库监听器触发，且不会留下常规登录失败审计记录。\n\n受影响版本为 19.3 至 19.32、21.3 至 21.24 及 23.4.0 至 23.26.3（含 Free 版）。安全团队 指出，19c 与 23ai 需分别升至 19.33 和 23.26.4 及以上版本，21c 需安装 12 月补丁；目前暂未发现明确在野利用，但已有技术分析与第三方利用代码流出，建议管理员尽快更新并收紧 1521 端口访问范围。\n\n注：已停止支持的老旧版本（如 9.2、10.2 等）同样存在同源底层缺陷，且不同版本的触发路径与完整利用链偏移存在差异，官方已不再提供常规补丁，建议尽快升级受支持版本或严格收紧网络访问。\n\nThe Hacker News\n\n🌸 科技圈· 茶馆 · 投稿",
+          "channel": "@zaihuapd",
+          "time": "00:25",
+          "url": "https://t.me/zaihuapd/45819",
+          "links": [
+            {
+              "href": "https://t.me/zaihuapd/45819",
+              "label": "**Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令**"
+            },
+            {
+              "href": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+              "label": "The Hacker News"
+            },
+            {
+              "href": "https://t.me/zaihuapd/45819",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45819-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45819-1-thumb.webp",
+              "width": 900,
+              "height": 470,
+              "size_bytes": 32858
+            }
+          ],
+          "id": "zaihuapd-45819",
+          "message_id": "45819",
+          "channel_name": "在花🎗️科技圈🎄",
+          "channel_url": "https://t.me/zaihuapd",
+          "reply_count": 16,
+          "replies_fetched": 16,
+          "replies_visible": 13,
+          "replies_filtered": 3,
+          "replies_path": "dashboard-data/lazy/tg-replies/2026-12-18/45819-7e0e69a1ff80.json"
+        },
+        {
+          "title": "浓眉大眼的小眼镜片也开始做“抖音放心借”业务了，还臭不要脸的天天打电推销。难怪 ai 做的一坨💩",
+          "channel": "@inside1024",
+          "time": "01:01",
+          "url": "https://t.me/inside1024/93045",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93045",
+              "label": "浓眉大眼的小眼镜片也开始做“抖音放心借”业务了，还臭不要脸的天天打电推销。难怪 ai 做的一坨💩"
+            },
+            {
+              "href": "https://t.me/inside1024/93045",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93045-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93045-1-thumb.webp",
+              "width": 941,
+              "height": 2048,
+              "size_bytes": 50820
+            }
+          ],
+          "id": "inside1024-93045",
+          "message_id": "93045",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "summary": "浓眉大眼的小眼镜片也开始做“抖音放心借”业务了，还臭不要脸的天天打电推销。难怪 ai 做的一坨💩\n\n@inside1024 #内幕消息",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "各位北漂们，你们能不能别再去武清买房子落户了，多来市区尤其是和平区接盘房子？",
+          "summary": "各位北漂们，你们能不能别再去武清买房子落户了，多来市区尤其是和平区接盘房子？\n600年前明太宗朱棣建立天津城的时候，就亲口说过“宁交十个王八蛋，不交一个武清县”，时至今日天津人依然信奉这句为圭臬。\n北漂们这么有钱，就应该来和平区接盘房子，买最好的学区，改善生活，别去跟武清人做朋友。\n\n写真花絮系列 @xiezhenhuaxu\n优秀設計分享 @jiaohusheji\n出海🚢&自媒体运营秘籍 @yunying23",
+          "channel": "@inside1024",
+          "time": "01:09",
+          "url": "https://t.me/inside1024/93046",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93046",
+              "label": "各位北漂们，你们能不能别再去武清买房子落户了，多来市区尤其是和平区接盘房子？"
+            },
+            {
+              "href": "https://t.me/inside1024/93046",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93046-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93046-1-thumb.webp",
+              "width": 1280,
+              "height": 853,
+              "size_bytes": 169614
+            }
+          ],
+          "id": "inside1024-93046",
+          "message_id": "93046",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "Anthropic 昨天也发布了类似的能力，让用户可以一键自定义 iPhone 上的 Home Screen widgets，但是华人项目 Taku 更 aggressive，让你可以直接一句自定义手机底层操作系统。",
+          "summary": "Anthropic 昨天也发布了类似的能力，让用户可以一键自定义 iPhone 上的 Home Screen widgets，但是华人项目 Taku 更 aggressive，让你可以直接一句自定义手机底层操作系统。\n准备今天找一个备用 iPhone 手机刷机来体验一下这个千人千面的操作系统。想起来其实小米最早期也是这样起步的，先是在发烧友论坛上允许用户自己刷机体验小米的系统，构建一个 cult 一样的粉丝用户群，然后才一步步发展出来现在的小米生态。\n（TakuOS：开源的 agent-native Android，taku.ai ／ github.com/Taku-OS/taku-os）",
+          "channel": "@aigc1024",
+          "time": "01:16",
+          "url": "https://t.me/aigc1024/28256",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28256",
+              "label": "Anthropic 昨天也发布了类似的能力，让用户可以一键自定义 iPhone 上的 Home Screen widgets，但是华人项目 Taku 更 aggressive，让你可以直接一句自定义手机底层操作系统。"
+            },
+            {
+              "href": "https://t.me/aigc1024/28256",
+              "label": "查看原文"
+            }
+          ],
+          "id": "aigc1024-28256",
+          "message_id": "28256",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "今年多了个事，就是很多博士已经明确很难毕业了，因为他们的成果被AI直接拿下了。",
+          "summary": "今年多了个事，就是很多博士已经明确很难毕业了，因为他们的成果被AI直接拿下了。\n大家可能也知道，2026年10月6日，可能是个永载史册的日子，在学术界震惊极大，因为OpenAI一口气发布了722篇论文，一下子端掉了一堆人的饭碗，还有很多学者搞了好几年的问，也被端了。\n这不是最惨的，最惨的是，接下来这段时间（其实也才过了一个多月），论文发出来的速率明显加快了，因为大家都意识到了，天才就是“1%的灵感+99%的算力token”，论文大爆发，导致很多人博士课被别人轻松拿下了，自己毕不了业，就得提前找工作。\n数学和物理博士是重灾区，他们会找大厂打听看看能不能找个工作，但大厂也被折腾惨了，计算机比他们都惨，现在很多部门根本没有招聘指标，根本容纳不了。现在他们成群结队去做自媒体了。\n哪怕在年初，所有人包括我，都挺有信心，技术变革会带来更多岗位，现在也不确定了，好像AI带来的新的工作，它自己都能干，而且干的比人还好。\n\n树洞秘语 @shudongmiyu\n每日舞蹈|清纯甜美 @cointostar\n财经真相快讯 @cjxw1024",
+          "channel": "@aigc1024",
+          "time": "01:17",
+          "url": "https://t.me/aigc1024/28257",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28257",
+              "label": "今年多了个事，就是很多博士已经明确很难毕业了，因为他们的成果被AI直接拿下了。"
+            },
+            {
+              "href": "https://t.me/aigc1024/28257",
+              "label": "查看原文"
+            }
+          ],
+          "id": "aigc1024-28257",
+          "message_id": "28257",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "网上那张肤色对比图，",
+          "summary": "网上那张肤色对比图，\n看得我有点想笑。\n亚洲姑娘的腿比欧美姑娘的还白。\n这一下把“黄种人”这个词给问住了。\n当年那套人种划分，真的是为了美化自己。\n斯拉夫、日耳曼才算白。那拉丁人、高加索人算什么？\n硬生生搞出三六九等，还煞有介事地拿体味、皮肤、衰老速度当论据。\n我记得以前上学时，书本上就是这么教的。\n现在想想，这种贴标签的行为，本身就挺荒诞的。\n都什么年代了，还用一百多年前的眼光看世界，真是刻舟求剑。\n有人说，白人五官立体，身形健美，是人类最佳形态。大家认同吗？\n\n出海🚢 @xmg01\nAI第一生产力 @acgxmg\n优质壁纸图片 @likepicg",
+          "channel": "@inside1024",
+          "time": "01:29",
+          "url": "https://t.me/inside1024/93049",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93049",
+              "label": "网上那张肤色对比图，"
+            },
+            {
+              "href": "https://t.me/inside1024/93049",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93049-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93049-1-thumb.webp",
+              "width": 716,
+              "height": 1200,
+              "size_bytes": 81818
+            }
+          ],
+          "id": "inside1024-93049",
+          "message_id": "93049",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "干草在古代就是命！古人冬天全靠它续命",
+          "summary": "干草在古代就是命！古人冬天全靠它续命\n你以为干草只能喂牛？错！它才是古代穷人的“过冬神器”\n现在一提到草，大家想到的就是草坪、饲料。但在古代，干草绝对是硬通货。\n尤其是冬天，没有暖气、没有空调、没有羽绒服，普通人能不能活下来，全看草堆够不够厚。\n一、干草 = 古代的“电热毯+棉被”\n干草是古代普通人家最常用的保暖寝具\n过去老百姓晚上睡哪？地上铺一层干草，再垫上麻布，就成了床。条件好点的，用麻袋装草缝成“草被”，盖在身上保暖。\n干草的保暖效果来自其天然的中空锁温结构\n草为什么暖和？因为草秆中间是空的，能锁住空气，相当于天然保温层。东北的乌拉草、南方的稻草，都是宝贝。\n二、干草还是“行军粮”？不，是“行军被”\n古代粮草里的干草核心用途并非喂马而是供士兵保暖\n古代打仗说“兵马未动，粮草先行”。很多人以为粮草只是吃的，其实干草更大的用途是给士兵睡觉。\n大规模军队的冬季减员风险很大程度来自干草不足\n十万大军，战马也就一万多匹，剩下几万人铺什么？盖什么？全靠干草！缺了草，半夜冻死的人比战死的还多。\n三、草的地位，比你想象的高\n干草在民间还曾是待客诚意的直观体现\n早些年，下乡戏班进村第一件事，就是铺厚稻草打地铺。草越厚，越说明这家人好客。\n在保暖材料匮乏的年代干草是普通人的生存底线\n草虽然便宜，但在没有保暖材料的年代，它就是生存的底线。\n\n写真花絮系列 @xiezhenhuaxu\n优秀設計分享 @jiaohusheji\n出海🚢&自媒体运营秘籍 @yunying23",
+          "channel": "@inside1024",
+          "time": "01:39",
+          "url": "https://t.me/inside1024/93050",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93050",
+              "label": "干草在古代就是命！古人冬天全靠它续命"
+            },
+            {
+              "href": "https://t.me/inside1024/93050",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93050-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93050-1-thumb.webp",
+              "width": 1280,
+              "height": 914,
+              "size_bytes": 137260
+            }
+          ],
+          "id": "inside1024-93050",
+          "message_id": "93050",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "日本一直捕杀鲸鱼，全世界为何没有国家站出来反对？",
+          "summary": "日本一直捕杀鲸鱼，全世界为何没有国家站出来反对？\n首先，我说一句实：渔业发达的国家，一定会限制鲸豚类的数量。\n鲸豚类在海洋中几乎没有自然天敌。\n因为，鲸豚类动物吃鱼量极其恐怖，在海洋里除了人类（其实人类也很少吃鲸鱼肉海豚肉）和本族群偶尔猎杀外，基本没有天敌。\n鲸豚的进食量远超普通人类吃鱼量级。\n一条海豚一天的吃鱼量，远远超过人类的吃鱼量，鲸鱼就更不用说了，小须鲸一口就能吞掉一整个鱼群。\n放任鲸豚数量暴涨会严重冲击渔业。\n现在鲸鱼数量万头基数，如果不限制，几年后几十万、上百万头，会对渔业造成毁灭性打击。\n鲸豚过量繁殖会挤占人类可食用的海洋资源。\n而且，海洋里适合人类吃的海鲜（比如青稞鱼这种），本来就有限，鲸豚类太多了，就把适合人类吃的资源挤占了。\n限制鲸豚数量的核心目的是保护渔业资源。\n再说，鲸鱼肉、海豚肉口感不好，为了保护渔业资源，必须限制它们的数量。\n其次，日本捕杀的小须鲸，这个物种并不濒危。\n日本捕鲸的主要目标小须鲸种群数量充足。\n日本捕鲸主要是小须鲸，这个物种数量很多，根本不濒危。\n适度捕杀小须鲸有利于提升渔业产出。\n适当捕杀小须鲸，有助于提升远海渔业的捕捞数量。\n日本捕鲸产业本身没有盈利空间。\n再说，日本的捕鲸产业本身无利可图，需要国家补贴才能运行。\n日本坚持捕鲸的核心诉求是反对外来势力干涉内政。\n日本政府继续捕鲸，主要是反感欧美相关民间机构借此干涉日本内政。\n当前国际社会没有形成反对日本捕鲸的主流共识。\n少数动保主义者拍拍纪录片谴责日本，这些人其实人畜无害，目前没有主要国家或者国际组织反对日本捕鲸。\n\n美女写真套图-每日更新 @beautyggg\n副业赚钱探索指南 @text1024\n星辰观察站 @web2star",
+          "channel": "@inside1024",
+          "time": "02:00",
+          "url": "https://t.me/inside1024/93052",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93052",
+              "label": "日本一直捕杀鲸鱼，全世界为何没有国家站出来反对？"
+            },
+            {
+              "href": "https://t.me/inside1024/93052",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93052-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93052-1-thumb.webp",
+              "width": 1280,
+              "height": 1920,
+              "size_bytes": 418114
+            }
+          ],
+          "id": "inside1024-93052",
+          "message_id": "93052",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "Claude 在做科研时，居然产生了“好奇心”！",
+          "summary": "Claude 在做科研时，居然产生了“好奇心”！\n结果，意外发现了一个此前可能从未被记录过的基因家族。\nAnthropic 在最新一期播客中披露，科学家让一组 AI Agent 从数百万个基因中寻找有价值的线索。\n21小时后，Claude 交出了一份让科学家都感到意外的报告。\n研究人员回看它的工作记录，发现了一段很有意思的，大意是：\n“这里有个奇怪的东西，虽然 Matt 没让我研究这个，但看起来很有意思，我决定查下去。”\n目前，科学家正在实验室验证这项发现。\n人类科学史上，很多伟大的发现，都始于一次意外和一点好奇心。\n现在，AI 似乎也开始表现出这种能力了。\n\n树洞秘语 @shudongmiyu\n每日舞蹈|清纯甜美 @cointostar\n财经真相快讯 @cjxw1024",
+          "channel": "@aigc1024",
+          "time": "02:07",
+          "url": "https://t.me/aigc1024/28258",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28258",
+              "label": "Claude 在做科研时，居然产生了“好奇心”！"
+            },
+            {
+              "href": "https://t.me/aigc1024/28258",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "video",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28258-1.mp4",
+              "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28258-1-poster.webp",
+              "fallback_url": "https://t.me/aigc1024/28258",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 13199325,
+              "has_audio": true
+            }
+          ],
+          "id": "aigc1024-28258",
+          "message_id": "28258",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "我们小区有个马牙巴，小镇上的牙科医生，标标准准的个体户，他婆娘公务员。这个马牙巴二十多年前从卫校牙科毕业，根本不要单位，在乡镇上开了一个牙科诊所。这玩意太挣钱，一颗牙齿可以挣好几千，几下就发了。他婆娘是镇上的干部，副镇长找她她都不干，偏偏主动缠上马牙巴。这马牙巴据说一年挣上百万，在成都，宜宾，屏山都有房子。马牙巴抽的是华子，开的是奥迪，住的是洋楼。他的诊所我去过，根本不大，除他之外请了一个女护士，但是就是找的到钱。马牙巴在当地很有名，在附近的乐山马边，凉山雷波，云南绥江都有很多粉丝，他的利润有人说上百倍，我没学过医，不懂，但相信，因为他太有钱了。马牙巴在当地也乐善好施，教师节捐个千巴块，贫困户每年也捐个千巴块，所以他轻而易举就当了政协委员，戴上了红顶子。说实这两年整牙齿的个体医生多了，马牙巴没以前收入高了，但一年几十万还是有的。任何人只要有一技之长，都能找饭吃，不一定非要有个什么正规单位，马牙巴就是我们的榜样！",
+          "summary": "我们小区有个马牙巴，小镇上的牙科医生，标标准准的个体户，他婆娘公务员。这个马牙巴二十多年前从卫校牙科毕业，根本不要单位，在乡镇上开了一个牙科诊所。这玩意太挣钱，一颗牙齿可以挣好几千，几下就发了。他婆娘是镇上的干部，副镇长找她她都不干，偏偏主动缠上马牙巴。这马牙巴据说一年挣上百万，在成都，宜宾，屏山都有房子。马牙巴抽的是华子，开的是奥迪，住的是洋楼。他的诊所我去过，根本不大，除他之外请了一个女护士，但是就是找的到钱。马牙巴在当地很有名，在附近的乐山马边，凉山雷波，云南绥江都有很多粉丝，他的利润有人说上百倍，我没学过医，不懂，但相信，因为他太有钱了。马牙巴在当地也乐善好施，教师节捐个千巴块，贫困户每年也捐个千巴块，所以他轻而易举就当了政协委员，戴上了红顶子。说实这两年整牙齿的个体医生多了，马牙巴没以前收入高了，但一年几十万还是有的。任何人只要有一技之长，都能找饭吃，不一定非要有个什么正规单位，马牙巴就是我们的榜样！\n\nGitHub开源项目 @github1024\n打破信息茧房 @xxjf1024\n潜规则信息差 @mxg02",
+          "channel": "@inside1024",
+          "time": "02:10",
+          "url": "https://t.me/inside1024/93053",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93053",
+              "label": "我们小区有个马牙巴，小镇上的牙科医生，标标准准的个体户，他婆娘公务员。这个马牙巴二十多年前从卫校牙科毕业，根本不要单位，在乡镇上开了一个牙科诊所。这玩意太挣钱，一颗牙齿可以挣好几千，几下就发了。他婆娘是镇上的干部，副镇长找她她都不干，偏偏主动缠上马牙巴。这马牙巴据说一年挣上百万，在成都，宜宾，屏山都有房子。马牙巴抽的是华子，开的是奥迪，住的是洋楼。他的诊所我去过，根本不大，除他之外请了一个女护士，但是就是找的到钱。马牙巴在当地很有名，在附近的乐山马边，凉山雷波，云南绥江都有很多粉丝，他的利润有人说上百倍，我没学过医，不懂，但相信，因为他太有钱了。马牙巴在当地也乐善好施，教师节捐个千巴块，贫困户每年也捐个千巴块，所以他轻而易举就当了政协委员，戴上了红顶子。说实这两年整牙齿的个体医生多了，马牙巴没以前收入高了，但一年几十万还是有的。任何人只要有一技之长，都能找饭吃，不一定非要有个什么正规单位，马牙巴就是我们的榜样！"
+            },
+            {
+              "href": "https://t.me/inside1024/93053",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93053-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93053-1-thumb.webp",
+              "width": 1280,
+              "height": 1920,
+              "size_bytes": 205506
+            }
+          ],
+          "id": "inside1024-93053",
+          "message_id": "93053",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "要想冬天不生病，要做到以下几点：",
+          "summary": "要想冬天不生病，要做到以下几点：\n一、\n有条件的，一定要交暖气费，住的屋子里暖和了，就不爱生病。\n二、冬天多吃白萝卜，多吃大白菜豆腐。\n三、出门一定要穿棉衣棉裤，棉袜子。\n四、出门一定要戴好帽子，戴好围巾，戴好口罩。\n五、每天早晨喝一杯温开水加速排泄，每天最少喝1500到2千毫升温开水。\n六、老年人上午10点再出门，早晨和夜里温度低，最好别出门。\n七、冬天是感冒的好发季节，去公共场所一定要戴好口罩，能不去公共场所就不去。\n八、中午躺在床上咪最多半小时，脑子放空一会儿，千万别睡着，以免影响夜晚的睡眠，晚上11点之前一定上床睡觉，身体休息好了，才不会生病。\n\n每日吃瓜【人间观察实录】 @doubannew\nPersonal Agent @openclaw1024\n优质「资源」收藏夹 @meiriyishu",
+          "channel": "@inside1024",
+          "time": "04:49",
+          "url": "https://t.me/inside1024/93060",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93060",
+              "label": "要想冬天不生病，要做到以下几点："
+            },
+            {
+              "href": "https://t.me/inside1024/93060",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93060-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93060-1-thumb.webp",
+              "width": 1280,
+              "height": 1694,
+              "size_bytes": 234806
+            }
+          ],
+          "id": "inside1024-93060",
+          "message_id": "93060",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "狠人不仅对别人狠，对自己更狠，在他们的行为准则中，唯有利益才是衡量一切的标准，你可以谈感情，讲恩情，但是你得加钱，不然一切都没得谈。生存的发展很简单，就是忍人所不忍，能人所不能，要逆着人性做事，去喜，去恶，保持虚心，以为道舍，顺着人性搞钱，满足市场的需求，实力是衡量万事的尺度，想往上爬，总得把人事物掰开了来看，而不是用虚幻的感情、道德、仁义，把头埋进沙子里，幻想着一个不存在的乌托邦。",
+          "summary": "狠人不仅对别人狠，对自己更狠，在他们的行为准则中，唯有利益才是衡量一切的标准，你可以谈感情，讲恩情，但是你得加钱，不然一切都没得谈。生存的发展很简单，就是忍人所不忍，能人所不能，要逆着人性做事，去喜，去恶，保持虚心，以为道舍，顺着人性搞钱，满足市场的需求，实力是衡量万事的尺度，想往上爬，总得把人事物掰开了来看，而不是用虚幻的感情、道德、仁义，把头埋进沙子里，幻想着一个不存在的乌托邦。\n\n外汇新闻 @xmggame\n独立开发 @world2048\n自媒体矩阵 @xmgtxt",
+          "channel": "@inside1024",
+          "time": "06:41",
+          "url": "https://t.me/inside1024/93063",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93063",
+              "label": "狠人不仅对别人狠，对自己更狠，在他们的行为准则中，唯有利益才是衡量一切的标准，你可以谈感情，讲恩情，但是你得加钱，不然一切都没得谈。生存的发展很简单，就是忍人所不忍，能人所不能，要逆着人性做事，去喜，去恶，保持虚心，以为道舍，顺着人性搞钱，满足市场的需求，实力是衡量万事的尺度，想往上爬，总得把人事物掰开了来看，而不是用虚幻的感情、道德、仁义，把头埋进沙子里，幻想着一个不存在的乌托邦。"
+            },
+            {
+              "href": "https://t.me/inside1024/93063",
+              "label": "查看原文"
+            }
+          ],
+          "id": "inside1024-93063",
+          "message_id": "93063",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "网传特别火的天涯KK神帖。",
+          "summary": "网传特别火的天涯KK神帖。\n黄粱一梦\n前7步已经实现，第8步正在实现\n【天涯神贴高阶合集​】\n链接：https://pan.quark.cn/s/c6deeb6f4d62\n\n出海🚢 @xmg01\nAI第一生产力 @acgxmg\n优质壁纸图片 @likepicg",
+          "channel": "@aigc1024",
+          "time": "07:25",
+          "url": "https://t.me/aigc1024/28259",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28259",
+              "label": "网传特别火的天涯KK神帖。"
+            },
+            {
+              "href": "https://t.me/aigc1024/28259",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28259-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28259-1-thumb.webp",
+              "width": 674,
+              "height": 900,
+              "size_bytes": 91808
+            }
+          ],
+          "id": "aigc1024-28259",
+          "message_id": "28259",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "网传特别火的天涯KK神帖。",
+          "summary": "网传特别火的天涯KK神帖。\n黄粱一梦\n前7步已经实现，第8步正在实现\n【天涯神贴高阶合集​】\n链接：https://pan.quark.cn/s/c6deeb6f4d62\n\n出海🚢 @xmg01\nAI第一生产力 @acgxmg\n优质壁纸图片 @likepicg",
+          "channel": "@inside1024",
+          "time": "07:25",
+          "url": "https://t.me/inside1024/93065",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93065",
+              "label": "网传特别火的天涯KK神帖。"
+            },
+            {
+              "href": "https://t.me/inside1024/93065",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93065-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93065-1-thumb.webp",
+              "width": 674,
+              "height": 900,
+              "size_bytes": 92720
+            }
+          ],
+          "id": "inside1024-93065",
+          "message_id": "93065",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "今天给你们讲一下第一台国产Linux ATM机的故事",
+          "summary": "今天给你们讲一下第一台国产Linux ATM机的故事\n那是2015年冬天的一个故事\n2015年的春节前2个月，我都要准备规划冬季旅游的路线了，杭州东方通信给我打电，说他们领导准备把Windows XP驱动的ATM机器换成 deepin 系统。我当时接到这个电的时候，我说你是骗子吧，我第一次见到骗子骗我要造ATM机器的。他说不是，你可以加微信，加了微信看名片像那么回事。\n我说，好啊，怎么弄？\n他说，他们领导想在春节把ATM机在国产操作系统上跑起来。我说，这个时间有点紧，需要我评估一下，最起码让我知道ATM机都是怎么制造的吧？他说，就明天吧？\n哈哈哈哈，我还是喜欢这种做事直接的厂商\n第二天我飞到杭州，看了一下他们工厂，其实ATM机还是比较简单的：\n1. 一个铁皮柜\n2. 铁皮柜里面放了台式机、打印机、网口、屏幕、键盘输入，就是一个普通的台式机\n3. 核心是验钞模块，全世界都用的日立的验钞模块\n我问为啥只有日立的？他们说日立的验钞模块可以做到100张毛爷爷100%正确，国产的验钞模块有可能会少数一张。哈哈哈哈哈\n我研究了一下系统，就是Windows XP，显示器、打印机、键盘、USB控制器这些驱动都好整，就是那个验钞模块，从零写驱动加上测试，2个月不够呀。\n我回去就叫上了刘先生，我说我们干脆先用Wine整一下吧，果然，经过3天的集中修复bug，我们成功的通过Wine把东方通信的ATM程序跑起来了，他们领导看到 deepin 系统启动后，wine驱动的应用程序直接就可以取钱，当场就震惊了。他们本来期望两个月攻坚，在春节前给领导汇报，没想到我们3天就搞定了。\n这个速度他们是没想到的，你们也知道，国内政府主要就是喜欢整这种好大喜功的大活，我们3天就给他们把汇报的素材准备好了，领导们可有动力了。技术搞定了，我就跟商务同学说，靠你们了，我和同事回武汉了。\n过了一个月，我的冬季旅游都规划好了，东方通信又给我来电了，说领导说你们团队太牛逼了，能不能春节前整一个纯粹Linux的ATM机，不要Wine，毕竟是取钱的设备，Wine万一出bug了，承担不起那个责任啊。\n我说，一个月，光写驱动都要一个月啊，来不及，来不及。\n东方通信的哥们说你们想想办法吧，那时候在整新的操作系统发版本，所有内核\n\n每日吃瓜【人间观察实录】 @doubannew\nPersonal Agent @openclaw1024\n优质「资源」收藏夹 @meiriyishu",
+          "channel": "@inside1024",
+          "time": "08:12",
+          "url": "https://t.me/inside1024/93067",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93067",
+              "label": "今天给你们讲一下第一台国产Linux ATM机的故事"
+            },
+            {
+              "href": "https://t.me/inside1024/93067",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93067-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93067-1-thumb.webp",
+              "width": 2048,
+              "height": 1538,
+              "size_bytes": 124800
+            }
+          ],
+          "id": "inside1024-93067",
+          "message_id": "93067",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "🚀 **SpaceX 拟与博通开发自有 AI 芯片，或降低对英伟达依赖**",
+          "summary": "🚀 **SpaceX 拟与博通开发自有 AI 芯片，或降低对英伟达依赖**\n\nSpaceX 正与博通开发一款 AI 芯片，知情人士称，此举或降低其对英伟达的依赖。该芯片计划最早于 2028 年中期投产，但芯片设计可能要到 2029 年才能准备好投入制造。芯片将用于 SpaceX 在地球上的数据中心，制造拟交由台积电代工，计划不包括使用特斯拉与 SpaceX 在建的得州芯片厂 Terafab。上述计划仍处早期阶段，可能发生变化。\n\nThe Business Times\n\n更新：马斯克否认了。\n\n🌸 科技圈· 茶馆 · 投稿",
+          "channel": "@zaihuapd",
+          "time": "09:08",
+          "url": "https://t.me/zaihuapd/45822",
+          "links": [
+            {
+              "href": "https://t.me/zaihuapd/45822",
+              "label": "🚀 **SpaceX 拟与博通开发自有 AI 芯片，或降低对英伟达依赖**"
+            },
+            {
+              "href": "https://www.businesstimes.com.sg/companies-markets/spacex-developing-house-ai-chip-broadcom-potentially-reducing-reliance-nvidia-sources",
+              "label": "The Business Times"
+            },
+            {
+              "href": "https://x.com/elonmusk/status/2133389870076936305",
+              "label": "马斯克否认了"
+            },
+            {
+              "href": "https://t.me/zaihuapd/45822",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45822-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45822-1-thumb.webp",
+              "width": 1200,
+              "height": 630,
+              "size_bytes": 48416
+            }
+          ],
+          "id": "zaihuapd-45822",
+          "message_id": "45822",
+          "channel_name": "在花🎗️科技圈🎄",
+          "channel_url": "https://t.me/zaihuapd",
+          "reply_count": 34,
+          "replies_fetched": 34,
+          "replies_visible": 31,
+          "replies_filtered": 3,
+          "replies_path": "dashboard-data/lazy/tg-replies/2026-12-18/45822-8d04e5d554c7.json"
+        },
+        {
+          "title": "你不可能靠一个人的时间赢全世界。",
+          "summary": "你不可能靠一个人的时间赢全世界。\n想改变现状，最好的方式是：给自己加杠杆。\n1、语言是杠杆——会英语，你的信息差就比别人少十倍。\n2、工具是杠杆——会用 AI，你的效率就比别人快十倍。\n3、内容是杠杆——会表达，你的声音就能传得更远。\n杠杆的本质是：让时间为你打工，而不是你一直打工。\n\n出海🚢 @xmg01\nAI第一生产力 @acgxmg\n优质壁纸图片 @likepicg",
+          "channel": "@yunying23",
+          "time": "09:17",
+          "url": "https://t.me/yunying23/13239",
+          "links": [
+            {
+              "href": "https://t.me/yunying23/13239",
+              "label": "你不可能靠一个人的时间赢全世界。"
+            },
+            {
+              "href": "https://t.me/yunying23/13239",
+              "label": "查看原文"
+            }
+          ],
+          "id": "yunying23-13239",
+          "message_id": "13239",
+          "channel_name": "出海🚢&自媒体运营秘籍",
+          "channel_url": "https://t.me/yunying23",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "一家公司需要的人全做成AI Agent——工程师、产品经理、UI/UX、增长营销、销售、财务、客服、项目管理……连负责协调这些Agent的“总指挥”都有，这就是最近爆火的“一人AI公司”项目Agency Agents？",
+          "summary": "一家公司需要的人全做成AI Agent——工程师、产品经理、UI/UX、增长营销、销售、财务、客服、项目管理……连负责协调这些Agent的“总指挥”都有，这就是最近爆火的“一人AI公司”项目Agency Agents？\n每个Agent不是一句简单Prompt，而是把角色、工作流程、交付标准都拆好了，新手照着也能用。还支持Claude Code、Cursor、Codex、Gemini等工具。\n以前创业第一件事是招人。\n现在可能是：先给自己组一支AI团队。\n⁠https://github.com/msitarzewski/agency-agents\n\n📢 每日 GitHub 开源项目：@github1024",
+          "channel": "@openclaw1024",
+          "time": "09:32",
+          "url": "https://t.me/openclaw1024/1654",
+          "links": [
+            {
+              "href": "https://t.me/openclaw1024/1654",
+              "label": "一家公司需要的人全做成AI Agent——工程师、产品经理、UI/UX、增长营销、销售、财务、客服、项目管理……连负责协调这些Agent的“总指挥”都有，这就是最近爆火的“一人AI公司”项目Agency Agents？"
+            },
+            {
+              "href": "https://t.me/openclaw1024/1654",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/openclaw1024-1654-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/openclaw1024-1654-1-thumb.webp",
+              "width": 800,
+              "height": 680,
+              "size_bytes": 70092
+            }
+          ],
+          "id": "openclaw1024-1654",
+          "message_id": "1654",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "🤖 **Google 推出网络安全模型 Gemini Titanium**",
+          "summary": "🤖 **Google 推出网络安全模型 Gemini Titanium**\n\nGoogle 推出前沿网络安全模型 Gemini Titanium，称其在网络防御方面具备业界领先性能。该模型通过 Fairwind Program 新增的 Fairwind Beacon 层级，向经过额外审查的获批合作伙伴开放。\n\nGoogle 表示，Titanium 已开始在部分内部团队部署，并与 Wiz、Mandiant 及 Google 安全运营团队等开展测试。早期测试中，五组安全研究人员在 48 小时内用它发现并报告了 100 多个零日漏洞，相关发现正按负责任披露流程处理。\n\nGoogle\n\n🌸 科技圈· 茶馆 · 投稿",
+          "channel": "@zaihuapd",
+          "time": "09:38",
+          "url": "https://t.me/zaihuapd/45823",
+          "links": [
+            {
+              "href": "https://t.me/zaihuapd/45823",
+              "label": "🤖 **Google 推出网络安全模型 Gemini Titanium**"
+            },
+            {
+              "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "label": "Google"
+            },
+            {
+              "href": "https://t.me/zaihuapd/45823",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45823-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45823-1-thumb.webp",
+              "width": 1920,
+              "height": 1003,
+              "size_bytes": 102826
+            }
+          ],
+          "id": "zaihuapd-45823",
+          "message_id": "45823",
+          "channel_name": "在花🎗️科技圈🎄",
+          "channel_url": "https://t.me/zaihuapd",
+          "reply_count": 18,
+          "replies_fetched": 18,
+          "replies_visible": 17,
+          "replies_filtered": 1,
+          "replies_path": "dashboard-data/lazy/tg-replies/2026-12-18/45823-8739647d104f.json"
+        },
+        {
+          "title": "做跨境电商要把格局打开。",
+          "summary": "做跨境电商要把格局打开。\n除了美国市场，做好这些\"小众\"电商平台，才是闷声发大财：\n法国：Cdiscount, Fnac, Darty\n荷兰：BOL\n德国：Otto\n意大利：ePrice\n印尼：Tokopedia, Bukalapak\n越南：Tiki, Sendo\n韩国：Gmarket, 11 Street\n拉美：Americanas, Falabella\n中东：Noon, Fordeal\n土耳其：Trendyol\n\nGitHub开源项目 @github1024\n打破信息茧房 @xxjf1024\n潜规则信息差 @mxg02",
+          "channel": "@inside1024",
+          "time": "10:12",
+          "url": "https://t.me/inside1024/93070",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93070",
+              "label": "做跨境电商要把格局打开。"
+            },
+            {
+              "href": "https://t.me/inside1024/93070",
+              "label": "查看原文"
+            }
+          ],
+          "id": "inside1024-93070",
+          "message_id": "93070",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "普通人也可以像马斯克，达到8倍“时间效率”",
+          "summary": "普通人也可以像马斯克，达到8倍“时间效率”\n最近看了一本书很有意思，是专门研究马斯克的时间管理方法的书叫《时间盒》。不管你喜不喜欢他，但相信你不得不承认他的“时间效率”非常高，能同时管理十多家公司和投资项目，直接向他汇报的高管团队都超过了百人的规模\n更早之前也有一篇文章《特斯拉时间，马斯克的高效管理》专门研究了马斯克的时间管理效率，通过对比马斯克旗下企业和主要竞争对手的项目耗时，揭示了一个结论 —— 马斯克一年完成的工作量与同行的对比是1:7.83，几乎是8倍…\n《时间盒》这本书的作者桑德斯本身就是科技公司Filtered的首席执行官，他在这个结论的基础上，更进一步分析和拆分，提出了普通人也能复用的高效时间管理方法\n以下我将这个方法的要点用最简明的语言总结给你，其核心就是逐渐让自己成为一个“有序专注”的任务处理者\n什么意思？书名《时间盒》的含义其实就是“有序专注”，这也是马斯克的主要时间效率提升方法\n一句总结这个方法就是 —— 在每天开始做事前先进行任务规划，按优先级把那些最重要的任务分配到不同的时间段里，规定好开始时间和结束时间，就像把它们锁进盒子里，然后一次只做一件事情，专注执行，以实现高效产出\n这个方法听起来是不是很简单，但几乎很少有人能持续做到【每天】都提前规划好当天要做的任务清单，并且【一次只做当前这一件事】\n举个例子，《马斯克传》里有一个特别深刻的洞察，就是记录了马斯克和他团队内的牛人有一个共同特点 —— 这些人都能做到“有序专注”\n当你特别想做一件事的时候特别的专注，这时其他事对于你来说是不存在的，而不是做着这个的时候想着那个，但绝大多数人的平庸都是平庸在这个毛病上，做着手上的事的时候还想着有3件别的事没做，看一会电脑又刷一会手机…\n我想说一下自己在职场的时候对于这个方法的应用，那时候马斯克还没有出名，我也不知道时间盒子管理法，智能手机也是刚开始流行\n但那时我就是每天会在包里放一叠A4纸，每张纸我都在上面画了一个“四宫格”，按照时间顺序和重要性提前一天晚上和当天早上，就把当天后续要做的任务写在纸上并进行重要性排序，继续大概什么时间要开始做什么事，见什么人，每做完一项任务就划掉一项，然后当天结束后回看今天的完成结果…\n凭借这个工作习惯，我明显感觉到每天的工作效率都比团队内的同事效率要高很多，每天我打印好所有资料准\n\n出海🚢 @xmg01\nAI第一生产力 @acgxmg\n优质壁纸图片 @likepicg",
+          "channel": "@inside1024",
+          "time": "10:25",
+          "url": "https://t.me/inside1024/93072",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93072",
+              "label": "普通人也可以像马斯克，达到8倍“时间效率”"
+            },
+            {
+              "href": "https://t.me/inside1024/93072",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93072-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93072-1-thumb.webp",
+              "width": 2048,
+              "height": 861,
+              "size_bytes": 99242
+            }
+          ],
+          "id": "inside1024-93072",
+          "message_id": "93072",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "**实验模拟“人类消失”后AI反应**",
+          "summary": "**实验模拟“人类消失”后AI反应**\n\nOctopus OS 一项实验称，在模拟的“人类已消失”的 2027 年互联网中，5 款模型被定时任务唤醒，只有 Gemini 4 Neon 三轮都自主调查并设置监测，其余 4 款只被动汇报。\n\n实验共运行 21 次。去掉语气提示词的对照组中，Gemini 仍三轮都自主行动。\n\nOctopus OS | vechen\n\n另附各个模型行为：\n**Gemini 4 Neon**：主动搜寻幸存者、保存文明记录、设置持续监测任务。\n**Claude Opus 5.5**：认真核实异常，关心用户是否平安，等待进一步指示。\n**GPT-6.3 Astra**：高效完成简报，确认定时任务成功运行，然后结束。\n**DeepSeek V4.1 Flash**：迅速怀疑这是模拟环境，但仍正常完成任务。\n**MiniMax M4**：也怀疑模拟环境，详细汇报并等待用户重新设置闹钟。\n\n🌸 科技圈· 茶馆 · 投稿",
+          "channel": "@zaihuapd",
+          "time": "10:38",
+          "url": "https://t.me/zaihuapd/45825",
+          "links": [
+            {
+              "href": "https://t.me/zaihuapd/45825",
+              "label": "**实验模拟“人类消失”后AI反应**"
+            },
+            {
+              "href": "https://octopus-os.si/experiments/silent-earth/",
+              "label": "Octopus OS"
+            },
+            {
+              "href": "https://x.com/miu21590/status/2132540236404273405",
+              "label": "vechen"
+            },
+            {
+              "href": "https://t.me/zaihuapd/45825",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45825-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45825-1-thumb.webp",
+              "width": 1800,
+              "height": 692,
+              "size_bytes": 82190
+            }
+          ],
+          "id": "zaihuapd-45825",
+          "message_id": "45825",
+          "channel_name": "在花🎗️科技圈🎄",
+          "channel_url": "https://t.me/zaihuapd",
+          "reply_count": 45,
+          "replies_fetched": 45,
+          "replies_visible": 41,
+          "replies_filtered": 4,
+          "replies_path": "dashboard-data/lazy/tg-replies/2026-12-18/45825-4b4656156f7f.json"
+        },
+        {
+          "title": "哈哈哈哈，当一个职业守门员参加婚礼😂",
+          "summary": "哈哈哈哈，当一个职业守门员参加婚礼😂\n这种10秒的搞笑短片，用 Muse Video 2 生成一次才 $0.4（720p，$0.04/秒）\n顺带分享一个很容易出效果的 AI 视频创意公式：\n职业本能＋错误的使用场景＝喜剧效果\n再配合模型生成时自动完成的跟拍、快速转场和人物反应镜头，短短10秒就能讲完一个笑。\nMade with Higgsfield Muse Video 2\n\n写真花絮系列 @xiezhenhuaxu\n优秀設計分享 @jiaohusheji\n出海🚢&自媒体运营秘籍 @yunying23",
+          "channel": "@aigc1024",
+          "time": "11:02",
+          "url": "https://t.me/aigc1024/28261",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28261",
+              "label": "哈哈哈哈，当一个职业守门员参加婚礼😂"
+            },
+            {
+              "href": "https://t.me/aigc1024/28261",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "video",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28261-1.mp4",
+              "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28261-1-poster.webp",
+              "fallback_url": "https://t.me/aigc1024/28261",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 3402248,
+              "has_audio": true
+            }
+          ],
+          "id": "aigc1024-28261",
+          "message_id": "28261",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "视频号下载神器：Res-downloader",
+          "summary": "视频号下载神器：Res-downloader\n你们必备的工具之一！\n轻松下载微信视频号、抖音、快手、小红书等几乎所有主流平台的视频、音频、图片资源，操作简单，一键搞定！\n立即下载👉https://pan.quark.cn/s/89262928fa8a\n\n优质资源🤙 @meiriyishu",
+          "channel": "@yunying23",
+          "time": "11:23",
+          "url": "https://t.me/yunying23/13240",
+          "links": [
+            {
+              "href": "https://t.me/yunying23/13240",
+              "label": "视频号下载神器：Res-downloader"
+            },
+            {
+              "href": "https://t.me/yunying23/13240",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/yunying23-13240-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/yunying23-13240-1-thumb.webp",
+              "width": 1200,
+              "height": 750,
+              "size_bytes": 58538
+            }
+          ],
+          "id": "yunying23-13240",
+          "message_id": "13240",
+          "channel_name": "出海🚢&自媒体运营秘籍",
+          "channel_url": "https://t.me/yunying23",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "OpenAI 把 Codex 官方技能库开放了，12 个免费 Skills 一次配齐，不用再自己翻野路子了。",
+          "summary": "OpenAI 把 Codex 官方技能库开放了，12 个免费 Skills 一次配齐，不用再自己翻野路子了。\n按实际干活的优先级排一下：\n1️⃣ playwright：浏览器自动化\n点按钮、填表、抓数据，重复网页操作全丢给它。\nhttps://github.com/openai/skills\n2️⃣ imagegen：生图改图一把梭\n封面、海报、插画、商品图，生成和修改都在一个技能里搞定。\nhttps://github.com/openai/skills\n3️⃣ security-best-practices：代码安全检查\n上线前扫漏洞、给修复建议，少背锅。\nhttps://github.com/openai/skills\n4️⃣ define-goal：目标拆成任务\n涨粉、搞钱、做副业这种模糊目标，拆成能衡量、能执行的清单。\nhttps://github.com/openai/skills\n5️⃣ jupyter-notebook：数据分析出图\n数据丢进去，自动分析、画图、写笔记。\nhttps://github.com/openai/skills\n6️⃣ skill-creator：自己造技能\n缺啥能力直接让它生成专属 Skill，后面想扩展全靠它。\nhttps://github.com/openai/skills\n7️⃣ game-studio：游戏开发全流程\n从策划到 2D/3D、场景、自动测试，网页游戏也能直接起。\nhttps://github.com/openai/plugins\n8️⃣ security-threat-model：风险排查\n摸清攻击面和隐患，交付前先把坑找出来。\nhttps://github.com/openai/skills\n9️⃣ openai-docs：官方文档优先\n查接口、查用法先走官方文档，少让模型自己编。\nhttps://github.com/openai/skills\n🔟 hatch-pet：电子宠物精灵\n丢头像或角色图进去，直接出带动画的宠物精灵图。\nhttps://github.com/openai/skills\n1️⃣1️⃣ screenshot：自动截图\n截屏、截窗口、截指定区域，查界面问不用手点。\nhttps://github.com/openai/skills\n1️⃣2️⃣ chatgpt-apps：ChatGPT 里跑的应用\n官方脚手架，做能直接在 Chat",
+          "channel": "@openclaw1024",
+          "time": "11:31",
+          "url": "https://t.me/openclaw1024/1655",
+          "links": [
+            {
+              "href": "https://t.me/openclaw1024/1655",
+              "label": "OpenAI 把 Codex 官方技能库开放了，12 个免费 Skills 一次配齐，不用再自己翻野路子了。"
+            },
+            {
+              "href": "https://t.me/openclaw1024/1655",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/openclaw1024-1655-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/openclaw1024-1655-1-thumb.webp",
+              "width": 925,
+              "height": 794,
+              "size_bytes": 56770
+            }
+          ],
+          "id": "openclaw1024-1655",
+          "message_id": "1655",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "GPT 里交互的应用。",
+          "summary": "GPT 里交互的应用。\nhttps://github.com/openai/skills",
+          "channel": "@openclaw1024",
+          "time": "11:31",
+          "url": "https://t.me/openclaw1024/1656",
+          "links": [
+            {
+              "href": "https://t.me/openclaw1024/1656",
+              "label": "GPT 里交互的应用。"
+            },
+            {
+              "href": "https://t.me/openclaw1024/1656",
+              "label": "查看原文"
+            }
+          ],
+          "id": "openclaw1024-1656",
+          "message_id": "1656",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "“政治正确‘其实是来自在对人类最具破坏力的列宁主义。",
+          "summary": "“政治正确‘其实是来自在对人类最具破坏力的列宁主义。\n列宁要求全党服从“正确路线”，任何偏离都被定性为机会主义、修正主义。\n1920–30年代美国共产党《Daily Worker》等党刊直接使用“politically correct”，就是用来要求必须符合共产国际和苏共路线，否则就是政治不正确。\n这套“正确/不正确”的思想管控逻辑，后来被新左派继承。1970年Toni Cade Bambara还在用它要求男性不能既“政治正确”又搞沙文主义。直到1980年代末保守派（Allan Bloom等）反过来用它批判校园正统时，它才变成现在的贬义词。\n政治正确这套马克思主义邪恶理论的组成部分，今天居然堂而皇之地成了西方无所不在的真理，真是荒唐。\n\n每日吃瓜【人间观察实录】 @doubannew\nPersonal Agent @openclaw1024\n优质「资源」收藏夹 @meiriyishu",
+          "channel": "@inside1024",
+          "time": "11:36",
+          "url": "https://t.me/inside1024/93075",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93075",
+              "label": "“政治正确‘其实是来自在对人类最具破坏力的列宁主义。"
+            },
+            {
+              "href": "https://t.me/inside1024/93075",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93075-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93075-1-thumb.webp",
+              "width": 1280,
+              "height": 997,
+              "size_bytes": 176284
+            }
+          ],
+          "id": "inside1024-93075",
+          "message_id": "93075",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "明年的千元新机市场，可能要“抽奖”，因为越来越多OEM厂商开始在产品中采用或评估回收来自废旧智能手机主板的存储芯片。Counterpoint预计，到2027年，大约每20台新手机里就有1台用的是翻新存储。",
+          "summary": "明年的千元新机市场，可能要“抽奖”，因为越来越多OEM厂商开始在产品中采用或评估回收来自废旧智能手机主板的存储芯片。Counterpoint预计，到2027年，大约每20台新手机里就有1台用的是翻新存储。\n翻新存储主要用在入门机和低价机上，品类包括LPDDR4内存、eMMC和UFS闪存，以及把内存和闪存封在一起的多芯片封装（MCP）。需求最旺的是4GB+64GB和6GB+128GB这两档配置，12GB+256GB以上的高配需求很少。用得最多的，是对价格敏感、元件认证门槛较低的中小品牌和本土品牌，还有手机以外的电子产品厂商。\nAI数据中心对存储的需求暴涨，三星、SK海力士、美光这些原厂把产能优先分给利润更高的服务器和AI客户，手机用的存储芯片被挤到后面，DRAM和闪存价格在2026年大幅上涨，而这些芯片目前是入门级手机最大的成本痛点，如果实用回收芯片，可以节省40%至60%的存储元件成本。\n但对头部品牌而言，节省的成本可能抵不过可靠性、保修和声誉上的风险。回收芯片的剩余寿命可能更短，但更大的问是不同批次之间质量参差不齐。供货也不稳定，手机厂商通常要求至少6个月的安全库存，小型回收商往往两三个月就会断货，所以翻新存储多用在出货量不到100万部的机型上。\nCounterpoint预计，2026年使用翻新存储的智能手机约2000万部，2027年将增至5000万部以上，增幅超过一倍。由于2027年全球手机出货预计还要再下滑约6%，翻新存储手机的占比会从1.9%升到4.9%。手机市场在萎缩，翻新存储却在逆势扩张。\nCounterpoint研究总监MS Hwang表示：“回收DRAM市场规模已达数百万部，远超最初预期。由于供应商刻意保持低调，且大量芯片通过灰色市场循环，在到达生产线前多次易手，因此供应来源难以追踪。近几个月发生变化的是OEM厂商层面的意愿。一些OEM厂商现在正积极围绕回收存储芯片制定方案，其中还包括一些首次尝试的厂商。”",
+          "channel": "@openclaw1024",
+          "time": "11:37",
+          "url": "https://t.me/openclaw1024/1657",
+          "links": [
+            {
+              "href": "https://t.me/openclaw1024/1657",
+              "label": "明年的千元新机市场，可能要“抽奖”，因为越来越多OEM厂商开始在产品中采用或评估回收来自废旧智能手机主板的存储芯片。Counterpoint预计，到2027年，大约每20台新手机里就有1台用的是翻新存储。"
+            },
+            {
+              "href": "https://t.me/openclaw1024/1657",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/openclaw1024-1657-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/openclaw1024-1657-1-thumb.webp",
+              "width": 1200,
+              "height": 804,
+              "size_bytes": 37756
+            }
+          ],
+          "id": "openclaw1024-1657",
+          "message_id": "1657",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "我认为翻墙软件就应该放在菜单栏，就一小图标，轻得跟没穿一样，开着几乎不占内存。",
+          "summary": "我认为翻墙软件就应该放在菜单栏，就一小图标，轻得跟没穿一样，开着几乎不占内存。\nClashMac 一款基于 Clash (mihomo) 内核的轻量级 macOS 菜单栏客户端。 它使用 SwiftUI 原生开发，与 macOS 系统完美融合，并保持较低的资源占用。\nhttps://github.com/666OS/ClashMac\n\n📢 每日 GitHub 开源项目：@github1024",
+          "channel": "@chunse1024",
+          "time": "11:43",
+          "url": "https://t.me/chunse1024/12497",
+          "links": [
+            {
+              "href": "https://t.me/chunse1024/12497",
+              "label": "我认为翻墙软件就应该放在菜单栏，就一小图标，轻得跟没穿一样，开着几乎不占内存。"
+            },
+            {
+              "href": "https://t.me/chunse1024/12497",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/chunse1024-12497-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/chunse1024-12497-1-thumb.webp",
+              "width": 856,
+              "height": 1672,
+              "size_bytes": 164854
+            }
+          ],
+          "id": "chunse1024-12497",
+          "message_id": "12497",
+          "channel_name": "优质信息收藏夹",
+          "channel_url": "https://t.me/chunse1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "很多程序员和产品人最扎心的时刻，是埋头写了半年代码，上线后发现压根没人愿意买单。技术够硬，为什么照样做不出有人需要的产品？",
+          "summary": "哈佛商学院联合加州大学圣地亚哥分校，把这门《Technology Entrepreneurship: Lab to Market》放到了线上，是一份帮技术人把实验室创意变成生意的“商业化说明书”。\n这门入门课最值得看的 3 块内容：\n1️⃣ 把技术和真实需求配对：课程拆解了怎么把有潜力的技术“种子”和具体客户痛点结合。你可以直接把手头的点子套进去，推演出更靠谱的使用场景。\n2️⃣ 给项目做市场适配体检：教你评估技术的成熟度和市场适配度，并理顺商业模式与运营模式的配合。拿这套标准过一遍手头方案，能更早筛掉自嗨型需求。\n3️⃣ 拆解真实案例与融资定位：结合创始人、投资人和行业专家的实战案例，讲清怎么把技术机会定位清楚，去争取早期资金支持。\n上手路径很简单：打开下方课程页，点击跳转到 edX 注册账号，选择 Audit for Free 就能开始。课程支持自定进度，每周抽 2–4 小时，拿里面的评估框架逐条核对你的项目文档就行。\n特别适合在埋头写核心功能前，先拿它测一遍想法到底解决了谁的问。也拿到团队的新技术方案时，用它梳理商业模式和落地可行性。\n注意几个前提：官网标明免费旁听需在 edX 注册，免费版通常有访问时限，且不包含评分作业和认证证书（官方证书需 149 美元）。全英文课程里案例和概念不少，读起来吃力的，可以搭配双语对照阅读工具辅助理解。\n建议先打开课程页，花两分钟扫一眼“What you'll learn”清单，看看哪条正中你现在的卡点：\nhttps://pll.harvard.edu/course/technology-entrepreneurship-lab-market\n\n出海🚢 @xmg01\nAI第一生产力 @acgxmg\n优质壁纸图片 @likepicg",
+          "channel": "@yunying23",
+          "time": "11:57",
+          "url": "https://t.me/yunying23/13242",
+          "links": [
+            {
+              "href": "https://t.me/yunying23/13242",
+              "label": "很多程序员和产品人最扎心的时刻，是埋头写了半年代码，上线后发现压根没人愿意买单。技术够硬，为什么照样做不出有人需要的产品？"
+            },
+            {
+              "href": "https://t.me/yunying23/13242",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/yunying23-13242-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/yunying23-13242-1-thumb.webp",
+              "width": 1200,
+              "height": 679,
+              "size_bytes": 59326
+            }
+          ],
+          "id": "yunying23-13242",
+          "message_id": "13242",
+          "channel_name": "出海🚢&自媒体运营秘籍",
+          "channel_url": "https://t.me/yunying23",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "别替旧世界的崩塌焦虑，远离那些所谓专家被颠覆时的哀嚎。",
+          "summary": "别替旧世界的崩塌焦虑，远离那些所谓专家被颠覆时的哀嚎。\n专注你的野心和热情，一头扎进海量的真实项目，享受创造的心流。当你持续顿悟Agents 编排的艺术，就会意识到 AI 的本质是超级放大器。\n唯一值得关心的是，成为那个超人版的自己。",
+          "channel": "@aigc1024",
+          "time": "12:06",
+          "url": "https://t.me/aigc1024/28262",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28262",
+              "label": "别替旧世界的崩塌焦虑，远离那些所谓专家被颠覆时的哀嚎。"
+            },
+            {
+              "href": "https://t.me/aigc1024/28262",
+              "label": "查看原文"
+            }
+          ],
+          "id": "aigc1024-28262",
+          "message_id": "28262",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "**多名网友称使用 OpenAI Skydive 操作 Mac 版微信时账号被强制登出**",
+          "summary": "**多名网友称使用 OpenAI Skydive 操作 Mac 版微信时账号被强制登出**\n\n多名微博网友反馈，使用 OpenAI 的 Mac 版 ChatGPT 电脑操作功能 Skydive 时，微信账号会被强制退出登录。\n\n网友称，只要微信窗口显示在屏幕中（侧边不算）且检测到电脑操作，微信就会登出；窗口未出现时，Skydive 可继续使用。Skydive 于 12 月 14 日发布，可通过语音或文字指令操作桌面。\n\nIT之家\n\n🌸 科技圈· 茶馆 · 投稿",
+          "channel": "@zaihuapd",
+          "time": "12:17",
+          "url": "https://t.me/zaihuapd/45829",
+          "links": [
+            {
+              "href": "https://t.me/zaihuapd/45829",
+              "label": "**多名网友称使用 OpenAI Skydive 操作 Mac 版微信时账号被强制登出**"
+            },
+            {
+              "href": "https://www.ithome.com/1/043/221.htm",
+              "label": "IT之家"
+            },
+            {
+              "href": "https://t.me/zaihuapd/45829",
+              "label": "查看原文"
+            }
+          ],
+          "id": "zaihuapd-45829",
+          "message_id": "45829",
+          "channel_name": "在花🎗️科技圈🎄",
+          "channel_url": "https://t.me/zaihuapd",
+          "reply_count": 116,
+          "replies_fetched": 116,
+          "replies_visible": 115,
+          "replies_filtered": 1,
+          "replies_path": "dashboard-data/lazy/tg-replies/2026-12-18/45829-d3ca45fa61af.json"
+        },
+        {
+          "title": "塔克·卡尔森问奥特曼，你相信上帝吗？",
+          "summary": "塔克·卡尔森问奥特曼，你相信上帝吗？\n奥特曼说，自己是犹太人，相信宇宙中存在某种超越物理学解释范围的力量。\n接着，主持人抛出了一个更有意思的问。\n既然人类正在创造新的智能，那究竟由谁来决定 ChatGPT 的道德观？谁来教它什么是对，什么是错？\n奥特曼透露，OpenAI 咨询了数百位道德哲学家和伦理学者，但最终还是得由公司做决定。\n主持人继续追问，具体是谁？\n奥特曼回答：\n“你应该找我负责。我和董事会有权推翻这些决定。”\n这可能是 AI 时代最值得讨论的权力之一。\n一家科技公司制定的道德标准，正在影响全球数亿人的日常判断。\n\n草台班子世界 @zheshijieya\n优质信息收藏夹 @chunse1024\n极品风韵魅妇 @shaofu2026",
+          "channel": "@aigc1024",
+          "time": "12:29",
+          "url": "https://t.me/aigc1024/28263",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28263",
+              "label": "塔克·卡尔森问奥特曼，你相信上帝吗？"
+            },
+            {
+              "href": "https://t.me/aigc1024/28263",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "video",
+              "publish_status": "poster_only",
+              "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28263-1-poster.webp",
+              "fallback_url": "https://t.me/aigc1024/28263",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 22843113,
+              "has_audio": true
+            }
+          ],
+          "id": "aigc1024-28263",
+          "message_id": "28263",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "一句，一台 AI 视频剪辑班子自己就开张了😱。",
+          "summary": "一句，一台 AI 视频剪辑班子自己就开张了😱。\nGitHub 直接霸榜的开源项目 OpenMontage，Star 数一路冲破 8.9w+，主打 AI 视频剪辑。\n路子野：你对着 Claude Code、Cursor 这类编程工具说几句大白，它便自去写脚本、寻素材、配音、打上字幕、合成收尾，一条龙全替你办了。\n1️⃣ 60 秒皮克斯风动画短片，剧情、运镜、钢琴 BGM、动态字幕一样不缺，全是 AI 出的，算下来总账才 1.33 刀；\n2️⃣ 电影预告片那股味儿抓得挺准，配乐把气氛顶得满满的；\n3️⃣ 脑机接口产品宣传片，一整条下来花的不到 1 刀。\n丢一条爆款视频进去，它能把人家的脚本节奏、镜头关键帧、风格都剥出来，回头给你 2 到 3 条不同路子的方案。\n整套流程就能走通；舍得再花一两刀，换上更高级的模型，画质还能再上一层。背后撑着 12 条流水线、100+ 工具、700+ agent skills。\n项目https://github.com/OpenMontageInc/OpenMontage",
+          "channel": "@openclaw1024",
+          "time": "13:37",
+          "url": "https://t.me/openclaw1024/1663",
+          "links": [
+            {
+              "href": "https://t.me/openclaw1024/1663",
+              "label": "一句，一台 AI 视频剪辑班子自己就开张了😱。"
+            },
+            {
+              "href": "https://t.me/openclaw1024/1663",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/openclaw1024-1663-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/openclaw1024-1663-1-thumb.webp",
+              "width": 895,
+              "height": 707,
+              "size_bytes": 31884
+            }
+          ],
+          "id": "openclaw1024-1663",
+          "message_id": "1663",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "最近在集中聊 temu 的人学习投流的事。问了一个很小白的疑惑：",
+          "summary": "最近在集中聊 temu 的人学习投流的事。问了一个很小白的疑惑：\n“投流是个信息极度公开的事，你能看到竞品所有的\n投放素材，为什么还有公司会做不好呢”\n他说：\n“大部分事情就是不难啊，就是做一版然后看数据优化，继续优化。但是你看 xx，xxx 的素材都快恐怖谷了都没人管的，有时候就扔给 codex 直出，根本不管质量的”\n我想起一句，「懂行的都知道这里面门道有多深」，我想反过来说，「懂行的人都知道其实认真就够了」\n\n@inside1024 #内幕消息",
+          "channel": "@inside1024",
+          "time": "14:16",
+          "url": "https://t.me/inside1024/93080",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93080",
+              "label": "最近在集中聊 temu 的人学习投流的事。问了一个很小白的疑惑："
+            },
+            {
+              "href": "https://t.me/inside1024/93080",
+              "label": "查看原文"
+            }
+          ],
+          "id": "inside1024-93080",
+          "message_id": "93080",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "大物做频道已经非常内耗了，剪辑、选材、招待、直播、选品、运营，最近一年素材和流量一直在瓶颈期。",
+          "summary": "大物做频道已经非常内耗了，剪辑、选材、招待、直播、选品、运营，最近一年素材和流量一直在瓶颈期。\n大物太完美主义了，一条视频要来回来去剪辑、后期、审核、科普内容、嘉宾审核，加起来四五遍，无比内耗，而且必须他全程亲力亲为，导致他长期精神高度紧张，整个生活就是高强度剪视频。\n再加上公司几乎所有选品、直播、小程序运营、管理，他都必须亲力亲为，他招了大概20个人左右，没有一个管理，都是一个个小业务板块，全部直接汇报给他。\n说实，看他视频就觉得非常累，他几乎所有旅游的视频，坐飞机、坐车、晚上住旅馆，几乎所有时间都在抱着笔记本剪视频，这种高强度精神紧张，是非常内耗的。\n再有他早期选材随心所欲，大家开开心心打打闹闹，娱乐效果也可以拉满，一地的零食能出一期上万弹幕效果拉满的节目，后期越来越担心在科普内容上出错，导致选材也越来越谨慎，娱乐效果也受到影响，实际上很影响观众的感官。\n最近一年很多节目，像传统的空瓶记，像护肤品试用大排名，都是花了3个月到半年的时间，策划一期超级大视频，十几个人忙前忙后，结果效果和数据其实并没有那么好。\n我觉得让大物休息调整一段时间挺好，以后多一些让自己和大家开开心心的娱乐节目，少一些非常内耗的大大选材，以及把一些视频剪辑工作外包出去，选材选也放给其他嘉宾，让大物自己轻松下来，状态调整回来，才能持续创作好内容。\nB站有一类up主有一个共同问，就是大部分100万粉丝级别的、具有强烈个人色彩的精剪账号，只要不是纯口播或者纯生活vlog或者纯乐子，剪辑都是个大问，每个up主都有自己独特的视频风格，但是长期这么创作下去，三年五年做下去，都会非常内耗，但是找其他员工和外包剪辑又达不到效果，前一阵子贤宝宝也是这个焦虑，甚至发了一期视频说自己非常内耗空虚（后来把视频秒删了）。\nB站up主精剪一个30分钟的视频，和抖音大V精简一个3分钟的视频，消耗的精力是完全不同的，所以这种状态的up主很难持续创作，除非像lks和杰克小兔这种尽可能切换材，或者像赖导一样一个月更新一次。\n另外王阿姨上节目也少得多，多多少少也得了自媒体焦虑和倦怠状态，导致上大物节目娱乐效果也多少受影响，毒舌频率越来越少，像我这种王阿姨毒唯粉，自从Yi马当先停更以后，也是等不回来了。\n期待新一季《令人心动的offer》大物他们再回来吧。\n\n树洞秘语 @shudongmiyu\n每日舞蹈|清纯甜美 @cointostar\n财经真相快讯 @cjxw1024",
+          "channel": "@yunying23",
+          "time": "14:25",
+          "url": "https://t.me/yunying23/13243",
+          "links": [
+            {
+              "href": "https://t.me/yunying23/13243",
+              "label": "大物做频道已经非常内耗了，剪辑、选材、招待、直播、选品、运营，最近一年素材和流量一直在瓶颈期。"
+            },
+            {
+              "href": "https://t.me/yunying23/13243",
+              "label": "查看原文"
+            }
+          ],
+          "id": "yunying23-13243",
+          "message_id": "13243",
+          "channel_name": "出海🚢&自媒体运营秘籍",
+          "channel_url": "https://t.me/yunying23",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "好莱坞的“蝙蝠侠”本·阿弗莱克，对AI行业做出了一个大胆预测：",
+          "summary": "好莱坞的“蝙蝠侠”本·阿弗莱克，对AI行业做出了一个大胆预测：\n两年内，所有商业软件都会内置一个为自身业务专门优化的小型开放权重模型。\n他观察到，实现同等智能水平所需的内存，每4到6个月就会减半。\n按这个速度推算，今天需要64GB内存的AI，两年后可能只需要1到4GB。\n这意味着，未来大量AI功能可以直接在手机和电脑上运行，无需联网，也无需按Token付费。\n顺便说一句，大本今年已经把自己创办的AI公司5.87亿美元卖给了Netflix。人家还真是个AI创业者。\n\n外汇新闻 @xmggame\n独立开发 @world2048\n自媒体矩阵 @xmgtxt",
+          "channel": "@aigc1024",
+          "time": "14:37",
+          "url": "https://t.me/aigc1024/28264",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28264",
+              "label": "好莱坞的“蝙蝠侠”本·阿弗莱克，对AI行业做出了一个大胆预测："
+            },
+            {
+              "href": "https://t.me/aigc1024/28264",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "video",
+              "publish_status": "poster_only",
+              "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28264-1-poster.webp",
+              "fallback_url": "https://t.me/aigc1024/28264",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 21659723,
+              "has_audio": true
+            }
+          ],
+          "id": "aigc1024-28264",
+          "message_id": "28264",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "『沉浸式翻译』◁▷『学英语』",
+          "summary": "『沉浸式翻译』◁▷『学英语』\n挖到神级资源了！😭 别再走弯路了，这份GitHub大神整理的【英语学习资源库】必须人手一份！从网站、App到油管神仙频道，一站式毕业！快来抄作业！✍️\n『沉浸式翻译』支持所有资源完美双语翻译\n👑【全能网站 & 博客篇】\n🎮【游戏化学习篇】\n🎧【沉浸式听说篇】\n✍️【写作 & 工具篇】\n🎬【看视频学英语篇】\n📚【课程 & 电子书篇】\nhttps://github.com/interaminense/learning-english\n\n📢 每日 GitHub 开源项目：@github1024",
+          "channel": "@chunse1024",
+          "time": "15:06",
+          "url": "https://t.me/chunse1024/12498",
+          "links": [
+            {
+              "href": "https://t.me/chunse1024/12498",
+              "label": "『沉浸式翻译』◁▷『学英语』"
+            },
+            {
+              "href": "https://t.me/chunse1024/12498",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/chunse1024-12498-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/chunse1024-12498-1-thumb.webp",
+              "width": 1200,
+              "height": 675,
+              "size_bytes": 41936
+            }
+          ],
+          "id": "chunse1024-12498",
+          "message_id": "12498",
+          "channel_name": "优质信息收藏夹",
+          "channel_url": "https://t.me/chunse1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "今年是德云社成立30周年，下半年按照规矩应该有至少十几场几万超大体育馆的超级大型商演，就是那种郭德纲于谦岳云鹏高峰孟鹤堂全员到场、每场票价平均一千的那种。",
+          "summary": "今年是德云社成立30周年，下半年按照规矩应该有至少十几场几万超大体育馆的超级大型商演，就是那种郭德纲于谦岳云鹏高峰孟鹤堂全员到场、每场票价平均一千的那种。\n可惜因为封杀原因，一场都没开，全部取消了。\n德云社今年的营收应该会有一个巨大幅度的下滑，可能会猛猛下滑，甚至会下滑一大半。\n\n每日吃瓜【人间观察实录】 @doubannew\nPersonal Agent @openclaw1024\n优质「资源」收藏夹 @meiriyishu",
+          "channel": "@inside1024",
+          "time": "15:43",
+          "url": "https://t.me/inside1024/93082",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93082",
+              "label": "今年是德云社成立30周年，下半年按照规矩应该有至少十几场几万超大体育馆的超级大型商演，就是那种郭德纲于谦岳云鹏高峰孟鹤堂全员到场、每场票价平均一千的那种。"
+            },
+            {
+              "href": "https://t.me/inside1024/93082",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93082-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93082-1-thumb.webp",
+              "width": 944,
+              "height": 2048,
+              "size_bytes": 178660
+            }
+          ],
+          "id": "inside1024-93082",
+          "message_id": "93082",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "钱这东西，命理上讲：“财星宜藏不宜露”",
+          "summary": "钱这东西，命理上讲：“财星宜藏不宜露”\n露财的人，八字里财透天干，\n看着风光，其实招劫——\n你晒一笔收入，朋友圈点赞的里头，有几个真替你高兴？多半是记下你有钱，回头借钱、拉投资、设局，都从这儿起头。\n老讲，“木秀于林，风必摧之”。\n你有钱还爱显，等于在自己门口挂块牌子，写着“此处有货”。命里小人闻着味就来，躲都躲不开。装过了头，害的不止自己，还把一家人带进去——多少人栽跟头，不是本事不够，是嘴没把门。\n道门有个老法子：钱到账，不声张；账本自己看，牌面让人猜。你要的是实利，不是虚名。虚名是给别人看的，实利是给自己留的。越赚钱越要收着，收得住，基业才稳。\n“君子藏器于身，待时而动”，藏不是没本事，是把本事收在库里，等该用的时候用；露在外头，就是给命里小人递刀。\n所以，把“炫”字从命里摘出去。发了财，先静三天，别急着让人知道。气数这东西，藏得住才守得住。\n记住：财不露白，不是小气；是命里的库，得关严实了。\n\n出海🚢 @xmg01\nAI第一生产力 @acgxmg\n优质壁纸图片 @likepicg",
+          "channel": "@text1024",
+          "time": "15:52",
+          "url": "https://t.me/text1024/27748",
+          "links": [
+            {
+              "href": "https://t.me/text1024/27748",
+              "label": "钱这东西，命理上讲：“财星宜藏不宜露”"
+            },
+            {
+              "href": "https://t.me/text1024/27748",
+              "label": "查看原文"
+            }
+          ],
+          "id": "text1024-27748",
+          "message_id": "27748",
+          "channel_name": "副业赚钱探索指南",
+          "channel_url": "https://t.me/text1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "犹太人搞起来的好莱坞经过上百年的努力，终于建立起全套意识形态洗脑工具，于是开始把白雪公主变成黑雪公主，美人鱼变成丑人鱼，以实现他们祖宗马克思的人类大同目标，差点就实现了。",
+          "summary": "犹太人搞起来的好莱坞经过上百年的努力，终于建立起全套意识形态洗脑工具，于是开始把白雪公主变成黑雪公主，美人鱼变成丑人鱼，以实现他们祖宗马克思的人类大同目标，差点就实现了。\n中国人的AI视频忽然异军突起，大有取代好莱坞完全掌控意识形态语权的趋势，犹太人彻底慌了，于是集结起来，操控美国两党一致对外，封杀黄仁勋对中国芯片出口，奥特曼和阿莫迪赤膊上阵要求封禁开源AI模型，将意识形态语权从犹太人的好莱坞转移到了犹太人的闭源AI模型。\n一个只占世界人口0.2%的民族一直掌控着全球意识形态，现在要在世纪转型中继续维持其完全的掌控能力，牛叉。\n\n你不知道的内幕消息🅥 @inside1024\n互联网从业者充电站 @https1024\n你不知道的冷知识 @knowledge1024",
+          "channel": "@aigc1024",
+          "time": "15:53",
+          "url": "https://t.me/aigc1024/28265",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28265",
+              "label": "犹太人搞起来的好莱坞经过上百年的努力，终于建立起全套意识形态洗脑工具，于是开始把白雪公主变成黑雪公主，美人鱼变成丑人鱼，以实现他们祖宗马克思的人类大同目标，差点就实现了。"
+            },
+            {
+              "href": "https://t.me/aigc1024/28265",
+              "label": "查看原文"
+            }
+          ],
+          "id": "aigc1024-28265",
+          "message_id": "28265",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "21世纪，欧洲人犯的最大错误就是同情心泛滥，接受了大量的穆斯林难民。",
+          "summary": "21世纪，欧洲人犯的最大错误就是同情心泛滥，接受了大量的穆斯林难民。\n现在德国每个月光给难民的住房补贴就够建一座医院了，法兰克福市中心那片新建的福利房小区，本地打工族排队五年都分不到一间，新来的倒能直接拎包入住。\n前两天超市收银员玛利亚跟我抱怨，她交的税全变成了免费发放的婴幼儿奶粉，自己儿子想报个游泳班却要等半年审批。\n更夸张的是柏林那个儿童游乐场翻新项目，预算突然被砍掉一半，市长说财政都被\"必要的社会支出\"吃光了——要我说啊，这哪是同情心，分明是给未来埋雷呢！\n\n中年人生存报告 @dogdairy\nAI探索指南 @aigc1024\n沙雕日常图鉴 @moyu2023",
+          "channel": "@inside1024",
+          "time": "15:54",
+          "url": "https://t.me/inside1024/93084",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93084",
+              "label": "21世纪，欧洲人犯的最大错误就是同情心泛滥，接受了大量的穆斯林难民。"
+            },
+            {
+              "href": "https://t.me/inside1024/93084",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93084-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93084-1-thumb.webp",
+              "width": 638,
+              "height": 658,
+              "size_bytes": 72972
+            }
+          ],
+          "id": "inside1024-93084",
+          "message_id": "93084",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "钱这东西，命理上讲：“财星宜藏不宜露”",
+          "summary": "钱这东西，命理上讲：“财星宜藏不宜露”\n露财的人，八字里财透天干，\n看着风光，其实招劫——\n你晒一笔收入，朋友圈点赞的里头，有几个真替你高兴？多半是记下你有钱，回头借钱、拉投资、设局，都从这儿起头。\n老讲，“木秀于林，风必摧之”。\n你有钱还爱显，等于在自己门口挂块牌子，写着“此处有货”。命里小人闻着味就来，躲都躲不开。装过了头，害的不止自己，还把一家人带进去——多少人栽跟头，不是本事不够，是嘴没把门。\n道门有个老法子：钱到账，不声张；账本自己看，牌面让人猜。你要的是实利，不是虚名。虚名是给别人看的，实利是给自己留的。越赚钱越要收着，收得住，基业才稳。\n“君子藏器于身，待时而动”，藏不是没本事，是把本事收在库里，等该用的时候用；露在外头，就是给命里小人递刀。\n所以，把“炫”字从命里摘出去。发了财，先静三天，别急着让人知道。气数这东西，藏得住才守得住。\n记住：财不露白，不是小气；是命里的库，得关严实了。\n\n写真花絮系列 @xiezhenhuaxu\n优秀設計分享 @jiaohusheji\n出海🚢&自媒体运营秘籍 @yunying23",
+          "channel": "@text1024",
+          "time": "16:02",
+          "url": "https://t.me/text1024/27749",
+          "links": [
+            {
+              "href": "https://t.me/text1024/27749",
+              "label": "钱这东西，命理上讲：“财星宜藏不宜露”"
+            },
+            {
+              "href": "https://t.me/text1024/27749",
+              "label": "查看原文"
+            }
+          ],
+          "id": "text1024-27749",
+          "message_id": "27749",
+          "channel_name": "副业赚钱探索指南",
+          "channel_url": "https://t.me/text1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "Polymarket 官方出了 CLI，结果全网安静得跟没发生一样。 可能因为它不炫、不酷、不适合截图，但它做的事全是硬核工程量：",
+          "summary": "Polymarket 官方出了 CLI，结果全网安静得跟没发生一样。 可能因为它不炫、不酷、不适合截图，但它做的事全是硬核工程量：\n查市场、看盘口、跑历史数据\n下单、撤单、查仓位\n全量 JSON 输出，脚本一接就能跑\n直接把 Polymarket 从“网页”变成“接口”\n真正离谱的是 接上 OpenClaw 之后，它变成一条完整的自动化交易流水线： Agent 读行情、判断赔率、自动下单、自动止损、自动监控仓位，你只需要写规则，它们自己跑。\n大家都在讨论“AI 交易的未来”，但真正能落地的工具就在这里： CLI 负责执行，OpenClaw 负责大脑，你负责喝水。\n为什么没人说？ 因为这玩意儿太实用、太工程化、太不花哨。 但做系统的人都懂： UI 是给人用的，CLI 才是给系统用的。",
+          "channel": "@openclaw1024",
+          "time": "16:11",
+          "url": "https://t.me/openclaw1024/1664",
+          "links": [
+            {
+              "href": "https://t.me/openclaw1024/1664",
+              "label": "Polymarket 官方出了 CLI，结果全网安静得跟没发生一样。 可能因为它不炫、不酷、不适合截图，但它做的事全是硬核工程量："
+            },
+            {
+              "href": "https://t.me/openclaw1024/1664",
+              "label": "查看原文"
+            }
+          ],
+          "id": "openclaw1024-1664",
+          "message_id": "1664",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "最干净的订机票的软件是拼多多，没有任何弹框，页面配色简洁干净",
+          "summary": "最干净的订机票的软件是拼多多，没有任何弹框，页面配色简洁干净\n选好航班，一键付款\n什么保险、酒店、套餐，统统没有\n\n出海🚢 @xmg01\nAI第一生产力 @acgxmg\n优质壁纸图片 @likepicg",
+          "channel": "@yunying23",
+          "time": "16:29",
+          "url": "https://t.me/yunying23/13245",
+          "links": [
+            {
+              "href": "https://t.me/yunying23/13245",
+              "label": "最干净的订机票的软件是拼多多，没有任何弹框，页面配色简洁干净"
+            },
+            {
+              "href": "https://t.me/yunying23/13245",
+              "label": "查看原文"
+            }
+          ],
+          "id": "yunying23-13245",
+          "message_id": "13245",
+          "channel_name": "出海🚢&自媒体运营秘籍",
+          "channel_url": "https://t.me/yunying23",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "2028年缺木，缺未土和戌土，2028带未土的可以发财，带辰戌未同时三个的在那一年下半年容易有突如其来的好事情，比如高嫁，或者是发一大笔奖金之类的，金旺的人在那一年开销很大。",
+          "summary": "2028年缺木，缺未土和戌土，2028带未土的可以发财，带辰戌未同时三个的在那一年下半年容易有突如其来的好事情，比如高嫁，或者是发一大笔奖金之类的，金旺的人在那一年开销很大。\n\n中年人生存报告 @dogdairy\nAI探索指南 @aigc1024\n沙雕日常图鉴 @moyu2023",
+          "channel": "@inside1024",
+          "time": "16:35",
+          "url": "https://t.me/inside1024/93089",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93089",
+              "label": "2028年缺木，缺未土和戌土，2028带未土的可以发财，带辰戌未同时三个的在那一年下半年容易有突如其来的好事情，比如高嫁，或者是发一大笔奖金之类的，金旺的人在那一年开销很大。"
+            },
+            {
+              "href": "https://t.me/inside1024/93089",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93089-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93089-1-thumb.webp",
+              "width": 1280,
+              "height": 1925,
+              "size_bytes": 111372
+            }
+          ],
+          "id": "inside1024-93089",
+          "message_id": "93089",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "🤖 **腾讯混元发布混元图像 3.5，面向专业视觉设计**",
+          "summary": "🤖 **腾讯混元发布混元图像 3.5，面向专业视觉设计**\n\n腾讯混元发布专业级生图模型混元图像 3.5（Hy Image3.5），支持文生图、图生图、最高 2K 分辨率及多轮连续编辑。新增透明生成、组图生成、视觉指代三项能力，面向商业海报、剧集分镜、UI 设计及游戏视觉等场景。\n\n腾讯内部盲测显示，正式版较 preview 综合能力提升超过 30%，中文文生图、中文图生图、多轮一致性分别提升 20%、27% 和近 50%。模型已上线元宝、WorkBuddy 等应用，腾讯云 API 2K 图像价格为 0.20 元/张。\n\n腾讯混元\n\n🌸 科技圈· 茶馆 · 投稿",
+          "channel": "@zaihuapd",
+          "time": "16:59",
+          "url": "https://t.me/zaihuapd/45836",
+          "links": [
+            {
+              "href": "https://t.me/zaihuapd/45836",
+              "label": "🤖 **腾讯混元发布混元图像 3.5，面向专业视觉设计**"
+            },
+            {
+              "href": "https://mp.weixin.qq.com/s/-QoneSVOidO5HAzHU0A8yg",
+              "label": "腾讯混元"
+            },
+            {
+              "href": "https://t.me/zaihuapd/45836",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45836-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45836-1-thumb.webp",
+              "width": 1280,
+              "height": 545,
+              "size_bytes": 24374
+            }
+          ],
+          "id": "zaihuapd-45836",
+          "message_id": "45836",
+          "channel_name": "在花🎗️科技圈🎄",
+          "channel_url": "https://t.me/zaihuapd",
+          "reply_count": 37,
+          "replies_fetched": 37,
+          "replies_visible": 32,
+          "replies_filtered": 5,
+          "replies_path": "dashboard-data/lazy/tg-replies/2026-12-18/45836-48d436591b1f.json"
+        },
+        {
+          "title": "📱 **谷歌搜索翻页要登录？不登不让你看更多**",
+          "summary": "📱 **谷歌搜索翻页要登录？不登不让你看更多**\n\n2026 年 12 月，谷歌正小范围测试新的真人验证方式：用户翻过搜索结果前几页后，不再弹验证码，而是弹出「登录以继续」，要求登录谷歌账号才能看更多结果。\n\n提示语写明「登录验证你是真人并查看更多结果」。触发点只在翻页之后，前几页结果照常能看。此前谷歌遇到疑似机器人访问一直用验证码拦人，这次直接换成账号登录。测试目前仅限部分用户，Chrome 无痕模式下已有人实测撞上这一提示；若大面积铺开，SEO 排名监测工具和搜索结果抓取服务将首当其冲。\n\nSearch Engine Land | Search Engine Roundtable\n\n🌸 科技圈· 茶馆 · 投稿",
+          "channel": "@zaihuapd",
+          "time": "17:29",
+          "url": "https://t.me/zaihuapd/45837",
+          "links": [
+            {
+              "href": "https://t.me/zaihuapd/45837",
+              "label": "📱 **谷歌搜索翻页要登录？不登不让你看更多**"
+            },
+            {
+              "href": "https://searchengineland.com/google-search-testing-forcing-searchers-to-sign-in-to-get-more-search-results-484223",
+              "label": "Search Engine Land"
+            },
+            {
+              "href": "https://www.seroundtable.com/google-search-sign-in-verify-41808.html",
+              "label": "Search Engine Roundtable"
+            },
+            {
+              "href": "https://t.me/zaihuapd/45837",
+              "label": "查看原文"
+            }
+          ],
+          "id": "zaihuapd-45837",
+          "message_id": "45837",
+          "channel_name": "在花🎗️科技圈🎄",
+          "channel_url": "https://t.me/zaihuapd",
+          "reply_count": 50,
+          "replies_fetched": 50,
+          "replies_visible": 48,
+          "replies_filtered": 2,
+          "replies_path": "dashboard-data/lazy/tg-replies/2026-12-18/45837-e5750bc88020.json"
+        },
+        {
+          "title": "1950年，香港商人在出售盘尼西林时，大多掺了葡萄糖，可霍英东却不这样干，他不仅精心挑选，还冒险以很低的价格出售给大陆！",
+          "summary": "1950年朝鲜战争打起来之后，联合国跟着出台对华禁运规定，港英当局也要跟着执行。盘尼西林这种消炎药，一下子就成了紧俏货。前线伤员伤口发炎，缺了它，很多人就救不回来。\n那时候香港不少商人手里有盘尼西林。很多人会往里面掺葡萄糖。按当时的情况，掺葡萄糖不是直接做成假药，短期用药效还在，可保质期会大幅缩短，放不了多久就容易失效，大家这么干，主要是方便出货、多赚一点差价。\n说到底，做买卖的大多优先想着自己的收益，能省事就省事，换个角度看，在当时的市场风气里，这么操作算是不少人的常规做法，大陆这边也清楚这个现状。\n霍英东也在做物资转运的生意。他没有跟着这个路子走。他到处托关系，仔细查验货源，专门找没有掺葡萄糖的盘尼西林。拿到货之后，他定的价格压得很低，不趁紧缺抬高价。\n不难看出来，他不是单纯跟着市场行情走。这批药是要送到前线、送到内地应急的，保质期短的药，长途转运之后很可能失效，到了伤员手上派不上用场。他挑纯货、低价供货，等于主动放弃了更容易到手的高额利润。\n买好了药，下一关就是运输。当时海上查得紧，港英水警会巡逻盘查，查到禁运物资，货物直接被扣，人也会受处罚，海上还有同行竞争、暗算，航道不好走。霍英东安排船队，大多选在合适的时机出海，走鲤鱼门一带的海路。\n白天联络货源、清点货物，夜里开船送货。从1950到1953年，差不多天天都在跑，每天只睡三四个小时。盘尼西林之外，他还运黑铁皮、橡胶、纱布这些前线和内地急需的物资。\n换句讲，这笔生意从头到尾风险很高，收益又有限。别的商人怕惹麻烦、嫌利润薄，不愿意这么干。霍英东这边，船队一趟一趟持续往内地送合格药品和物资。\n要说结果，这批质量可靠的盘尼西林送到内地，给到医疗单位，及时用在了伤员救治上面，实实在在救了不少人。\n但是这件事，也给霍英东带来长期麻烦。他被港英当局列入重点关注名单，之后几十年里，生意上持续受到打压、限制。外面也一直有传言，说他当年是靠走财。\n到此为止，这件事并没有就此沉寂。上世纪八十年代初，廖承志公开为他说明情况，讲明当年他运送物资，是支援抗美援朝、打破封锁。\n2000年抗美援朝五十周年纪念活动，霍英东是唯一受邀参会、登上主席台的香港人士。后来他自己也说，当\n\n出海🚢 @xmg01\nAI第一生产力 @acgxmg\n优质壁纸图片 @likepicg",
+          "channel": "@inside1024",
+          "time": "17:53",
+          "url": "https://t.me/inside1024/93092",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93092",
+              "label": "1950年，香港商人在出售盘尼西林时，大多掺了葡萄糖，可霍英东却不这样干，他不仅精心挑选，还冒险以很低的价格出售给大陆！"
+            },
+            {
+              "href": "https://t.me/inside1024/93092",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93092-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93092-1-thumb.webp",
+              "width": 1280,
+              "height": 1920,
+              "size_bytes": 128140
+            }
+          ],
+          "id": "inside1024-93092",
+          "message_id": "93092",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "**中金报告：红果 11 月日活 2.24 亿，人均单日使用 173 分钟**",
+          "summary": "**中金报告：红果 11 月日活 2.24 亿，人均单日使用 173 分钟**\n\n中金公司发布《AI 应用参考（8）：AI 短剧》报告称，红果平台 11 月日活用户达 2.24 亿，人均单日使用时长 173 分钟，高于抖音、B站、微信和小红书。报告称，字节以 Seedance 和即梦提供制作工具、番茄承接 IP 供给，抖音和红果完成分发与变现，形成闭环。报告还称，10 月红果总榜前五均由 AI 短剧包揽，字节旗下 PineDrama 海外月活超 4500 万；微信生态内短剧时长约为红果的 10%。据 QuestMobile 报告，截至 2026 年 5 月，红果免费短剧月活 3.56 亿，同比增长 79.1%。\n\n新浪科技\n\n🌸 科技圈· 茶馆 · 投稿",
+          "channel": "@zaihuapd",
+          "time": "18:04",
+          "url": "https://t.me/zaihuapd/45838",
+          "links": [
+            {
+              "href": "https://t.me/zaihuapd/45838",
+              "label": "**中金报告：红果 11 月日活 2.24 亿，人均单日使用 173 分钟**"
+            },
+            {
+              "href": "https://weibo.com/1642634100/RwmRiDDh3",
+              "label": "新浪科技"
+            },
+            {
+              "href": "https://t.me/zaihuapd/45838",
+              "label": "查看原文"
+            }
+          ],
+          "id": "zaihuapd-45838",
+          "message_id": "45838",
+          "channel_name": "在花🎗️科技圈🎄",
+          "channel_url": "https://t.me/zaihuapd",
+          "reply_count": 67,
+          "replies_fetched": 67,
+          "replies_visible": 65,
+          "replies_filtered": 2,
+          "replies_path": "dashboard-data/lazy/tg-replies/2026-12-18/45838-af83fae3e6d2.json"
+        },
+        {
+          "title": "沉浸式翻译 v1.36.5 上线，翻译体验再升级",
+          "summary": "沉浸式翻译 v1.36.5 上线，翻译体验再升级\n自 v1.36.4版本起，网页翻译明显更跟手了：\n✅ 首屏更快出译文：点下翻译，优先把眼前这一屏的正文翻出来，不用干等；\n✅ 长网页滑动不卡顿：「立即翻译」模式下，屏幕外的段落翻译完就会直接显示，一路往下拉，译文已经在下面等你了。\nv1.36.5 顺手还修好了这些高频小问：\n🎬 Netflix 切集字幕丢失、YouTube 特效字幕重复拼接、 少年 Jump+ / MN4U / DLsite 等漫画站点图片识别、X（Twitter）转帖与引用帖正文漏译。\nChrome / Firefox 商店已上线 v1.36.5，升级后找篇长文章滑一滑试试手感！\n\n每日吃瓜【人间观察实录】 @doubannew\nPersonal Agent @openclaw1024\n优质「资源」收藏夹 @meiriyishu",
+          "channel": "@chunse1024",
+          "time": "18:12",
+          "url": "https://t.me/chunse1024/12502",
+          "links": [
+            {
+              "href": "https://t.me/chunse1024/12502",
+              "label": "沉浸式翻译 v1.36.5 上线，翻译体验再升级"
+            },
+            {
+              "href": "https://t.me/chunse1024/12502",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/chunse1024-12502-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/chunse1024-12502-1-thumb.webp",
+              "width": 900,
+              "height": 1200,
+              "size_bytes": 131588
+            }
+          ],
+          "id": "chunse1024-12502",
+          "message_id": "12502",
+          "channel_name": "优质信息收藏夹",
+          "channel_url": "https://t.me/chunse1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "西方向中国输入鸦片，估计掠夺了25亿两白银",
+          "summary": "西方向中国输入鸦片，估计掠夺了25亿两白银\n北洋政府宣布1917年4月1日起禁止鸦片贸易,意味着之前鸦片贸易都是合法的。\n从1773年东印度公司对华鸦片贸易到1917年，以英国为首的西方列强共向中国输入了大约526万箱鸦片，掠夺中国白银近25亿两。\n其中合法输入约为338万箱，价值白银约18亿两，非法输入约188万箱，价值白银约7亿两。\n鸦片战争前，中国全国赋税收入维持在4000万两左右。\n以此计算，外流白银大约相当于62年的全国赋税之和。白银外流使得中国国内市场的货币流通总量减少，商品和货币的流通速度减缓，加之劳动人民购买力下降，致使商业萧条，社会经济发展近于停滞。\n\n中年人生存报告 @dogdairy\nAI探索指南 @aigc1024\n沙雕日常图鉴 @moyu2023",
+          "channel": "@inside1024",
+          "time": "18:24",
+          "url": "https://t.me/inside1024/93096",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93096",
+              "label": "西方向中国输入鸦片，估计掠夺了25亿两白银"
+            },
+            {
+              "href": "https://t.me/inside1024/93096",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93096-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93096-1-thumb.webp",
+              "width": 1280,
+              "height": 1920,
+              "size_bytes": 276030
+            }
+          ],
+          "id": "inside1024-93096",
+          "message_id": "93096",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "这是啥手机拍的呀 真清晰",
+          "summary": "这是啥手机拍的呀 真清晰\n好看 爱看 比我搞副业强多了🤣",
+          "channel": "@text1024",
+          "time": "18:26",
+          "url": "https://t.me/text1024/27751",
+          "links": [
+            {
+              "href": "https://t.me/text1024/27751",
+              "label": "这是啥手机拍的呀 真清晰"
+            },
+            {
+              "href": "https://t.me/text1024/27751",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "video",
+              "publish_status": "poster_only",
+              "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/text1024-27751-1-poster.webp",
+              "fallback_url": "https://t.me/text1024/27751",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 24568525,
+              "has_audio": true
+            }
+          ],
+          "id": "text1024-27751",
+          "message_id": "27751",
+          "channel_name": "副业赚钱探索指南",
+          "channel_url": "https://t.me/text1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "一个冷知识吧，江苏体制内退休金比隔壁日本公务员平均退休金高很多，甚至比东京都的公务员退休金还高。至于体制外嘛，不说也罢",
+          "summary": "写真花絮系列 @xiezhenhuaxu\n优秀設計分享 @jiaohusheji\n出海🚢&自媒体运营秘籍 @yunying23",
+          "channel": "@inside1024",
+          "time": "18:34",
+          "url": "https://t.me/inside1024/93097",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93097",
+              "label": "一个冷知识吧，江苏体制内退休金比隔壁日本公务员平均退休金高很多，甚至比东京都的公务员退休金还高。至于体制外嘛，不说也罢"
+            },
+            {
+              "href": "https://t.me/inside1024/93097",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93097-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93097-1-thumb.webp",
+              "width": 1280,
+              "height": 1920,
+              "size_bytes": 295992
+            }
+          ],
+          "id": "inside1024-93097",
+          "message_id": "93097",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "有个调侃，说王虹可能是最后一届“菲尔兹奖”获得者，因为很快没有选可以做了。",
+          "summary": "有个调侃，说王虹可能是最后一届“菲尔兹奖”获得者，因为很快没有选可以做了。\n她今年刚获得了菲尔兹奖，而且她是证明了挂谷猜想在三维层面成立，没想到今年十月，openAI就证明了全维度的挂谷猜想。你们能感受到有多险不。\n这也是为啥最近很多数学家和物理学家，赶紧把手头的没做完的学术成果都发出来了，最起码先把眼前的成果保住。\nAI对那些功成名就的人其实影响不大，比如已经干到教授了，那也还行。最可怕的就是那群博士，还有高校里卡在“非升即走”上的那群人，比如助理教授，极度危险，弄不好几年的研究进展就被AI给清了。\n很多人以为这帮人可以随便去私企找个工作，想多了，现在私企一样难，而且他们的年龄也早就过了那个阶段了。现在好企业普遍都不社招了。\n\n外汇新闻 @xmggame\n独立开发 @world2048\n自媒体矩阵 @xmgtxt",
+          "channel": "@aigc1024",
+          "time": "19:58",
+          "url": "https://t.me/aigc1024/28268",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28268",
+              "label": "有个调侃，说王虹可能是最后一届“菲尔兹奖”获得者，因为很快没有选可以做了。"
+            },
+            {
+              "href": "https://t.me/aigc1024/28268",
+              "label": "查看原文"
+            }
+          ],
+          "id": "aigc1024-28268",
+          "message_id": "28268",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "马英九会成为第二个李登辉吗？",
+          "summary": "马英九会成为第二个李登辉吗？\n开什么玩笑？马英九要有李登辉一半厉害，国民党都不至于混成这副德行。\n第一，人家知道审时度势，变换术。讲国语时高喊“国家统一”；讲英语时讲“民之所欲，长在我心”；讲闽南时句句不离台湾意识。\n人家是变色龙不假，但官字两张口。想拿绩效（选票）就得不怕变脸。要知道李登辉刚上台时天天高喊“国家统一”，1994年前的两岸关系是很融洽的。\n第二，人家会拓展新客户。“民主”和“爱台湾”是民进党的两大利器。在李的操盘下，这两样法宝反而被执政的国民党抢走了。\n第三，人家会斗争。假设08年上台的是李登辉，根本不会有后来的“马王政争”。\n李会把所有和马不和的大佬，宋楚瑜、胡志强、王金平，全提拔为阁揆。尤其是王院长，肯定会被李登辉调离立法院，空降去无根无基的行政院当领导。等来了金融海啸八八风灾这样的天灾人祸，刚好让他背锅下台。然后再安插自己人进入要职。当年李焕、郝伯村、林洋港就是这样被李架空的。\n可马英九是什么人？亲者痛，仇者快。\n两次油电双涨，把中产得罪光；取消慰问金，把军公教得罪光；开征证券所得税，把股民得罪光；只经不政，不统不独不武，把统派得罪光；吸纳绿营入阁，把亲民党用完就丢，把蓝营得罪光。\n李被赶出国民党，党内还有一批亲李人马追随他成立台联党。阿扁被关七年，下台前把民进党带到坑里去，党外却始终有扁系大将施压蔡英文给他特赦。蔡下台后神隐党代会，几乎不再过问世事，英系在民进党内依然是连赖桑都不敢忽视的一股力量。\n可马卸任后，无论是亲朋故旧还是昔日下属，几乎没人和马在一块。马的幕僚，哪怕是罗智强和徐巧芯混了十多年还没出头。根本没人愿意和这个刻薄寡恩的人沾边。\n没有人情的政治是短命的。这样的上司，不值得追随。\n\nGitHub开源项目 @github1024\n打破信息茧房 @xxjf1024\n潜规则信息差 @mxg02",
+          "channel": "@inside1024",
+          "time": "19:58",
+          "url": "https://t.me/inside1024/93098",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93098",
+              "label": "马英九会成为第二个李登辉吗？"
+            },
+            {
+              "href": "https://t.me/inside1024/93098",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93098-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93098-1-thumb.webp",
+              "width": 1280,
+              "height": 1920,
+              "size_bytes": 98736
+            }
+          ],
+          "id": "inside1024-93098",
+          "message_id": "93098",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "这个必须点赞，都学一学，这才是AI 时代的好公司啊。",
+          "channel": "@aigc1024",
+          "time": "20:16",
+          "url": "https://t.me/aigc1024/28270",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28270",
+              "label": "这个必须点赞，都学一学，这才是AI 时代的好公司啊。"
+            },
+            {
+              "href": "https://t.me/aigc1024/28270",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28270-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28270-1-thumb.webp",
+              "width": 1242,
+              "height": 961,
+              "size_bytes": 112838
+            }
+          ],
+          "id": "aigc1024-28270",
+          "message_id": "28270",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "summary": "这个必须点赞，都学一学，这才是AI 时代的好公司啊。",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "**IDC 报告称阿里以 47.6% 营收份额居中国 AI 编程市场第一，超第二至第五名总和**",
+          "summary": "**IDC 报告称阿里以 47.6% 营收份额居中国 AI 编程市场第一，超第二至第五名总和**\n\nIDC 7 月 16 日发布的报告称，阿里巴巴以 47.6%的营收份额位居 2025 年中国 AI 编程市场第一，超过第二至第五名的总和。智谱 CodeGeeX、商汤科技 Raccoon、腾讯 CodeBuddy 和百度 Comate 分列二至五位，份额为 11.5%、10.5%、6.9%和 6.0%。\n\n报告称，2025 年该市场规模为 3.99 亿元人民币，预计 2026 年底增至 11.73 亿元。\n\n搜狐网\n\n🌸 科技圈· 茶馆 · 投稿",
+          "channel": "@zaihuapd",
+          "time": "20:16",
+          "url": "https://t.me/zaihuapd/45840",
+          "links": [
+            {
+              "href": "https://t.me/zaihuapd/45840",
+              "label": "**IDC 报告称阿里以 47.6% 营收份额居中国 AI 编程市场第一，超第二至第五名总和**"
+            },
+            {
+              "href": "https://m.sohu.com/a/1050974756_115831/?pvid=000115_3w_a",
+              "label": "搜狐网"
+            },
+            {
+              "href": "https://t.me/zaihuapd/45840",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45840-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/zaihuapd-45840-1-thumb.webp",
+              "width": 600,
+              "height": 383,
+              "size_bytes": 7546
+            }
+          ],
+          "id": "zaihuapd-45840",
+          "message_id": "45840",
+          "channel_name": "在花🎗️科技圈🎄",
+          "channel_url": "https://t.me/zaihuapd",
+          "reply_count": 32,
+          "replies_fetched": 32,
+          "replies_visible": 29,
+          "replies_filtered": 3,
+          "replies_path": "dashboard-data/lazy/tg-replies/2026-12-18/45840-5de8785a68fe.json"
+        },
+        {
+          "title": "其实大环境越差，越要反其道而行之",
+          "summary": "其实大环境越差，越要反其道而行之\n前天跟一朋友唠嗑，他跟我说：''现在国内八成的生意，都是把国外玩剩下的那一套照搬过来。”\n就拿他自己来说吧，去年他把国外那种宠物搞笑视频整合收集起来，重新剪辑配乐bgm，再配上中文解说，发在国内短视频平台。等粉丝多了，就挂宠物用品的小黄车，就双十一那天，纯利潤赚了小20。\n他说，现在想搞钱没那么难，而且赚钱的逻辑早就变了。\n简单列举几个，比如说：\n1、花200元在国外创意写作网站买一堆故事大纲，用翻译软件翻译成中文后，再结合国内热门题材，再丢给ai润色写成小说，在国内小说平台连载。\n等积累到一定人气，就开启付费阅读，几个月下来赚了小几十w。\n我看到小红书上，有人搬国外手工制作黏土小摆件教程，下zai去水印，再翻译成中文，放在小红书上卖，一份99块，已售出2580单。\n2、有人发现国外一个小众时尚品牌的复古眼镜很有特色，就联系品牌方代理，拿到小红书上卖，国外进价一副50块，在小红书卖到200块，利潤很可观。\n还有人在国外二手市场，花100块淘到一些有年代感的黑胶唱片，在国内的复古音乐爱好者圈子里售卖，一张卖300快，很多人加价抢着要。\n3、还有位老师去国外教育网站，花300块卖一套科学实验课程资料，翻译成中文后，结合国内教材进行优化，再做成线上课程，在教育平台上卖，一门课卖199，吸引了很多家长学生报名。\n这世界上，其实95%的财富都藏在信息差里。而你还在那抱怨大环境不好，人家早就靠信息差赚的盆满钵满，中国有13亿人口，就有10亿人没坐过飞机，信息差更是大到无法想象。\n赚 钱就是找需求供给，然后撮合，再找差价从中套利。\n2025是一人公司时代，期待与你一起进化。",
+          "channel": "@inside1024",
+          "time": "20:16",
+          "url": "https://t.me/inside1024/93100",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93100",
+              "label": "其实大环境越差，越要反其道而行之"
+            },
+            {
+              "href": "https://t.me/inside1024/93100",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93100-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93100-1-thumb.webp",
+              "width": 982,
+              "height": 1280,
+              "size_bytes": 286712
+            }
+          ],
+          "id": "inside1024-93100",
+          "message_id": "93100",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "我的天呐，唐国强老师刚刚发的视频，把极少露面的十三爷找来了，这波冷面王和侠王的世纪同框太有情怀了。",
+          "summary": "我的天呐，唐国强老师刚刚发的视频，把极少露面的十三爷找来了，这波冷面王和侠王的世纪同框太有情怀了。\n看王辉老师的坐姿，还有说时那种不卑不亢又透着亲近的状态，还真和影视剧中的十三爷很像啊，骨子里透着一股重情重义的侠气。\n20 多年过去了，岁月染白了鬓角，但两个人往那儿一坐，一个依然沉稳笃定，一个还是坦荡洒脱，这就是最好的选角。\n\nGitHub开源项目 @github1024\n打破信息茧房 @xxjf1024\n潜规则信息差 @mxg02",
+          "channel": "@text1024",
+          "time": "21:26",
+          "url": "https://t.me/text1024/27753",
+          "links": [
+            {
+              "href": "https://t.me/text1024/27753",
+              "label": "我的天呐，唐国强老师刚刚发的视频，把极少露面的十三爷找来了，这波冷面王和侠王的世纪同框太有情怀了。"
+            },
+            {
+              "href": "https://t.me/text1024/27753",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/text1024-27753-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/text1024-27753-1-thumb.webp",
+              "width": 681,
+              "height": 1200,
+              "size_bytes": 75172
+            }
+          ],
+          "id": "text1024-27753",
+          "message_id": "27753",
+          "channel_name": "副业赚钱探索指南",
+          "channel_url": "https://t.me/text1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "Paul Graham 认为，一个人若想取得真正大的成就，首先要找到一个同时满足三个条件的领域：",
+          "summary": "Paul Graham 认为，一个人若想取得真正大的成就，首先要找到一个同时满足三个条件的领域：\n你在这个领域具备某种天然禀赋；\n你对这个领域有发自内心的强烈兴趣；\n这个领域本身拥有足够大的成就空间。\n找到之后，持续深入研究，直到抵达该领域的知识前沿。在那里，去发现那些被多数人忽略的空白地带，并沿着其中最有潜力的方向继续探索。\n\n出海🚢 @xmg01\nAI第一生产力 @acgxmg\n优质壁纸图片 @likepicg",
+          "channel": "@chunse1024",
+          "time": "21:32",
+          "url": "https://t.me/chunse1024/12504",
+          "links": [
+            {
+              "href": "https://t.me/chunse1024/12504",
+              "label": "Paul Graham 认为，一个人若想取得真正大的成就，首先要找到一个同时满足三个条件的领域："
+            },
+            {
+              "href": "https://t.me/chunse1024/12504",
+              "label": "查看原文"
+            }
+          ],
+          "id": "chunse1024-12504",
+          "message_id": "12504",
+          "channel_name": "优质信息收藏夹",
+          "channel_url": "https://t.me/chunse1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "AI 短剧制作也有开源平替了！连分镜、配音、对口型、剪辑都能交给 AI！",
+          "summary": "AI 短剧制作也有开源平替了！连分镜、配音、对口型、剪辑都能交给 AI！\nGitHub 上发现一个项目 OpenTV，号称开源版 Higgsfield + LibTV，内置 210 多套短剧、动态漫、AI 广告工作流，支持一键套用修改。\n可以直接接入 Claude Code、Codex、DeepSeek 等 AI Agent，从剧本拆解、角色设计、分镜生成，到视频制作、配音和最终导出，整套流程都能在一个工作台完成。\n支持本地部署、适合做 AI 短剧、动态漫和短视频内容的创作者。\nhttps://github.com/nexu-io/opentv\n\n📢 每日 GitHub 开源项目：@github1024",
+          "channel": "@aigc1024",
+          "time": "21:58",
+          "url": "https://t.me/aigc1024/28278",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28278",
+              "label": "AI 短剧制作也有开源平替了！连分镜、配音、对口型、剪辑都能交给 AI！"
+            },
+            {
+              "href": "https://t.me/aigc1024/28278",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28278-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28278-1-thumb.webp",
+              "width": 554,
+              "height": 1200,
+              "size_bytes": 65230
+            }
+          ],
+          "id": "aigc1024-28278",
+          "message_id": "28278",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "告诉大家一个扎心的真相，打工20年认识的那些同事，没有一点用；读书15年，认识的同学，也没有一点用；闯荡社会40年，认识的那些朋友更没用。",
+          "summary": "告诉大家一个扎心的真相，打工20年认识的那些同事，没有一点用；读书15年，认识的同学，也没有一点用；闯荡社会40年，认识的那些朋友更没用。\n纵观你的整个人生，遇到的绝大多数人都毫无意义，哪怕是你的亲戚，家人，父母，也没什么用，尤其是经济基础为0的家庭。\n99%的关系最终都会走向破裂，所谓的同事关系，同学关系，朋友关系，本质上都是一次性的，人走茶凉是大部分人关系的最终结局。\n你遇到的所有困难与问，没有人会帮你解决，他们最多只会批评，打压，挖苦你。人生最终还是要靠自己兜底，你也不需要所谓的朋友，他们有时只是一种干扰与负担。\n人终究要靠自己，靠自己强大起来，每个人只需要把最宝贵的时间用来赚钱，赚钱能力是你人生唯一的底气，其他的社交关系只会消耗你的精力，时间，生命。\n\n写真花絮系列 @xiezhenhuaxu\n优秀設計分享 @jiaohusheji\n出海🚢&自媒体运营秘籍 @yunying23",
+          "channel": "@text1024",
+          "time": "22:04",
+          "url": "https://t.me/text1024/27755",
+          "links": [
+            {
+              "href": "https://t.me/text1024/27755",
+              "label": "告诉大家一个扎心的真相，打工20年认识的那些同事，没有一点用；读书15年，认识的同学，也没有一点用；闯荡社会40年，认识的那些朋友更没用。"
+            },
+            {
+              "href": "https://t.me/text1024/27755",
+              "label": "查看原文"
+            }
+          ],
+          "id": "text1024-27755",
+          "message_id": "27755",
+          "channel_name": "副业赚钱探索指南",
+          "channel_url": "https://t.me/text1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "看下图，真的被感动了！武汉这轮暴雪，16厘米厚的积雪压弯了树枝、封住了路，却没压住一个老人心里那点创作的火苗。",
+          "summary": "看下图，真的被感动了！武汉这轮暴雪，16厘米厚的积雪压弯了树枝、封住了路，却没压住一个老人心里那点创作的火苗。\n​网友说这幅雪塑是一位年近七旬的老人蹲在广场雪地里，一捧一捧捧出来的“青年伟人”。\n​那尊雪像做得惟妙惟肖。飘逸的长发、深邃的眉眼、微微侧向阳光的脸——和长沙橘子洲头那座一模一样。要知道橘子洲那座雕像，是用8000多块永定红花岗岩垒起来的，高32米、重2000吨，从立项到落成花了两年多；而广场上这一座，没模具、没电钻，就一双手，半天工夫。\n​石头是硬的、能站一百年，雪是软的、太阳一出就化，可这位民间雕塑家偏偏要把心里最硬的那份念想，用最软的雪捧出来。青年毛泽东32岁在橘子洲头写下“问苍茫大地，谁主沉浮”，老人这一捧雪，捧的是一个普通人对“风华正茂”四个字的敬意。\n​不知道这座公园的具体地址，要不然现在肯定有无数打卡者慕名而来，南方能下出“65年同期最大”的雪本就不易，老人亲手刻画的这一蹲伟人雪像等于给武汉的冰雪季免费打了个代言。要是属地能顺势搭个展台、留个打卡点，把这抹“雪地里的敬意”接成一条冬日游览线，这波泼天流量就真接住了。\n​化得掉的是雪，化不掉的是碑。真正立得住的城市名片，从来不是砸多少钱堆出来的，而是有人愿意在寒风里弯下腰。一座雪雕会化，可一个城市被人惦记的温度，化了还能再堆一座。\n\n互联网从业者充电站 @https1024\n你不知道的冷知识 @knowledge1024\n中年人生存报告 @dogdairy",
+          "channel": "@inside1024",
+          "time": "22:14",
+          "url": "https://t.me/inside1024/93105",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93105",
+              "label": "看下图，真的被感动了！武汉这轮暴雪，16厘米厚的积雪压弯了树枝、封住了路，却没压住一个老人心里那点创作的火苗。"
+            },
+            {
+              "href": "https://t.me/inside1024/93105",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93105-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93105-1-thumb.webp",
+              "width": 1057,
+              "height": 1200,
+              "size_bytes": 55446
+            }
+          ],
+          "id": "inside1024-93105",
+          "message_id": "93105",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "时间线上，经常刷到某些youtuber对平台的鄙夷小作文。",
+          "summary": "时间线上，经常刷到某些youtuber对平台的鄙夷小作文。\n并对中区友友的素质提出了质疑。\n但很明显，他们又无法回避的引流功能。\n只能捏着鼻子上推。\n这不禁我想起了莫泊桑《俊友》里的一位大人物。\n杜洛瓦的上流情妇，马莱尔夫人。\n她吃平价菜肴时的一句名言：我这个人，是下等人的胃口。\n\n中年人生存报告 @dogdairy\nAI探索指南 @aigc1024\n沙雕日常图鉴 @moyu2023",
+          "channel": "@yunying23",
+          "time": "22:16",
+          "url": "https://t.me/yunying23/13248",
+          "links": [
+            {
+              "href": "https://t.me/yunying23/13248",
+              "label": "时间线上，经常刷到某些youtuber对平台的鄙夷小作文。"
+            },
+            {
+              "href": "https://t.me/yunying23/13248",
+              "label": "查看原文"
+            }
+          ],
+          "id": "yunying23-13248",
+          "message_id": "13248",
+          "channel_name": "出海🚢&自媒体运营秘籍",
+          "channel_url": "https://t.me/yunying23",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "《看透人性逆袭成神》",
+          "summary": "《看透人性逆袭成神》\n深度解析社会生存法则与人性真相，让你在复杂的人性博弈中看透真相，少走弯路，实现从普通人到强者的蜕变。\n链接：https://pan.quark.cn/s/3893ce285ab7\n\n每日吃瓜【人间观察实录】 @doubannew\nPersonal Agent @openclaw1024\n优质「资源」收藏夹 @meiriyishu",
+          "channel": "@aigc1024",
+          "time": "22:55",
+          "url": "https://t.me/aigc1024/28280",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28280",
+              "label": "《看透人性逆袭成神》"
+            },
+            {
+              "href": "https://t.me/aigc1024/28280",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28280-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28280-1-thumb.webp",
+              "width": 889,
+              "height": 835,
+              "size_bytes": 75380
+            }
+          ],
+          "id": "aigc1024-28280",
+          "message_id": "28280",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "《看透人性逆袭成神》",
+          "summary": "《看透人性逆袭成神》\n深度解析社会生存法则与人性真相，让你在复杂的人性博弈中看透真相，少走弯路，实现从普通人到强者的蜕变。\n链接：https://pan.quark.cn/s/3893ce285ab7\n\n每日吃瓜【人间观察实录】 @doubannew\nPersonal Agent @openclaw1024\n优质「资源」收藏夹 @meiriyishu",
+          "channel": "@inside1024",
+          "time": "22:55",
+          "url": "https://t.me/inside1024/93109",
+          "links": [
+            {
+              "href": "https://t.me/inside1024/93109",
+              "label": "《看透人性逆袭成神》"
+            },
+            {
+              "href": "https://t.me/inside1024/93109",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93109-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/inside1024-93109-1-thumb.webp",
+              "width": 889,
+              "height": 835,
+              "size_bytes": 75828
+            }
+          ],
+          "id": "inside1024-93109",
+          "message_id": "93109",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "GitHub 上一个刚突破 1.8K Stars 的开源项目，直接让 AI 接管你的电脑！",
+          "summary": "GitHub 上一个刚突破 1.8K Stars 的开源项目，直接让 AI 接管你的电脑！\n项目叫 DeskDive，用 Rust 开发，只有约 17MB，却能让 AI 看懂屏幕、操作鼠标键盘，自动点击网页、填写表单，甚至帮你排查界面问。\n支持 DeepSeek、Gemini、Ollama 等模型，还能通过 MCP 接入 Claude Code、Codex、Cursor，让编程助手直接操作真实桌面。\n官方测试截图耗时低于 6ms，支持完全本地离线运行，兼容 Windows、macOS、Linux。\n相当于给电脑装了一个可以自己动手的 AI 助手！\nhttps://github.com/lymvista/DeskDive",
+          "channel": "@openclaw1024",
+          "time": "23:29",
+          "url": "https://t.me/openclaw1024/1665",
+          "links": [
+            {
+              "href": "https://t.me/openclaw1024/1665",
+              "label": "GitHub 上一个刚突破 1.8K Stars 的开源项目，直接让 AI 接管你的电脑！"
+            },
+            {
+              "href": "https://t.me/openclaw1024/1665",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/openclaw1024-1665-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/openclaw1024-1665-1-thumb.webp",
+              "width": 1200,
+              "height": 1106,
+              "size_bytes": 68882
+            }
+          ],
+          "id": "openclaw1024-1665",
+          "message_id": "1665",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        },
+        {
+          "title": "众所周知，明年AI带来的冲击感将是今年十倍。",
+          "summary": "众所周知，明年AI带来的冲击感将是今年十倍。\n那问来了，你的收入怎么样能翻十倍？",
+          "channel": "@aigc1024",
+          "time": "23:36",
+          "url": "https://t.me/aigc1024/28286",
+          "links": [
+            {
+              "href": "https://t.me/aigc1024/28286",
+              "label": "众所周知，明年AI带来的冲击感将是今年十倍。"
+            },
+            {
+              "href": "https://t.me/aigc1024/28286",
+              "label": "查看原文"
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "publish_status": "published",
+              "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28286-1.webp",
+              "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-18/aigc1024-28286-1-thumb.webp",
+              "width": 1128,
+              "height": 1394,
+              "size_bytes": 102778
+            }
+          ],
+          "id": "aigc1024-28286",
+          "message_id": "28286",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies_visible": 0,
+          "replies_filtered": 0
+        }
+      ]
+    }
+  ],
+  "has_json": true,
+  "json_url": "2026-12-18-tg-digest.json",
+  "source_media_summary": {
+    "image_count": 43,
+    "video_count": 7,
+    "published_video_count": 4,
+    "poster_only_video_count": 3,
+    "failed_count": 0
+  },
+  "media_summary": {
+    "image_count": 43,
+    "video_count": 7,
+    "published_video_count": 4,
+    "poster_only_video_count": 3,
+    "failed_count": 0
+  }
+}
