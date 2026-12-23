@@ -1,0 +1,66 @@
+{
+  "conversation_id": "2132112148411117837",
+  "anchor_post_id": "2132112148411117837",
+  "summary_zh": "前文主要介绍 GitHub 开源的 ecommerce-video-skills，可用商品图自动生成带货短视频。收录帖把话题落到工具功能和使用体验，强调钩子、分镜、配音字幕及多平台导出。后续有人追问是否适配抖音、小红书竖屏比例。上下文显示信息较具体，情绪偏兴趣和试用，具备电商创作者圈传播价值。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2132112148411117837",
+      "url": "https://x.com/xiaosangawa/status/2132112148411117837",
+      "created_at": "2026-12-13T13:55:23Z",
+      "text": "手机随手拍几张商品图，就能剪出一条带配音、字幕和 BGM 的带货短视频？GitHub 上这套开源 Skill，把写脚本到出片的活都交给 AI 🤯\n\nGitHub 上 186 星的 ecommerce-video-skills，是 GitHub 开源的一套电商短视频技能，一共 13 个，给 Claude Code、Codex、Cursor 这类能在电脑上干活的 AI 用。从写前 3 秒钩子、排卖点分镜，到配音、加字幕、剪成片、按平台导出，每一步都能单独拿来用 ⚡\n\n以前给商品做带货视频是这样的：\n\n开头 3 秒写不出抓人的钩子 → 对着商品图不知道怎么分镜 → 配音、字幕、剪辑、配乐一个个软件倒腾 → 发抖音、小红书、视频号还得各导一版 😵\n\n装上 ecommerce-video-skills 之后是这样的：\n\n把商品图丢给 AI → 它写好几版前 3 秒开场，挑好的排成分镜 → 本地自动配音、加字幕花字、配 BGM，剪成 9:16 成片 → 再按抖音、小红书、视频号等平台各导一份 ✅\n\n最香的 3 个点 🔥\n\n1️⃣ 真能剪出成片：不是只给一堆提示词，本地用 ffmpeg 把配音、转场、字幕花字、BGM 合成一条 MP4，同时导出 SRT 字幕，不用开剪辑软件，也不用 API Key\n\n2️⃣ 开头专门练钩子：同一个商品一次写 6 到 10 个不同路子的前 3 秒开场，每条都带台词、画面和花字，方便挑着测；还会顺手查一遍广告法里的绝对化用语\n\n3️⃣ 一条片子多处用：能导出抖音、TikTok Shop、视频号、小红书、淘宝主图视频、Amazon 的规格，字幕会避开底部商品卡和右侧按钮；同一份分镜还能换成英文或其他语言配音，直播录像也能切成竖屏高光\n\n仓库直达 👇\nhttps://t.co/3RbjVKiC69\n\n自己开店、做带货，或者帮商家剪视频的兄弟可以装上试试，先拿一张商品图，让它出一条 15 秒的看看效果 🔥",
+      "original_text": "手机随手拍几张商品图，就能剪出一条带配音、字幕和 BGM 的带货短视频？GitHub 上这套开源 Skill，把写脚本到出片的活都交给 AI 🤯\n\nGitHub 上 186 星的 ecommerce-video-skills，是 GitHub 开源的一套电商短视频技能，一共 13 个，给 Claude Code、Codex、Cursor 这类能在电脑上干活的 AI 用。从写前 3 秒钩子、排卖点分镜，到配音、加字幕、剪成片、按平台导出，每一步都能单独拿来用 ⚡\n\n以前给商品做带货视频是这样的：\n\n开头 3 秒写不出抓人的钩子 → 对着商品图不知道怎么分镜 → 配音、字幕、剪辑、配乐一个个软件倒腾 → 发抖音、小红书、视频号还得各导一版 😵\n\n装上 ecommerce-video-skills 之后是这样的：\n\n把商品图丢给 AI → 它写好几版前 3 秒开场，挑好的排成分镜 → 本地自动配音、加字幕花字、配 BGM，剪成 9:16 成片 → 再按抖音、小红书、视频号等平台各导一份 ✅\n\n最香的 3 个点 🔥\n\n1️⃣ 真能剪出成片：不是只给一堆提示词，本地用 ffmpeg 把配音、转场、字幕花字、BGM 合成一条 MP4，同时导出 SRT 字幕，不用开剪辑软件，也不用 API Key\n\n2️⃣ 开头专门练钩子：同一个商品一次写 6 到 10 个不同路子的前 3 秒开场，每条都带台词、画面和花字，方便挑着测；还会顺手查一遍广告法里的绝对化用语\n\n3️⃣ 一条片子多处用：能导出抖音、TikTok Shop、视频号、小红书、淘宝主图视频、Amazon 的规格，字幕会避开底部商品卡和右侧按钮；同一份分镜还能换成英文或其他语言配音，直播录像也能切成竖屏高光\n\n仓库直达 👇\nhttps://t.co/3RbjVKiC69\n\n自己开店、做带货，或者帮商家剪视频的兄弟可以装上试试，先拿一张商品图，让它出一条 15 秒的看看效果 🔥",
+      "translation_zh": "手机随手拍几张商品图，就能剪出一条带配音、字幕和 BGM 的带货短视频？GitHub 上这套开源 Skill，把写脚本到出片的活都交给 AI 🤯\n\nGitHub 上 186 星的 ecommerce-video-skills，是 GitHub 开源的一套电商短视频技能，一共 13 个，给 Claude Code、Codex、Cursor 这类能在电脑上干活的 AI 用。从写前 3 秒钩子、排卖点分镜，到配音、加字幕、剪成片、按平台导出，每一步都能单独拿来用 ⚡\n\n以前给商品做带货视频是这样的：\n\n开头 3 秒写不出抓人的钩子 → 对着商品图不知道怎么分镜 → 配音、字幕、剪辑、配乐一个个软件倒腾 → 发抖音、小红书、视频号还得各导一版 😵\n\n装上 ecommerce-video-skills 之后是这样的：\n\n把商品图丢给 AI → 它写好几版前 3 秒开场，挑好的排成分镜 → 本地自动配音、加字幕花字、配 BGM，剪成 9:16 成片 → 再按抖音、小红书、视频号等平台各导一份 ✅\n\n最香的 3 个点 🔥\n\n1️⃣ 真能剪出成片：不是只给一堆提示词，本地用 ffmpeg 把配音、转场、字幕花字、BGM 合成一条 MP4，同时导出 SRT 字幕，不用开剪辑软件，也不用 API Key\n\n2️⃣ 开头专门练钩子：同一个商品一次写 6 到 10 个不同路子的前 3 秒开场，每条都带台词、画面和花字，方便挑着测；还会顺手查一遍广告法里的绝对化用语\n\n3️⃣ 一条片子多处用：能导出抖音、TikTok Shop、视频号、小红书、淘宝主图视频、Amazon 的规格，字幕会避开底部商品卡和右侧按钮；同一份分镜还能换成英文或其他语言配音，直播录像也能切成竖屏高光\n\n仓库直达 👇\nhttps://t.co/3RbjVKiC69\n\n自己开店、做带货，或者帮商家剪视频的兄弟可以装上试试，先拿一张商品图，让它出一条 15 秒的看看效果 🔥",
+      "translation_status": "source_chinese",
+      "author_name": "鱿鱼人偶🦑",
+      "author_handle": "xiaosangawa",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2107353019411218432/dm8CRVvK_normal.jpg",
+      "author_followers": 6620,
+      "author_following": 5593,
+      "author_bio": "分享AI等自己觉得好用的东西🦑\n\n感谢大家的喜欢，随缘更新owo\n\n抖音40万粉小博主（不同名\n\nAI分享|鱿鱼教主🦑|鱿鱼星人🦑|",
+      "author_location": "距离你0.01km丨合作联系我→",
+      "author_joined_at": "2026-05-07T09:13:21Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/xianyu110/ecommerce-video-skills"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 369
+      }
+    },
+    {
+      "post_id": "2132114887413322143",
+      "url": "https://x.com/Qian888jin/status/2132114887413322143",
+      "created_at": "2026-12-13T14:06:16Z",
+      "text": "@xiaosangawa 这玩意儿能自动适配抖音和小红书的竖屏比例吗",
+      "original_text": "@xiaosangawa 这玩意儿能自动适配抖音和小红书的竖屏比例吗",
+      "translation_zh": "@xiaosangawa 这玩意儿能自动适配抖音和小红书的竖屏比例吗",
+      "translation_status": "source_chinese",
+      "author_name": "拳手",
+      "author_handle": "Qian888jin",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2131434572948672512/rYuRY2ck_normal.jpg",
+      "author_followers": 10533,
+      "author_following": 10474,
+      "author_bio": "X算法研究员\n精通AI解放双手，降本增效。\n关爱新人，团结大佬\n闲暇时间锻炼，努力打造碳基生命的铜墙铁壁，做你最有安全感的兄弟。",
+      "author_location": null,
+      "author_joined_at": "2024-02-04T09:20:48Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 21
+      }
+    }
+  ]
+}

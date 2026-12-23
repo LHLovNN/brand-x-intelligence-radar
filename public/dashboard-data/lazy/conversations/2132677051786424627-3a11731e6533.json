@@ -1,0 +1,109 @@
+{
+  "conversation_id": "2132677051786424627",
+  "anchor_post_id": "2132677051786424627",
+  "summary_zh": "前文围绕小红书发帖限流与敏感词排查。收录帖把话题转向开源工具 xhs-check，实测两篇稿件，强调可识别站外交易引导、放行模型名，并给出安装方式与局限。后续作者补配图，另有用户认可并追问误杀率。上下文显示体验偏正面，但作者也声明规则非平台铁律，有助于判断为个人实测型推荐。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2132677051786424627",
+      "url": "https://x.com/EarlChen001/status/2132677051786424627",
+      "created_at": "2026-12-15T03:20:07Z",
+      "text": "小红书发出去没流量，十有八九不是内容不行，是踩了限流词你自己不知道 😵\n\n刷到这个开源 Skill「xhs-check」，59 颗星，昨天刚开源，专给 AI 博主发小红书前做检查。我刚真装真测完，拿两条稿子跑给你看👇\n\n以前：发之前全靠猜，这个词敏感删掉、那个平台名打码，改到最后稿子面目全非，流量还是没有。\n现在：发之前让它过一遍，哪句有风险、怎么改最小，它直接标出来 ✅\n\n📌 一、它最聪明的一点：不乱删\n真正的风险是「行动+对象+去向」——引导人加微信、扫码付款、去站外订阅。Claude、GPT 这种模型名、GitHub 地址，它默认放行。作者自己多期高播视频标题口播直接用模型全名，没事。\n\n🧪 二、我实测的两条稿子\n1️⃣ 踩雷稿：「Claude 教程整理好了，加微信领取完整版，扫码付款 9 块 9」\n结果：BLOCK 硬拦截。揪出的不是 Claude，是「加微信领取+扫码付款」这个站外交易引导，还给了改法：剪掉引导段，结尾只留感谢、点赞收藏关注。\n2️⃣ 干净稿：「Claude 新手先装这 3 个技能」\n结果：PASS 直接过。模型名、技能名都没误杀。\n\n🪜 三、怎么装（小白照抄）\n1️⃣ 一句话：npx skills add oil-oil/xhs-check\n2️⃣ 装完跟你的 AI 说「帮我检查这条发小红书前要改哪些地方」\n3️⃣ 本地运行，不用密钥，稿子不用上传给谁\n\n🚨 四、坑说清\n1️⃣ 刚开源一天，经验类规则置信度最高只给 50%，不是平台铁律，脚本命中不等于一定限流\n2️⃣ 画面 OCR 内置的只有 macOS 能用，Windows 上查标题、简介、字幕没问题，封面文字要自己看\n3️⃣ 它不光查小红书，抖音、视频号、B站、YouTube、X 都能查，发后还能登记数据校准规则\n\n🎯 结论\n做小红书的 AI 博主，发之前过一遍，少踩一次限流就值回票价。我自己的小红书稿子以后都先过它。\n你们小红书被限流过吗？最后查出来是哪个词？\n\nGitHub 仓库：https://t.co/GwadPGnexm",
+      "original_text": "小红书发出去没流量，十有八九不是内容不行，是踩了限流词你自己不知道 😵\n\n刷到这个开源 Skill「xhs-check」，59 颗星，昨天刚开源，专给 AI 博主发小红书前做检查。我刚真装真测完，拿两条稿子跑给你看👇\n\n以前：发之前全靠猜，这个词敏感删掉、那个平台名打码，改到最后稿子面目全非，流量还是没有。\n现在：发之前让它过一遍，哪句有风险、怎么改最小，它直接标出来 ✅\n\n📌 一、它最聪明的一点：不乱删\n真正的风险是「行动+对象+去向」——引导人加微信、扫码付款、去站外订阅。Claude、GPT 这种模型名、GitHub 地址，它默认放行。作者自己多期高播视频标题口播直接用模型全名，没事。\n\n🧪 二、我实测的两条稿子\n1️⃣ 踩雷稿：「Claude 教程整理好了，加微信领取完整版，扫码付款 9 块 9」\n结果：BLOCK 硬拦截。揪出的不是 Claude，是「加微信领取+扫码付款」这个站外交易引导，还给了改法：剪掉引导段，结尾只留感谢、点赞收藏关注。\n2️⃣ 干净稿：「Claude 新手先装这 3 个技能」\n结果：PASS 直接过。模型名、技能名都没误杀。\n\n🪜 三、怎么装（小白照抄）\n1️⃣ 一句话：npx skills add oil-oil/xhs-check\n2️⃣ 装完跟你的 AI 说「帮我检查这条发小红书前要改哪些地方」\n3️⃣ 本地运行，不用密钥，稿子不用上传给谁\n\n🚨 四、坑说清\n1️⃣ 刚开源一天，经验类规则置信度最高只给 50%，不是平台铁律，脚本命中不等于一定限流\n2️⃣ 画面 OCR 内置的只有 macOS 能用，Windows 上查标题、简介、字幕没问题，封面文字要自己看\n3️⃣ 它不光查小红书，抖音、视频号、B站、YouTube、X 都能查，发后还能登记数据校准规则\n\n🎯 结论\n做小红书的 AI 博主，发之前过一遍，少踩一次限流就值回票价。我自己的小红书稿子以后都先过它。\n你们小红书被限流过吗？最后查出来是哪个词？\n\nGitHub 仓库：https://t.co/GwadPGnexm",
+      "translation_zh": "小红书发出去没流量，十有八九不是内容不行，是踩了限流词你自己不知道 😵\n\n刷到这个开源 Skill「xhs-check」，59 颗星，昨天刚开源，专给 AI 博主发小红书前做检查。我刚真装真测完，拿两条稿子跑给你看👇\n\n以前：发之前全靠猜，这个词敏感删掉、那个平台名打码，改到最后稿子面目全非，流量还是没有。\n现在：发之前让它过一遍，哪句有风险、怎么改最小，它直接标出来 ✅\n\n📌 一、它最聪明的一点：不乱删\n真正的风险是「行动+对象+去向」——引导人加微信、扫码付款、去站外订阅。Claude、GPT 这种模型名、GitHub 地址，它默认放行。作者自己多期高播视频标题口播直接用模型全名，没事。\n\n🧪 二、我实测的两条稿子\n1️⃣ 踩雷稿：「Claude 教程整理好了，加微信领取完整版，扫码付款 9 块 9」\n结果：BLOCK 硬拦截。揪出的不是 Claude，是「加微信领取+扫码付款」这个站外交易引导，还给了改法：剪掉引导段，结尾只留感谢、点赞收藏关注。\n2️⃣ 干净稿：「Claude 新手先装这 3 个技能」\n结果：PASS 直接过。模型名、技能名都没误杀。\n\n🪜 三、怎么装（小白照抄）\n1️⃣ 一句话：npx skills add oil-oil/xhs-check\n2️⃣ 装完跟你的 AI 说「帮我检查这条发小红书前要改哪些地方」\n3️⃣ 本地运行，不用密钥，稿子不用上传给谁\n\n🚨 四、坑说清\n1️⃣ 刚开源一天，经验类规则置信度最高只给 50%，不是平台铁律，脚本命中不等于一定限流\n2️⃣ 画面 OCR 内置的只有 macOS 能用，Windows 上查标题、简介、字幕没问题，封面文字要自己看\n3️⃣ 它不光查小红书，抖音、视频号、B站、YouTube、X 都能查，发后还能登记数据校准规则\n\n🎯 结论\n做小红书的 AI 博主，发之前过一遍，少踩一次限流就值回票价。我自己的小红书稿子以后都先过它。\n你们小红书被限流过吗？最后查出来是哪个词？\n\nGitHub 仓库：https://t.co/GwadPGnexm",
+      "translation_status": "source_chinese",
+      "author_name": "陈二",
+      "author_handle": "EarlChen001",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2124036306879819776/tfiaPIRA_normal.jpg",
+      "author_followers": 4916,
+      "author_following": 5368,
+      "author_bio": "自媒体出身的技术小白，专写小白能照着做的教程：AI 工具、好用插件、VPS 和 NAS 折腾。洛杉矶 VPS、飞牛 NAS、Muse 都是自己踩坑踩出来的，数据都实测。",
+      "author_location": "台湾",
+      "author_joined_at": "2026-11-04T10:05:42Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/oil-oil/xhs-check"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 3,
+        "quotes": 1,
+        "bookmarks": 3,
+        "views": 472
+      }
+    },
+    {
+      "post_id": "2132677396780417450",
+      "url": "https://x.com/EarlChen001/status/2132677396780417450",
+      "created_at": "2026-12-15T03:21:29Z",
+      "text": "配图放这了，检查清单和实测结果👇",
+      "original_text": "配图放这了，检查清单和实测结果👇",
+      "translation_zh": "配图放这了，检查清单和实测结果👇",
+      "translation_status": "source_chinese",
+      "author_name": "陈二",
+      "author_handle": "EarlChen001",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2124036306879819776/tfiaPIRA_normal.jpg",
+      "author_followers": 4916,
+      "author_following": 5368,
+      "author_bio": "自媒体出身的技术小白，专写小白能照着做的教程：AI 工具、好用插件、VPS 和 NAS 折腾。洛杉矶 VPS、飞牛 NAS、Muse 都是自己踩坑踩出来的，数据都实测。",
+      "author_location": "台湾",
+      "author_joined_at": "2026-11-04T10:05:42Z",
+      "author_verified": false,
+      "links": [],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZjKw4cawAA7ACT.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HZjKw4cawAA7ACT.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HZjKw4cawAA7ACT.jpg",
+          "expanded_url": "https://x.com/EarlChen001/status/2132677396780417450/photo/1"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZjKw4iaYAA4tD-.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HZjKw4iaYAA4tD-.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HZjKw4iaYAA4tD-.jpg",
+          "expanded_url": "https://x.com/EarlChen001/status/2132677396780417450/photo/2"
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 71
+      }
+    },
+    {
+      "post_id": "2132703910335062125",
+      "url": "https://x.com/dove0108/status/2132703910335062125",
+      "created_at": "2026-12-15T05:06:50Z",
+      "text": "@EarlChen001 这个思路对，发前检查比发后限流了再猜强太多。59星刚开源就有人真测，说明痛点是真的。你测下来误杀率高吗？最常踩的是哪类词？",
+      "original_text": "@EarlChen001 这个思路对，发前检查比发后限流了再猜强太多。59星刚开源就有人真测，说明痛点是真的。你测下来误杀率高吗？最常踩的是哪类词？",
+      "translation_zh": "@EarlChen001 这个思路对，发前检查比发后限流了再猜强太多。59星刚开源就有人真测，说明痛点是真的。你测下来误杀率高吗？最常踩的是哪类词？",
+      "translation_status": "source_chinese",
+      "author_name": "知白在搞AI",
+      "author_handle": "dove0108",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2130333782037417984/KLxGcq7M_normal.jpg",
+      "author_followers": 317,
+      "author_following": 153,
+      "author_bio": "AI｜搞钱｜成长记录\n分享正在做的事\n不卖课，只记实账",
+      "author_location": null,
+      "author_joined_at": "2024-10-06T03:52:50Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 7
+      }
+    }
+  ]
+}

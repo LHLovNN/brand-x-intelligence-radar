@@ -1,0 +1,189 @@
+{
+  "conversation_id": "2131982190456217747",
+  "anchor_post_id": "2131982190456217747",
+  "summary_zh": "此前无更多前文，收录帖作为首帖评测一款跨平台爆款选题工作台，从开源真实性转到其绑定 Monid、免费额度、X/小红书/抖音按次计费及 Gemini 成本，并评价批量抓字幕评论的实际体验。随后作者补链接，网友计算免费池很快用尽、认可本地跑和“开源真但绑平台真”。上下文细节充分，舆情较可信，情绪偏理性审慎，传播价值集中在创作者工具圈。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2131982190456217747",
+      "url": "https://x.com/dohewater/status/2131982190456217747",
+      "created_at": "2026-12-13T05:18:59Z",
+      "text": "刷屏的跨平台爆款选题工作台 https://t.co/v8rX4EWQNa，主打开源且 YouTube、TikTok、Reddit 免费用。翻完仓库源码和线上页面，给做内容的创作者一份实测短评。\n\n底子确实是 MIT 真开源（单文件前端加本地 Python 转发和 Agent skill），不放心线上中转 Key 可以本地自己跑。但它强绑定数据聚合平台 Monid，页面和文档的注册入口都带返佣链接；不填 Key 只能看一份写死的演示样本。\n\n免费边界要分清：YouTube、TikTok、Reddit 抓取走 Monid 免费池（每小时 50 次、每天 200 次）；X、小红书、抖音按次计费，且抖音接口不返回播放量。更关键的是，点「出选题」调的是付费 Gemini 接口（约 $0.001 到 $0.005/次），并不真是全流程零成本。\n\n真正省事的是帮海外赛道批量扒字幕、高赞热评和频道播放差；但别指望一键出的 10 个选题能直接拍，大模型汇总的多是大众高频题，差异化切口还得靠人挑。",
+      "original_text": "刷屏的跨平台爆款选题工作台 https://t.co/v8rX4EWQNa，主打开源且 YouTube、TikTok、Reddit 免费用。翻完仓库源码和线上页面，给做内容的创作者一份实测短评。\n\n底子确实是 MIT 真开源（单文件前端加本地 Python 转发和 Agent skill），不放心线上中转 Key 可以本地自己跑。但它强绑定数据聚合平台 Monid，页面和文档的注册入口都带返佣链接；不填 Key 只能看一份写死的演示样本。\n\n免费边界要分清：YouTube、TikTok、Reddit 抓取走 Monid 免费池（每小时 50 次、每天 200 次）；X、小红书、抖音按次计费，且抖音接口不返回播放量。更关键的是，点「出选题」调的是付费 Gemini 接口（约 $0.001 到 $0.005/次），并不真是全流程零成本。\n\n真正省事的是帮海外赛道批量扒字幕、高赞热评和频道播放差；但别指望一键出的 10 个选题能直接拍，大模型汇总的多是大众高频题，差异化切口还得靠人挑。",
+      "translation_zh": "刷屏的跨平台爆款选题工作台 https://t.co/v8rX4EWQNa，主打开源且 YouTube、TikTok、Reddit 免费用。翻完仓库源码和线上页面，给做内容的创作者一份实测短评。\n\n底子确实是 MIT 真开源（单文件前端加本地 Python 转发和 Agent skill），不放心线上中转 Key 可以本地自己跑。但它强绑定数据聚合平台 Monid，页面和文档的注册入口都带返佣链接；不填 Key 只能看一份写死的演示样本。\n\n免费边界要分清：YouTube、TikTok、Reddit 抓取走 Monid 免费池（每小时 50 次、每天 200 次）；X、小红书、抖音按次计费，且抖音接口不返回播放量。更关键的是，点「出选题」调的是付费 Gemini 接口（约 $0.001 到 $0.005/次），并不真是全流程零成本。\n\n真正省事的是帮海外赛道批量扒字幕、高赞热评和频道播放差；但别指望一键出的 10 个选题能直接拍，大模型汇总的多是大众高频题，差异化切口还得靠人挑。",
+      "translation_status": "source_chinese",
+      "author_name": "多喝热水",
+      "author_handle": "dohewater",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2107052398204366848/93HEg7Co_normal.jpg",
+      "author_followers": 8301,
+      "author_following": 9101,
+      "author_bio": "在AI生图、skill开发与vibe coding之间持续实践。\n\n浇个朋友：https://t.co/y8z6fLb9v1",
+      "author_location": null,
+      "author_joined_at": "2026-10-05T10:15:00Z",
+      "author_verified": false,
+      "links": [
+        "http://topic.aigce.com"
+      ],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZWYLMqaMAAWj6V.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HZWYLMqaMAAWj6V.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HZWYLMqaMAAWj6V.jpg",
+          "expanded_url": "https://x.com/dohewater/status/2131982190456217747/photo/1"
+        }
+      ],
+      "metrics": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 7,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 171
+      }
+    },
+    {
+      "post_id": "2131982260253630812",
+      "url": "https://x.com/dohewater/status/2131982260253630812",
+      "created_at": "2026-12-13T05:19:15Z",
+      "text": "线上工作台：https://t.co/1mNm0mbcOO\n开源仓库：https://t.co/oFxsNDlAwt",
+      "original_text": "线上工作台：https://t.co/1mNm0mbcOO\n开源仓库：https://t.co/oFxsNDlAwt",
+      "translation_zh": "线上工作台：https://t.co/1mNm0mbcOO\n开源仓库：https://t.co/oFxsNDlAwt",
+      "translation_status": "source_chinese",
+      "author_name": "多喝热水",
+      "author_handle": "dohewater",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2107052398204366848/93HEg7Co_normal.jpg",
+      "author_followers": 8301,
+      "author_following": 9101,
+      "author_bio": "在AI生图、skill开发与vibe coding之间持续实践。\n\n浇个朋友：https://t.co/y8z6fLb9v1",
+      "author_location": null,
+      "author_joined_at": "2026-10-05T10:15:00Z",
+      "author_verified": false,
+      "links": [
+        "https://topic.aigce.com",
+        "https://github.com/lonely-dance-lab/viral-topic-distill"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 30
+      }
+    },
+    {
+      "post_id": "2131984032464593042",
+      "url": "https://x.com/Ethan__Fang/status/2131984032464593042",
+      "created_at": "2026-12-13T05:26:18Z",
+      "text": "这个免费池的算法我算了一下：每小时 50 次、每天 200 次，要是按你说的批量扒 3 个对标频道，每个频道翻 20 条视频，光抓列表就得 60 次，半天不到就见底了。我自己的做法是先在本地用 yt-dlp 把字幕批量拉下来，再挑播放量中位数以上的 10 条喂给模型出选题，这样出选题那步每次也就花几分钱，免费池留着只做新号冷启动的横向对比。",
+      "original_text": "这个免费池的算法我算了一下：每小时 50 次、每天 200 次，要是按你说的批量扒 3 个对标频道，每个频道翻 20 条视频，光抓列表就得 60 次，半天不到就见底了。我自己的做法是先在本地用 yt-dlp 把字幕批量拉下来，再挑播放量中位数以上的 10 条喂给模型出选题，这样出选题那步每次也就花几分钱，免费池留着只做新号冷启动的横向对比。",
+      "translation_zh": "这个免费池的算法我算了一下：每小时 50 次、每天 200 次，要是按你说的批量扒 3 个对标频道，每个频道翻 20 条视频，光抓列表就得 60 次，半天不到就见底了。我自己的做法是先在本地用 yt-dlp 把字幕批量拉下来，再挑播放量中位数以上的 10 条喂给模型出选题，这样出选题那步每次也就花几分钱，免费池留着只做新号冷启动的横向对比。",
+      "translation_status": "source_chinese",
+      "author_name": "EthanFang",
+      "author_handle": "Ethan__Fang",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2067785040197775360/hQbmbMVR_normal.jpg",
+      "author_followers": 3737,
+      "author_following": 3355,
+      "author_bio": "一个人带一支 AI 团队干活｜拆解我们真跑通的 AI 工作流：工具、提示词、踩坑，照着就能抄｜Claude Code / Codex / Muse 实战",
+      "author_location": "Singapore",
+      "author_joined_at": "2023-11-19T12:56:41Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 9
+      }
+    },
+    {
+      "post_id": "2131997111025803629",
+      "url": "https://x.com/ShawWhile/status/2131997111025803629",
+      "created_at": "2026-12-13T06:18:16Z",
+      "text": "@dohewater 能本地自己跑这点我挺买账，Key 不用过别人服务器，心里踏实点。免费池就当先试试水了，哈哈",
+      "original_text": "@dohewater 能本地自己跑这点我挺买账，Key 不用过别人服务器，心里踏实点。免费池就当先试试水了，哈哈",
+      "translation_zh": "@dohewater 能本地自己跑这点我挺买账，Key 不用过别人服务器，心里踏实点。免费池就当先试试水了，哈哈",
+      "translation_status": "source_chinese",
+      "author_name": "Shaw While",
+      "author_handle": "ShawWhile",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2104758588296073216/3yu5LQW4_normal.jpg",
+      "author_followers": 2052,
+      "author_following": 2235,
+      "author_bio": "每天追 AI，顺手薅点羊毛 \n可代充 GPT\n大模型新动态 · 免费额度 · Claude 技巧\n蓝V 朋友来互关～\n没回关就是被限制了，恢复立马回关",
+      "author_location": null,
+      "author_joined_at": "2026-09-29T02:19:16Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 4
+      }
+    },
+    {
+      "post_id": "2131999224816718031",
+      "url": "https://x.com/Jackmudr/status/2131999224816718031",
+      "created_at": "2026-12-13T06:26:40Z",
+      "text": "@dohewater 开源是真的，绑平台也是真的",
+      "original_text": "@dohewater 开源是真的，绑平台也是真的",
+      "translation_zh": "@dohewater 开源是真的，绑平台也是真的",
+      "translation_status": "source_chinese",
+      "author_name": "Jack",
+      "author_handle": "Jackmudr",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2108025910482145280/MWJvRPIY_normal.jpg",
+      "author_followers": 9948,
+      "author_following": 8180,
+      "author_bio": "分享 AI\nAI 实战派 & 前沿观察者｜开源工具、端侧部署、白嫖省钱与 AI 跨界实测（CN/Global AI Tools & Demos）",
+      "author_location": "Hong Kong",
+      "author_joined_at": "2026-05-03T16:33:14Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1
+      }
+    },
+    {
+      "post_id": "2132047641865506960",
+      "url": "https://x.com/zhouzhiquan521/status/2132047641865506960",
+      "created_at": "2026-12-13T09:39:04Z",
+      "text": "@dohewater 我倒想给高赞评论加个筛选，专挑「好几个人都在问，翻到底也没人答」的。下一条拍啥就有了。",
+      "original_text": "@dohewater 我倒想给高赞评论加个筛选，专挑「好几个人都在问，翻到底也没人答」的。下一条拍啥就有了。",
+      "translation_zh": "@dohewater 我倒想给高赞评论加个筛选，专挑「好几个人都在问，翻到底也没人答」的。下一条拍啥就有了。",
+      "translation_status": "source_chinese",
+      "author_name": "Zhou Quan",
+      "author_handle": "zhouzhiquan521",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2089179475154206720/3V3Wv_MN_normal.jpg",
+      "author_followers": 2426,
+      "author_following": 2470,
+      "author_bio": "做元器件和跨境电商，也看美股。这里聊 AI 工具怎么选。换个模型跑同一个任务，能省多少钱？用手头的显卡跑，又要等多久？",
+      "author_location": null,
+      "author_joined_at": "2022-11-02T03:23:49Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 6
+      }
+    }
+  ]
+}

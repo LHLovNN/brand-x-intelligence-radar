@@ -1,0 +1,66 @@
+{
+  "conversation_id": "2132082355066044467",
+  "anchor_post_id": "2132082355066044467",
+  "summary_zh": "前文由@yuqiongxi详细介绍开源项目 AutoClip，围绕其自动找高光、生成字幕、适配多平台、封面文案和本地/云端隐私注意事项展开。收录帖把话题落到实际使用价值：长视频自动切片可为自媒体节省剪辑时间。后续仅有人正向附和，未补充价格或配送信息，有助判断为功能推荐型、情绪积极但传播仍较有限。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2132082355066044467",
+      "url": "https://x.com/yuqiongxi/status/2132082355066044467",
+      "created_at": "2026-12-13T11:57:00Z",
+      "text": "如果你做播客、访谈、课程或直播内容，一定遇到过这个问题：\n\n一小时的视频，真正适合发布的可能只有几分钟。\n\n找精彩片段、剪辑、加字幕、调整画幅、做封面……这些工作非常耗时间。\n\n今天推荐一个开源项目：AutoClip。\n\nGitHub：\nhttps://t.co/bp49d0hVm8\n\n它是一个 AI 视频剪辑工具，目标是把长视频转换成适合不同平台发布的短视频。\n\n它能做什么？\n\n1️⃣ 自动寻找精彩片段\n\n从播客、访谈、课程和直播回放中识别值得剪辑的内容。\n\n2️⃣ 自动生成字幕\n\n通过语音识别生成字幕，并支持视频字幕样式处理。\n\n3️⃣ 适配不同视频平台\n\n支持抖音、小红书、TikTok、Instagram Reels、YouTube Shorts、B站等内容场景。\n\n4️⃣ 生成封面和发布文案\n\n减少视频发布前的包装工作。\n\n5️⃣ 支持 CLI、MCP 和 Agent Skill\n\n可以通过命令行或 MCP 接口，让编程 Agent 调用视频处理流程。\n\n怎么安装？\n\n需要 Python 3.10+，建议 Python 3.11，并安装 FFmpeg、FFprobe。\n\n启动 MCP：\n\nuvx autoclip-mcp\n\n安装 Agent Skill：\n\nnpx skills add zhouxiaoka/autoclip\n\nCLI 示例：\n\nautoclip --version\nautoclip produce talk.mp4 --platform douyin --json\n\n项目采用 MIT 许可证。\n\n隐私方面需要特别注意：\n\n虽然视频处理可以在本地完成，但使用云端分析、云端转写或画面理解等功能时，相关字幕、音频或抽样画面可能会发送给服务商。\n\n如果处理敏感素材，建议先检查模型配置和数据传输范围。\n\nAutoClip 最值得关注的地方是：\n\n把视频剪辑流程做成 Agent 可以调用的工具，而不是每次都依赖人工操作剪辑软件。\n\n如果你经常做短视频、播客切片或课程内容，值得收藏。",
+      "original_text": "如果你做播客、访谈、课程或直播内容，一定遇到过这个问题：\n\n一小时的视频，真正适合发布的可能只有几分钟。\n\n找精彩片段、剪辑、加字幕、调整画幅、做封面……这些工作非常耗时间。\n\n今天推荐一个开源项目：AutoClip。\n\nGitHub：\nhttps://t.co/bp49d0hVm8\n\n它是一个 AI 视频剪辑工具，目标是把长视频转换成适合不同平台发布的短视频。\n\n它能做什么？\n\n1️⃣ 自动寻找精彩片段\n\n从播客、访谈、课程和直播回放中识别值得剪辑的内容。\n\n2️⃣ 自动生成字幕\n\n通过语音识别生成字幕，并支持视频字幕样式处理。\n\n3️⃣ 适配不同视频平台\n\n支持抖音、小红书、TikTok、Instagram Reels、YouTube Shorts、B站等内容场景。\n\n4️⃣ 生成封面和发布文案\n\n减少视频发布前的包装工作。\n\n5️⃣ 支持 CLI、MCP 和 Agent Skill\n\n可以通过命令行或 MCP 接口，让编程 Agent 调用视频处理流程。\n\n怎么安装？\n\n需要 Python 3.10+，建议 Python 3.11，并安装 FFmpeg、FFprobe。\n\n启动 MCP：\n\nuvx autoclip-mcp\n\n安装 Agent Skill：\n\nnpx skills add zhouxiaoka/autoclip\n\nCLI 示例：\n\nautoclip --version\nautoclip produce talk.mp4 --platform douyin --json\n\n项目采用 MIT 许可证。\n\n隐私方面需要特别注意：\n\n虽然视频处理可以在本地完成，但使用云端分析、云端转写或画面理解等功能时，相关字幕、音频或抽样画面可能会发送给服务商。\n\n如果处理敏感素材，建议先检查模型配置和数据传输范围。\n\nAutoClip 最值得关注的地方是：\n\n把视频剪辑流程做成 Agent 可以调用的工具，而不是每次都依赖人工操作剪辑软件。\n\n如果你经常做短视频、播客切片或课程内容，值得收藏。",
+      "translation_zh": "如果你做播客、访谈、课程或直播内容，一定遇到过这个问题：\n\n一小时的视频，真正适合发布的可能只有几分钟。\n\n找精彩片段、剪辑、加字幕、调整画幅、做封面……这些工作非常耗时间。\n\n今天推荐一个开源项目：AutoClip。\n\nGitHub：\nhttps://t.co/bp49d0hVm8\n\n它是一个 AI 视频剪辑工具，目标是把长视频转换成适合不同平台发布的短视频。\n\n它能做什么？\n\n1️⃣ 自动寻找精彩片段\n\n从播客、访谈、课程和直播回放中识别值得剪辑的内容。\n\n2️⃣ 自动生成字幕\n\n通过语音识别生成字幕，并支持视频字幕样式处理。\n\n3️⃣ 适配不同视频平台\n\n支持抖音、小红书、TikTok、Instagram Reels、YouTube Shorts、B站等内容场景。\n\n4️⃣ 生成封面和发布文案\n\n减少视频发布前的包装工作。\n\n5️⃣ 支持 CLI、MCP 和 Agent Skill\n\n可以通过命令行或 MCP 接口，让编程 Agent 调用视频处理流程。\n\n怎么安装？\n\n需要 Python 3.10+，建议 Python 3.11，并安装 FFmpeg、FFprobe。\n\n启动 MCP：\n\nuvx autoclip-mcp\n\n安装 Agent Skill：\n\nnpx skills add zhouxiaoka/autoclip\n\nCLI 示例：\n\nautoclip --version\nautoclip produce talk.mp4 --platform douyin --json\n\n项目采用 MIT 许可证。\n\n隐私方面需要特别注意：\n\n虽然视频处理可以在本地完成，但使用云端分析、云端转写或画面理解等功能时，相关字幕、音频或抽样画面可能会发送给服务商。\n\n如果处理敏感素材，建议先检查模型配置和数据传输范围。\n\nAutoClip 最值得关注的地方是：\n\n把视频剪辑流程做成 Agent 可以调用的工具，而不是每次都依赖人工操作剪辑软件。\n\n如果你经常做短视频、播客切片或课程内容，值得收藏。",
+      "translation_status": "source_chinese",
+      "author_name": "XiYuQiong",
+      "author_handle": "yuqiongxi",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2125317772171440128/MbU84o2J_normal.jpg",
+      "author_followers": 2770,
+      "author_following": 2632,
+      "author_bio": "AI 学习者｜踩坑分享者\n🤖 AI 工具实测\n💻 AI 编程与项目实践 \n💡 自由职业与赚钱探索",
+      "author_location": null,
+      "author_joined_at": "2026-07-27T17:42:18Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/zhouxiaoka/autoclip"
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 1,
+        "replies": 2,
+        "quotes": 1,
+        "bookmarks": 0,
+        "views": 102
+      }
+    },
+    {
+      "post_id": "2132083688309768523",
+      "url": "https://x.com/jkcming/status/2132083688309768523",
+      "created_at": "2026-12-13T12:02:18Z",
+      "text": "@yuqiongxi 长视频自动切高光片段，做自媒体能省一半剪辑时间",
+      "original_text": "@yuqiongxi 长视频自动切高光片段，做自媒体能省一半剪辑时间",
+      "translation_zh": "@yuqiongxi 长视频自动切高光片段，做自媒体能省一半剪辑时间",
+      "translation_status": "source_chinese",
+      "author_name": "鲍小童｜AI & Crypto",
+      "author_handle": "jkcming",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1665750903331356673/t0XhKnY3_normal.jpg",
+      "author_followers": 20923,
+      "author_following": 18347,
+      "author_bio": "📌 中文区叙事观察｜AI Agent / RWA\n只写结构和风险，不喊单\n✉️ 合作请说明项目与诉求",
+      "author_location": "距离你 300m",
+      "author_joined_at": "2022-10-27T11:50:46Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 8
+      }
+    }
+  ]
+}

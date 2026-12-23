@@ -1,0 +1,102 @@
+{
+  "conversation_id": "2132872058551873684",
+  "anchor_post_id": "2132872058551873684",
+  "summary_zh": "前文无其他铺垫，收录帖直接介绍一款面向小红书 AI 博主的开源限流审查 Skill，重点讲功能、适用场景和仓库链接，未涉及价格或配送。后续两人认可“保留原文再删可疑点”和发布前质检思路，并询问是否试过。上下文显示情绪偏正面，但验证反馈较少，传播价值在实用工具推荐。",
+  "summary_status": "model",
+  "posts": [
+    {
+      "post_id": "2132872058551873684",
+      "url": "https://x.com/Bengz168/status/2132872058551873684",
+      "created_at": "2026-12-15T16:15:00Z",
+      "text": "做小红书的 AI 博主，大多被限流折磨过：内容明明没违规，发出去就是没曝光。有个开发者把自己踩坑总结成的限流审查 Skill 开源了，专门帮这类账号在发布前做一遍质检，方向很实用。\n\n一、它跟普通查违禁词工具的区别\n这个 Skill 的思路不是把所有可能触发限流的点一股脑全删。它尽可能在保留你原始内容的基础上，只检查最可能真正导致限流的原因。因为如果自己瞎猜着删，很容易把内容砍掉一大截，结果还是限流，真正关键的那个点反而没找到。\n\n二、它重点盯的几个方向\n1. 提到国内或国外的具体模型名称\n2. 出现 GitHub 仓库链接\n3. 出现独立域名\n4. 画面、口播或封面出现「付费、订阅、Pro 会员、收入、商业化」这类词\n5. 画面或口播里出现其他平台名，比如抖音、B 站、视频号\n6. 短时间内删除后又重发\n\n三、它的方法有依据\n这个 Skill 没有盲目地去联网调研所谓小红书官方策略，而是基于开发者自己几百期真实内容的发布经验，逐条总结提炼出来的。作者也坦承样本量可能还不够，所以没有捂在手里，而是早一点公开，大家一起测试、一起迭代，把审查机制做得更准。\n\n四、内置反馈机制\nSkill 里带了个反馈入口，遇到它还没收录到的新限流原因，可以直接让 Agent 提交回仓库。等于所有人都在帮这个审查机制补数据，用得越久，判断越准。\n\n对经常被限流的小红书 AI 博主，这个开源 Skill 值得先装上，发前过一遍，能少走很多反复试错的弯路。\n\n仓库地址：https://t.co/1SAOfhKr0a",
+      "original_text": "做小红书的 AI 博主，大多被限流折磨过：内容明明没违规，发出去就是没曝光。有个开发者把自己踩坑总结成的限流审查 Skill 开源了，专门帮这类账号在发布前做一遍质检，方向很实用。\n\n一、它跟普通查违禁词工具的区别\n这个 Skill 的思路不是把所有可能触发限流的点一股脑全删。它尽可能在保留你原始内容的基础上，只检查最可能真正导致限流的原因。因为如果自己瞎猜着删，很容易把内容砍掉一大截，结果还是限流，真正关键的那个点反而没找到。\n\n二、它重点盯的几个方向\n1. 提到国内或国外的具体模型名称\n2. 出现 GitHub 仓库链接\n3. 出现独立域名\n4. 画面、口播或封面出现「付费、订阅、Pro 会员、收入、商业化」这类词\n5. 画面或口播里出现其他平台名，比如抖音、B 站、视频号\n6. 短时间内删除后又重发\n\n三、它的方法有依据\n这个 Skill 没有盲目地去联网调研所谓小红书官方策略，而是基于开发者自己几百期真实内容的发布经验，逐条总结提炼出来的。作者也坦承样本量可能还不够，所以没有捂在手里，而是早一点公开，大家一起测试、一起迭代，把审查机制做得更准。\n\n四、内置反馈机制\nSkill 里带了个反馈入口，遇到它还没收录到的新限流原因，可以直接让 Agent 提交回仓库。等于所有人都在帮这个审查机制补数据，用得越久，判断越准。\n\n对经常被限流的小红书 AI 博主，这个开源 Skill 值得先装上，发前过一遍，能少走很多反复试错的弯路。\n\n仓库地址：https://t.co/1SAOfhKr0a",
+      "translation_zh": "做小红书的 AI 博主，大多被限流折磨过：内容明明没违规，发出去就是没曝光。有个开发者把自己踩坑总结成的限流审查 Skill 开源了，专门帮这类账号在发布前做一遍质检，方向很实用。\n\n一、它跟普通查违禁词工具的区别\n这个 Skill 的思路不是把所有可能触发限流的点一股脑全删。它尽可能在保留你原始内容的基础上，只检查最可能真正导致限流的原因。因为如果自己瞎猜着删，很容易把内容砍掉一大截，结果还是限流，真正关键的那个点反而没找到。\n\n二、它重点盯的几个方向\n1. 提到国内或国外的具体模型名称\n2. 出现 GitHub 仓库链接\n3. 出现独立域名\n4. 画面、口播或封面出现「付费、订阅、Pro 会员、收入、商业化」这类词\n5. 画面或口播里出现其他平台名，比如抖音、B 站、视频号\n6. 短时间内删除后又重发\n\n三、它的方法有依据\n这个 Skill 没有盲目地去联网调研所谓小红书官方策略，而是基于开发者自己几百期真实内容的发布经验，逐条总结提炼出来的。作者也坦承样本量可能还不够，所以没有捂在手里，而是早一点公开，大家一起测试、一起迭代，把审查机制做得更准。\n\n四、内置反馈机制\nSkill 里带了个反馈入口，遇到它还没收录到的新限流原因，可以直接让 Agent 提交回仓库。等于所有人都在帮这个审查机制补数据，用得越久，判断越准。\n\n对经常被限流的小红书 AI 博主，这个开源 Skill 值得先装上，发前过一遍，能少走很多反复试错的弯路。\n\n仓库地址：https://t.co/1SAOfhKr0a",
+      "translation_status": "source_chinese",
+      "author_name": "Ben",
+      "author_handle": "Bengz168",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2048785338357923840/qsoBVPcB_normal.jpg",
+      "author_followers": 10784,
+      "author_following": 10381,
+      "author_bio": "跨境电商3年，tk为主，ai提效，ai带货,做过几十到百万的ai带货视频，工作全ai流程化，分享工作日常。",
+      "author_location": null,
+      "author_joined_at": "2026-04-27T12:16:37Z",
+      "author_verified": false,
+      "links": [
+        "https://github.com/oil-oil/xhs-check"
+      ],
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZltAzhagAA6Zdb.jpg",
+          "type": "photo",
+          "preview_image_url": "https://pbs.twimg.com/media/HZltAzhagAA6Zdb.jpg",
+          "media_url_https": "https://pbs.twimg.com/media/HZltAzhagAA6Zdb.jpg",
+          "expanded_url": "https://x.com/Bengz168/status/2132872058551873684/photo/1"
+        }
+      ],
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 316
+      }
+    },
+    {
+      "post_id": "2132888260850614333",
+      "url": "https://x.com/likebookmark/status/2132888260850614333",
+      "created_at": "2026-12-15T17:19:23Z",
+      "text": "@Bengz168 保留原内容再删可疑点，这思路比一刀切靠谱。",
+      "original_text": "@Bengz168 保留原内容再删可疑点，这思路比一刀切靠谱。",
+      "translation_zh": "@Bengz168 保留原内容再删可疑点，这思路比一刀切靠谱。",
+      "translation_status": "source_chinese",
+      "author_name": "likebookmark.com",
+      "author_handle": "likebookmark",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/1587451501990944768/tSzVgTmM_normal.jpg",
+      "author_followers": 8421,
+      "author_following": 6997,
+      "author_bio": "11年跨境老兵｜聚焦AI实用工具｜模型用法集\n效率软件｜网站推荐｜科技动态｜产品体验与清单\n教程拆解｜提示词写法｜开发提效｜办公场景整理\n获客路径｜增长复盘｜变现思路｜流量观察与日志\n涨粉经验｜副业实践｜出海案例｜电商转化方法论\n海外社媒｜原创内容｜做法结果｜避坑整理与手册\n系列更新｜前后对照｜方便回头再找｜干货与合集",
+      "author_location": null,
+      "author_joined_at": "2014-11-16T09:11:45Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 3
+      }
+    },
+    {
+      "post_id": "2132916642250412533",
+      "url": "https://x.com/Asielokkk/status/2132916642250412533",
+      "created_at": "2026-12-15T19:12:09Z",
+      "text": "@Bengz168 发布前质检，这思路确实实用，试过没？",
+      "original_text": "@Bengz168 发布前质检，这思路确实实用，试过没？",
+      "translation_zh": "@Bengz168 发布前质检，这思路确实实用，试过没？",
+      "translation_status": "source_chinese",
+      "author_name": "Asiel",
+      "author_handle": "Asielokkk",
+      "author_avatar_url": "https://pbs.twimg.com/profile_images/2117513720599560192/5DOENJSM_normal.jpg",
+      "author_followers": 5077,
+      "author_following": 7501,
+      "author_bio": "AI Creator/金融\n国内92研究生\n已拿多个大厂offer和海外全奖博士offer\nMaking AI useful.",
+      "author_location": null,
+      "author_joined_at": "2025-02-16T13:36:39Z",
+      "author_verified": false,
+      "links": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 2
+      }
+    }
+  ]
+}

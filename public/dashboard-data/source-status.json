@@ -1,25 +1,24 @@
 {
   "status": "normal",
-  "raw_posts_collected": 75,
-  "effective_posts": 64,
+  "raw_posts_collected": 66,
+  "effective_posts": 54,
   "brand_breakdown": {
-    "primary_candidates": 56,
-    "primary_effective": 45,
-    "competitor_candidates": 19,
-    "competitor_effective": 19
+    "primary_candidates": 46,
+    "primary_effective": 34,
+    "competitor_candidates": 20,
+    "competitor_effective": 20
   },
   "translation": {
     "counts": {
-      "translated": 65,
-      "source_chinese": 10
+      "source_chinese": 13
     },
-    "missing_count": 0,
-    "fallback_original_count": 0
+    "missing_count": 53,
+    "fallback_original_count": 53
   },
   "notes": [
     "Public social data collection is active. Review duplicate rate and relevance regularly.",
     "Bookmarks are collected only when the data source provides them.",
     "Quote counts are treated as public propagation signals.",
-    "Chinese translation coverage is complete."
+    "Chinese translation unavailable for 53 posts; original text is shown as fallback."
   ]
 }
