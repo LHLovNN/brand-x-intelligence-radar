@@ -10,6 +10,10 @@ PUBLIC_SECRET_PATTERNS = (
     re.compile(r"Bearer\s+[A-Za-z0-9._-]{24,}", re.IGNORECASE),
     re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH |PRIVATE )?PRIVATE KEY-----"),
 )
+PUBLIC_SECRET_ASSIGNMENT_PATTERN = re.compile(
+    r"(?i)(api[_-]?key|secret|token|password)(\s*[:=]\s*[\"']?)[A-Za-z0-9_./+=-]{24,}"
+)
+PUBLIC_SECRET_KEY_PATTERN = re.compile(r"(?i)^(?:api[_-]?key|secret|token|password)$")
 PUBLIC_SECRET_REPLACEMENT = "[REDACTED_SECRET]"
 
 
@@ -44,13 +48,29 @@ def is_public_dashboard_path(path: Path) -> bool:
 
 def redact_public_secrets(value: Any) -> Any:
     if isinstance(value, dict):
-        return {key: redact_public_secrets(child) for key, child in value.items()}
+        redacted = {}
+        for key, child in value.items():
+            if (
+                PUBLIC_SECRET_KEY_PATTERN.match(str(key))
+                and isinstance(child, str)
+                and len(child) >= 24
+            ):
+                redacted[key] = PUBLIC_SECRET_REPLACEMENT
+            else:
+                redacted[key] = redact_public_secrets(child)
+        return redacted
     if isinstance(value, list):
         return [redact_public_secrets(child) for child in value]
     if isinstance(value, str):
         redacted = value
         for pattern in PUBLIC_SECRET_PATTERNS:
             redacted = pattern.sub(PUBLIC_SECRET_REPLACEMENT, redacted)
+        redacted = PUBLIC_SECRET_ASSIGNMENT_PATTERN.sub(
+            lambda match: (
+                f"{match.group(1)}{match.group(2)}{PUBLIC_SECRET_REPLACEMENT}"
+            ),
+            redacted,
+        )
         return redacted
     return value
 
