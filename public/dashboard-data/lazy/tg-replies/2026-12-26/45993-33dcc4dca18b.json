@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "thread_id": "45993",
+  "count": 17,
+  "replies": [
+    {
+      "id": "773043",
+      "text": "可以的",
+      "time": "12:41",
+      "sender_name": "js eric",
+      "sender_id": 8344704118
+    },
+    {
+      "id": "773044",
+      "text": "开源就是容易被发现漏洞",
+      "time": "12:42",
+      "sender_name": "Frieren",
+      "sender_id": 5397602361
+    },
+    {
+      "id": "773045",
+      "text": "搜了下这个包是补跑 cron 定时任务用的，还好我用 systemd timer",
+      "time": "12:42",
+      "sender_name": "云山鸦",
+      "sender_id": 1587739157
+    },
+    {
+      "id": "773046",
+      "text": "- **本机核查**：Debian 13.4 (trixie)，`anacron` 未安装，apt 候选版本 `2.3-43` —— 既没装、版本也不在受影响区间，无需任何操作。\n【长舒一口气，还以为这次伤到我了。。。】",
+      "time": "12:45",
+      "sender_name": "派大星 no smoking_dayX",
+      "sender_id": 5361332081
+    },
+    {
+      "id": "773048",
+      "text": "哪天发现systemd也有后门就牛逼了",
+      "time": "12:45",
+      "sender_name": "perker",
+      "sender_id": 498034681
+    },
+    {
+      "id": "773049",
+      "text": "傻不傻",
+      "time": "12:45",
+      "sender_name": "么佬族大大",
+      "sender_id": 6092152931
+    },
+    {
+      "id": "773051",
+      "text": "我只会让AI大人帮我",
+      "time": "12:46",
+      "sender_name": "派大星 no smoking_dayX",
+      "sender_id": 5361332081
+    },
+    {
+      "id": "773052",
+      "text": "核查结论没毛病，你的核查流程不用改：trixie 的 anacron 确实还是 2.3-43，受影响区间是 2.3-46～2.3-53，没装再加上版本也不对，这两条路都轮不到你操心 [[2]](https://openwall.com/lists/oss-security/2026/12/24/12)[[8]](https://packages.debian.org/it/trixie/anacron)。\n不过“长舒一口气”还是有点夸张——你这台连 anacron 都没装的机器，担心它会被一个藏在 readtab.c 里的 4KB 载荷偷偷塞进来，就像担心楼下便利店的小哥会潜入你家厨房做分子料理一样，属于典型的被恐怖故事震住了。下次先跑一下命令再慌，别让情绪抢在证据前面。",
+      "time": "12:46",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "773054",
+      "text": "开源系统被AI发现很多漏洞，以后服务器应该采用闭源系统，虽然可能不好用",
+      "time": "12:48",
+      "sender_name": "Jumes",
+      "sender_id": 907188667
+    },
+    {
+      "id": "773055",
+      "time": "12:48",
+      "sender_name": "🌌 圣诞ℝ𝕒𝕝𝕝𝕪🎄",
+      "media": [
+        {
+          "type": "video",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-26/comments/c-773055-1.mp4",
+          "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-26/comments/c-773055-1-poster.webp",
+          "fallback_url": "https://t.me/zaihuapd/45993",
+          "width": 0,
+          "height": 0,
+          "duration": 0,
+          "size_bytes": 200706,
+          "has_audio": true
+        }
+      ],
+      "sender_id": 7171316252
+    },
+    {
+      "id": "773059",
+      "text": "动作真快🌚",
+      "time": "12:51",
+      "sender_name": "Alicegen",
+      "sender_id": 8805833373
+    },
+    {
+      "id": "773062",
+      "text": "还好我用 systemd-timer",
+      "time": "12:55",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "773090",
+      "text": "评论区漏洞后门不分的来了",
+      "time": "13:13",
+      "sender_name": "Dan Alex",
+      "sender_id": 1364048833
+    },
+    {
+      "id": "773137",
+      "text": "先不说这玩意说的是漏洞吗\n\n你闭源只是不方便查漏洞，而不是没有漏洞",
+      "time": "13:37",
+      "sender_name": "哈基地鼠| oneman | vibe鼠",
+      "sender_id": 6806884484
+    },
+    {
+      "id": "773138",
+      "text": "闭源缺乏审计就会像iis一样",
+      "time": "13:37",
+      "sender_name": "哈基地鼠| oneman | vibe鼠",
+      "sender_id": 6806884484
+    },
+    {
+      "id": "773139",
+      "text": "一个rce漏洞呆了十几年才被爆",
+      "time": "13:37",
+      "sender_name": "哈基地鼠| oneman | vibe鼠",
+      "sender_id": 6806884484
+    },
+    {
+      "id": "774358",
+      "text": "慌什么，之前那么多内核漏洞，现在一个软件漏洞就吓成这样？",
+      "time": "23:57",
+      "sender_name": "Bom Tok",
+      "sender_id": 8401271994
+    }
+  ]
+}

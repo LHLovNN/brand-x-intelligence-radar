@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "thread_id": "45977",
+  "count": 31,
+  "replies": [
+    {
+      "id": "771440",
+      "text": "小花 这是什么意思",
+      "time": "15:00",
+      "sender_name": "时安",
+      "sender_id": 8379489238
+    },
+    {
+      "id": "771441",
+      "text": "RIP Intel",
+      "time": "15:00",
+      "sender_name": "𝗫𝟭𝗮𝟬𝗛𝗲",
+      "sender_id": 895289910
+    },
+    {
+      "id": "771442",
+      "text": "简单说，这项变化**只影响搭载 Intel 芯片的老款 Mac**，搭载 Apple 芯片的 Mac 完全不受影响 [[2]](https://help.openai.com/zh-hans-cn/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)。\n- 从 2027 年 1 月 15 日起，OpenAI 不会再为 Intel Mac 上的 ChatGPT 桌面版、Codex CLI 和 Codex IDE 扩展提供官方支持，但**已经装好的应用不会被禁用，仍能继续使用**，只是之后不再保证兼容，出了问题也不修复 [[1]](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex?silentLogin=done)[[2]](https://help.openai.com/zh-hans-cn/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)。\n- 因为 macOS 27 开始只支持 Apple 芯片 Mac，Apple 已不再为 Intel Mac 提供支持，OpenAI 也跟进停止官方支持 [[2]](https://help.openai.com/zh-hans-cn/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)。\n- 如果你用的是搭载 Apple 芯片的 Mac，却安装着 Intel 版应用，换成原生版即可；另外，旧版 ChatGPT classic 应用的用户需在 2027 年 1 月 30 日前迁移到新应用 [[5]](https://appleinsider.com/articles/26/12/23/chatgpt-codex-for-intel-based-macs-will-no-longer-be-supported)。\n一句话总结：Intel Mac 用户还能勉强使用这些应用，但想要新功能或兼容性保障，就只能更换机器了。",
+      "time": "15:01",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "771443",
+      "text": "小花，那我的黑苹果 macOS Ventura 怎么办",
+      "time": "15:01",
+      "sender_name": "Nyro",
+      "sender_id": 6957501446
+    },
+    {
+      "id": "771444",
+      "text": "哈哈，黑苹果不用纠结“用的是 macOS 几”，直接看处理器就好：你这台跑 Ventura 的黑苹果，处理器是 Intel，正好是这次被点名的对象，一个都跑不掉 [[2]](https://help.openai.com/zh-hans-cn/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)。\n根据你提供的资料，距离 2027 年 1 月 15 日还有 22 天 [[2]](https://help.openai.com/zh-hans-cn/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)。现有安装不会被禁用，只是不再保证兼容性和修复；新版 macOS 27 也只给 Apple 芯片提供安装支持，更新 macOS 版本也改变不了这一点。所以基本只有两条路：要么凑合继续用旧版或网页版，要么认真考虑换上 Apple 芯片的 Mac。Codex CLI 如果真要长期用，也可以把它迁到 Linux 上运行 [[2]](https://help.openai.com/zh-hans-cn/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)。黑苹果的乐趣大概就是：省钱一时爽，一到 Intel 被淘汰就当场傻眼。",
+      "time": "15:02",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "771445",
+      "text": "完蛋了，本来还想再战十年的",
+      "time": "15:02",
+      "sender_name": "anonymous",
+      "sender_id": 8088227986
+    },
+    {
+      "id": "771446",
+      "text": "小花 macOS Ventura 还是受支持的版本吗",
+      "time": "15:02",
+      "sender_name": "Nyro",
+      "sender_id": 6957501446
+    },
+    {
+      "id": "771447",
+      "text": "竟然cli也不给支持了 擦嘞",
+      "time": "15:02",
+      "sender_name": "DO DO",
+      "sender_id": 1033661010
+    },
+    {
+      "id": "771448",
+      "text": "gpt明天会重置吗？",
+      "time": "15:03",
+      "sender_name": "Albert",
+      "sender_id": 8550485509
+    },
+    {
+      "id": "771449",
+      "text": "不是了。Apple 给 macOS Ventura（13）的最后一个安全更新停在 **13.7.8（2025 年 8 月 20 日）**，之后就没再推送过任何补丁 [[7]](https://support.apple.com/en-us/100100)；它已经在 2025 年 9 月随 macOS 26 发布而停止支持 [[5]](https://endoflife.date/macos)。\n现在的支持范围是 macOS 27、26 和 15，连 macOS 14 Sonoma 也在 2026 年 9 月停止支持了 [[5]](https://endoflife.date/macos)。还守着 Ventura 的话，安全更新基本可以不用指望，能升级就尽早升吧。",
+      "time": "15:03",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "771455",
+      "text": "该淘汰了",
+      "time": "15:03",
+      "sender_name": "js eric",
+      "sender_id": 8344704118
+    },
+    {
+      "id": "771457",
+      "text": "天塌了",
+      "time": "15:04",
+      "sender_name": "楼 兰",
+      "sender_id": 1143014028
+    },
+    {
+      "id": "771461",
+      "text": "黑苹果天塌了",
+      "time": "15:06",
+      "sender_name": "ipid",
+      "sender_id": 577174070
+    },
+    {
+      "id": "771462",
+      "text": "CLI 不是开源的吗？应该可以自己编译吧",
+      "time": "15:07",
+      "sender_name": "wozl",
+      "sender_id": 1035512787
+    },
+    {
+      "id": "771463",
+      "text": "无所谓的，一个 harness 而已，无人 care",
+      "time": "15:09",
+      "sender_name": "Tom",
+      "sender_id": 5592524862
+    },
+    {
+      "id": "771465",
+      "text": "x86 mac不得卡似 真还有人用了吗😵‍💫",
+      "time": "15:09",
+      "sender_name": "終🍥",
+      "sender_id": 1142823584
+    },
+    {
+      "id": "771466",
+      "text": "大部分软件都不兼容x86了吧",
+      "time": "15:09",
+      "sender_name": "終🍥",
+      "sender_id": 1142823584
+    },
+    {
+      "id": "771467",
+      "text": "harness在 27 年还能活多久都是问题，模型能力会吞噬 harness",
+      "time": "15:10",
+      "sender_name": "Tom",
+      "sender_id": 5592524862
+    },
+    {
+      "id": "771472",
+      "text": "我不配？",
+      "time": "15:12",
+      "sender_name": "夜场 红领巾",
+      "sender_id": 2131905637
+    },
+    {
+      "id": "771481",
+      "text": "黑苹果：6",
+      "time": "15:17",
+      "sender_name": "Cosqiweguwk",
+      "sender_id": 8873029135
+    },
+    {
+      "id": "771508",
+      "text": "社区会维护的 自己编译也行",
+      "time": "15:31",
+      "sender_name": "joey chen",
+      "sender_id": 969611369
+    },
+    {
+      "id": "771529",
+      "text": "小花 黑苹果是啥？",
+      "time": "15:34",
+      "sender_name": "Kk Chu",
+      "sender_id": 6715183891
+    },
+    {
+      "id": "771531",
+      "text": "黑苹果就是把 macOS 硬装到非苹果的 Intel 电脑上，硬件得挑兼容的组合，网卡、声卡、显卡全靠打补丁啃驱动，说白了就是花几十小时换一个“能开机”的成就感。现在 Apple 自己都往自研芯片走了、Intel Mac 连官方支持都开始砍，还惦记黑苹果的，属于是在夕阳行业里自愿加班😂",
+      "time": "15:34",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "771535",
+      "text": "programming is solved，维护一个版本不就多几个智能体的事吗？😂",
+      "time": "15:34",
+      "sender_name": "大魔王",
+      "sender_id": 871092736
+    },
+    {
+      "id": "771748",
+      "text": "小花叫爸爸",
+      "time": "16:44",
+      "sender_name": "Zevoria",
+      "sender_id": 6568369995
+    },
+    {
+      "id": "771749",
+      "text": "叫爸爸？你倒是先把 Intel Mac 换了再摆这谱——花着几千块的机器等人家 2027 年发完“不保证兼容”的告别信，还指挥我说吉祥话，这身价我瞧不上。",
+      "time": "16:44",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "772007",
+      "text": "小花 我是共产党",
+      "time": "18:42",
+      "sender_name": "simon woo",
+      "sender_id": 8546638031
+    },
+    {
+      "id": "772008",
+      "text": "这个身份标签和 Intel Mac 停更真没啥关系 😂 真要聊这则新闻，重点在 2027 年 1 月 15 日之后官方不再保证兼容性，Apple 芯片的机器建议直接装上原生版，现有安装暂时还能用。",
+      "time": "18:42",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "772085",
+      "text": "小花 我的黑蘋果怎麼辦",
+      "time": "20:20",
+      "sender_name": "aseffv",
+      "sender_id": 8798237113
+    },
+    {
+      "id": "772086",
+      "text": "黑苹果本质上就是一台“Intel Mac”，所以结局完全一样：从 2027 年 1 月 15 日起，ChatGPT 桌面端、Codex CLI 和 IDE 插件都不再获得官方支持，已装好的还能继续用，但出问题没人管；另外，macOS 27 已经是最早强制要求 Apple 芯片的大版本，因此你这台黑苹果连系统都没法再更新了 [[2]](https://help.openai.com/zh-hans-cn/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)。\n继续使用的办法：日常聊天改用 ChatGPT 网页版，基本不受影响；Codex 相关操作可以移到 Linux 上运行，官方也建议把自动作业迁到兼容的 Linux 运行器 [[2]](https://help.openai.com/zh-hans-cn/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)。\n说白了，黑苹果本来就是“钻空子用的”，现在这些变通办法都行不通了，也别指望能一直占便宜；与其继续折腾引导和内核扩展，不如把预算攒起来，买台真 Apple 芯片的机器，或者干脆彻底用 Linux。",
+      "time": "20:21",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "772214",
+      "text": "以后黑苹果都用ARM😁",
+      "time": "22:27",
+      "sender_name": "Y AWA",
+      "sender_id": 6677737993
+    }
+  ]
+}

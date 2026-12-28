@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "thread_id": "45990",
+  "count": 32,
+  "replies": [
+    {
+      "id": "772889",
+      "time": "11:02",
+      "sender_name": "🌌 圣诞ℝ𝕒𝕝𝕝𝕪🎄",
+      "media": [
+        {
+          "type": "video",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-26/comments/c-772889-1.mp4",
+          "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-26/comments/c-772889-1-poster.webp",
+          "fallback_url": "https://t.me/zaihuapd/45990",
+          "width": 0,
+          "height": 0,
+          "duration": 0,
+          "size_bytes": 240276,
+          "has_audio": true
+        }
+      ],
+      "sender_id": 7171316252
+    },
+    {
+      "id": "772891",
+      "text": "gpg 不怕哈哈",
+      "time": "11:03",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "media": [
+        {
+          "type": "image",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-26/comments/c-772891-1.webp",
+          "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-26/comments/c-772891-1-thumb.webp",
+          "width": 671,
+          "height": 49,
+          "size_bytes": 7328
+        }
+      ],
+      "sender_id": 79113659
+    },
+    {
+      "id": "772893",
+      "text": "所以P384又能撑多久？",
+      "time": "11:04",
+      "sender_name": "MoonriseGarden",
+      "sender_id": 5687077231
+    },
+    {
+      "id": "772894",
+      "text": "啊 gpg支持pqc了？",
+      "time": "11:04",
+      "sender_name": "Frank Ruan",
+      "sender_id": 1154188299
+    },
+    {
+      "id": "772896",
+      "text": "2.5.x 就支持了 linux 默认deb13 还是2.4.x",
+      "time": "11:04",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772897",
+      "text": "主力还是 cv25519 够了- -",
+      "time": "11:05",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772898",
+      "text": "毕竟我放硬件里的私钥。不怕不怕 我没那么重要哈哈哈",
+      "time": "11:05",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772899",
+      "text": "不过暂时还不支持mldsa（",
+      "time": "11:05",
+      "sender_name": "Frank Ruan",
+      "sender_id": 1154188299
+    },
+    {
+      "id": "772900",
+      "text": "不能签名（",
+      "time": "11:05",
+      "sender_name": "Frank Ruan",
+      "sender_id": 1154188299
+    },
+    {
+      "id": "772901",
+      "text": "好像",
+      "time": "11:05",
+      "sender_name": "Frank Ruan",
+      "sender_id": 1154188299
+    },
+    {
+      "id": "772902",
+      "text": "签名 ed25519吧 应该还没事",
+      "time": "11:05",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772903",
+      "text": "我试试- -",
+      "time": "11:06",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "media": [
+        {
+          "type": "image",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-26/comments/c-772903-1.webp",
+          "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-26/comments/c-772903-1-thumb.webp",
+          "width": 320,
+          "height": 114,
+          "size_bytes": 8182
+        }
+      ],
+      "sender_id": 79113659
+    },
+    {
+      "id": "772910",
+      "text": "不能a， s 是可以的",
+      "time": "11:07",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "media": [
+        {
+          "type": "image",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-26/comments/c-772910-1.webp",
+          "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-26/comments/c-772910-1-thumb.webp",
+          "width": 602,
+          "height": 143,
+          "size_bytes": 14348
+        }
+      ],
+      "sender_id": 79113659
+    },
+    {
+      "id": "772911",
+      "text": "早做打算，等真被攻破就来不及了。",
+      "time": "11:07",
+      "sender_name": "kvz",
+      "sender_id": 8974096584
+    },
+    {
+      "id": "772912",
+      "text": "但是应该不是 mldsa",
+      "time": "11:07",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772913",
+      "text": "目前gpg v5的格式 不能用 mldsa签名- -",
+      "time": "11:09",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772914",
+      "text": "A畜天天搞些有的没的",
+      "time": "11:09",
+      "sender_name": "Mike Stone",
+      "sender_id": 8618842952
+    },
+    {
+      "id": "772917",
+      "text": "对我来说 我自己ssh 还是安全的毕竟 监听本地+白名单",
+      "time": "11:09",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772918",
+      "text": "好像ed25519也不是pqc，但是没这么急",
+      "time": "11:09",
+      "sender_name": "MoonriseGarden",
+      "sender_id": 5687077231
+    },
+    {
+      "id": "772919",
+      "text": "我知道不是。应该没那么着急",
+      "time": "11:09",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772920",
+      "text": "这不是ed448嘛",
+      "time": "11:09",
+      "sender_name": "Frank Ruan",
+      "sender_id": 1154188299
+    },
+    {
+      "id": "772921",
+      "text": "gpg v6 还在路上",
+      "time": "11:09",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772922",
+      "text": "eddsa太短了 p256出事它也会跟着出（",
+      "time": "11:09",
+      "sender_name": "Frank Ruan",
+      "sender_id": 1154188299
+    },
+    {
+      "id": "772923",
+      "text": "对 不行的 签名还没搞",
+      "time": "11:09",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772925",
+      "text": "等等吧 mlkem有了mldsa也不会远",
+      "time": "11:10",
+      "sender_name": "Frank Ruan",
+      "sender_id": 1154188299
+    },
+    {
+      "id": "772926",
+      "text": "那只能大力出奇迹 rsa8192 - -",
+      "time": "11:10",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772930",
+      "text": "力大飞转了属于是哈哈哈",
+      "time": "11:10",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772931",
+      "text": "看他们好像就急着把P256换掉，其他没这么急",
+      "time": "11:12",
+      "sender_name": "MoonriseGarden",
+      "sender_id": 5687077231
+    },
+    {
+      "id": "772932",
+      "text": "真要签名。直接用openssl 得了- -",
+      "time": "11:12",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772933",
+      "text": "要么就 Sequoia",
+      "time": "11:13",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772934",
+      "text": "其他就算了 等就可以 没那么不安全- -",
+      "time": "11:13",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    },
+    {
+      "id": "772939",
+      "text": "除非他能拿公钥算出私钥（",
+      "time": "11:16",
+      "sender_name": "毒薬 0xE8DE880888888888",
+      "sender_id": 79113659
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "kind": "ai",
+  "kind_label": "AI 日报",
+  "date": "2026-12-28",
+  "file": "20261228-AI日报.html",
+  "title": "🤖 AI 日报",
+  "hero_date": "2026年12月28日 · 星期一 · 3 个板块 · 5 条内容",
+  "source_url": "https://codew1028.github.io/dt/20261228-AI%E6%97%A5%E6%8A%A5.html",
+  "synced_at": "2026-12-28T10:25:09Z",
+  "original_item_count": 5,
+  "filtered_count": 0,
+  "filter_summary": [],
+  "item_count": 5,
+  "section_count": 3,
+  "sections": [
+    {
+      "title": "行业动态",
+      "count_label": "1 条",
+      "items": [
+        {
+          "title": "Google DeepMind 为 Gemini 上线密码分析防护",
+          "summary": "Google DeepMind 更新生成式 AI 禁止使用政策，明确禁止用模型削弱广泛使用的密码学安全性，并已在最新 Gemini 模型（Carbon 与 Neon）上开始上线防护措施。防护旨在阻止 Gemini 破解常用密码方案或削弱密码学难度假设，但网络安全防御者仍可用其迁移至后量子密码、加固软件，学术研究与数学证明辅助也不受影响。",
+          "source": "Google DeepMind Blog（RSS）",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "links": [
+            {
+              "href": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "label": "Google DeepMind 为 Gemini 上线密码分析防护"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "论文研究",
+      "count_label": "2 条",
+      "items": [
+        {
+          "title": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+          "summary": "OpenAI 于 12 月 25 日在官方 GitHub 数学仓库上传多篇预印本，宣称证明了强 BSD 猜想以及数域上阿贝尔簇版本的 BSD 猜想，附 Lean 形式化证明文件。",
+          "source": "IT之家·人工智能",
+          "url": "https://www.ithome.com/1/048/260.htm",
+          "links": [
+            {
+              "href": "https://www.ithome.com/1/048/260.htm",
+              "label": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天"
+            }
+          ]
+        },
+        {
+          "title": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
+          "summary": "Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history.md。",
+          "source": "X Greg Brockman (@gdb)",
+          "url": "https://x.com/gdb/status/2137109245749575957",
+          "links": [
+            {
+              "href": "https://x.com/gdb/status/2137109245749575957",
+              "label": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "技巧与观点",
+      "count_label": "2 条",
+      "items": [
+        {
+          "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+          "summary": "Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。",
+          "source": "X Addy Osmani (@addyosmani)",
+          "url": "https://x.com/addyosmani/status/2137071457217786299",
+          "links": [
+            {
+              "href": "https://x.com/addyosmani/status/2137071457217786299",
+              "label": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词"
+            }
+          ]
+        },
+        {
+          "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+          "summary": "Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。",
+          "source": "X Boris Cherny (@bcherny)",
+          "url": "https://x.com/bcherny/status/2136982002243101156",
+          "links": [
+            {
+              "href": "https://x.com/bcherny/status/2136982002243101156",
+              "label": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
