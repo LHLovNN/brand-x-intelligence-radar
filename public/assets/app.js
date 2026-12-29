@@ -36,7 +36,7 @@ const state = {
   allExpandedDates: new Set(),
   featuredFilter: "all",
   featuredExpandedDates: new Set(),
-  navCollapsedGroups: new Set(),
+  navCollapsedGroups: new Set(["monitor"]),
   routeScrollPositions: {},
   lastRouteKey: "",
   conversationContexts: new Map(),
@@ -147,7 +147,7 @@ function aliasNumber(target, oldKey, newKey) {
 }
 
 async function init() {
-  if (!window.location.hash) window.history.replaceState(null, "", "#/platform/xiaohongshu");
+  if (!window.location.hash) window.history.replaceState(null, "", "#/diting/ai-daily");
   state.overview = emptyOverviewPayload();
   state.daily = emptyDailyPayload();
   state.dailyIndex = { items: [] };
@@ -654,7 +654,7 @@ function emptyDitingDigestIndex() {
 }
 
 function route() {
-  const hash = window.location.hash || "#/platform/xiaohongshu";
+  const hash = window.location.hash || "#/diting/ai-daily";
   const parts = hash.replace(/^#\/?/, "").split("/").filter(Boolean);
   if (parts[0] === "platform" && parts[1] === "xiaohongshu") return { name: "xiaohongshu" };
   if (parts[0] === "diting" && parts[1] === "ai-daily") return { name: "aiDaily" };
@@ -664,7 +664,7 @@ function route() {
   if (parts[0] === "source-status") return { name: "settings" };
   if (parts[0] === "competitor") return { name: "daily" };
   if (parts[0] === "overview") return { name: "overview" };
-  return { name: parts[0] || "xiaohongshu" };
+  return { name: parts[0] || "aiDaily" };
 }
 
 function render() {

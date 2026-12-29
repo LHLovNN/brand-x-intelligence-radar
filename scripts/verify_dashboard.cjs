@@ -85,7 +85,16 @@ async function main() {
   });
   page.on("console", (message) => {
     const text = message.text();
-    if (message.type() === "error" && !isIgnorableConsoleError(text)) errors.push(text);
+    const messageUrl = message.location()?.url || "";
+    let isExternalNetworkError = false;
+    if (message.type() === "error" && /^Failed to load resource: net::ERR_/i.test(text) && messageUrl) {
+      try {
+        isExternalNetworkError = new URL(messageUrl).origin !== origin;
+      } catch {
+        isExternalNetworkError = false;
+      }
+    }
+    if (message.type() === "error" && !isIgnorableConsoleError(text) && !isExternalNetworkError) errors.push(text);
   });
 
   let xiaohongshuIndexAttempts = 0;
@@ -99,11 +108,38 @@ async function main() {
   });
 
   await page.goto(origin, { waitUntil: "domcontentloaded" });
+  await page.waitForSelector(".diting-digest-feed", { timeout: 5000 });
+  await page.waitForSelector(".diting-card", { timeout: 5000 });
+  await page.waitForSelector('[data-route="aiDaily"].active', { timeout: 5000 });
+  if ((await page.evaluate(() => window.location.hash)) !== "#/diting/ai-daily") {
+    throw new Error(`Expected AI daily as the default route, got ${await page.evaluate(() => window.location.hash)}`);
+  }
+  const platformNavOrder = (await page.locator('[data-nav-group="platform"] .nav-children a').allTextContents())
+    .map((text) => text.trim());
+  if (platformNavOrder.join("|") !== "AI日报|TG日报|小红书") {
+    throw new Error(`Unexpected platform navigation order: ${platformNavOrder.join("|")}`);
+  }
+  if (!(await page.locator('[data-nav-group="monitor"].is-collapsed').count())) {
+    throw new Error("Brand monitoring navigation should be collapsed by default");
+  }
+  if ((await page.locator('[data-nav-toggle="monitor"]').getAttribute("aria-expanded")) !== "false") {
+    throw new Error("Brand monitoring toggle should report aria-expanded=false by default");
+  }
+  if (xiaohongshuIndexAttempts !== 0) {
+    throw new Error(`Default AI daily route loaded Xiaohongshu data eagerly (${xiaohongshuIndexAttempts} requests)`);
+  }
+  if (requestedPaths.some((value) => /dashboard-data\/(?:daily\/latest|latest|competitor|source-status)\.json$/.test(value))) {
+    throw new Error("Default AI daily route loaded brand-monitoring data eagerly");
+  }
+  await page.screenshot({ path: path.join(outDir, "ai-daily-default.png"), fullPage: true });
+
+  await page.click('a[href="#/platform/xiaohongshu"]');
   await page.waitForSelector(".page-hero", { timeout: 5000 });
   await page.waitForSelector(".featured-date-group", { timeout: 5000 });
+  await page.waitForSelector('[data-route="xiaohongshu"].active', { timeout: 5000 });
   if (xiaohongshuIndexAttempts !== 3) throw new Error(`Expected 3 Xiaohongshu index attempts, got ${xiaohongshuIndexAttempts}`);
   if (requestedPaths.some((value) => /dashboard-data\/(?:daily\/latest|latest|competitor|source-status)\.json$/.test(value))) {
-    throw new Error("Default Xiaohongshu route loaded brand-monitoring data eagerly");
+    throw new Error("Xiaohongshu route loaded brand-monitoring data eagerly");
   }
   await page.screenshot({ path: path.join(outDir, "xiaohongshu-default.png"), fullPage: true });
   await page.unroute("**/dashboard-data/platform-trends/xiaohongshu/index.json");
@@ -128,6 +164,8 @@ async function main() {
   await page.waitForSelector(".conversation-post", { timeout: 5000 });
   await page.click(".conversation-drawer-close");
 
+  await page.click('[data-nav-toggle="monitor"]');
+  await page.waitForSelector('[data-nav-group="monitor"]:not(.is-collapsed)', { timeout: 5000 });
   await page.click('a[href="#/overview"]');
   await page.waitForSelector(".page-hero", { timeout: 5000 });
   await page.waitForSelector(".featured-date-group", { timeout: 5000 });
