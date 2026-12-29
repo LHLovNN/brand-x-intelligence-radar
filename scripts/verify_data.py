@@ -226,11 +226,52 @@ def verify_diting_digests() -> None:
                 if kind == "tg":
                     verify_tg_digest_item_quality(item, f"{kind}:{latest_date}")
 
+    verify_diting_search_indexes(index)
+
     for detail_path in (DATA / "dt-digests" / "daily" / "tg").glob("*.json"):
         detail = load(detail_path)
         for section in detail.get("sections") or []:
             for item in section.get("items") or []:
                 verify_tg_digest_item_quality(item, f"tg:{detail.get('date') or detail_path.stem}")
+
+
+def verify_diting_search_indexes(index: dict) -> None:
+    root = DATA / "dt-digests" / "search"
+    for kind in ("ai", "tg"):
+        manifest_path = root / kind / "manifest.json"
+        assert_true(manifest_path.exists(), f"diting search manifest missing for {kind}")
+        manifest = load(manifest_path)
+        assert_true(manifest.get("schema_version") == 1, f"diting search manifest schema mismatch for {kind}")
+        assert_true(manifest.get("kind") == kind, f"diting search manifest kind mismatch for {kind}")
+        shards = manifest.get("shards") or []
+        total_items = 0
+        total_dates: set[str] = set()
+        refs: set[str] = set()
+        for shard in shards:
+            shard_path = ROOT / "public" / str(shard.get("path") or "")
+            assert_true(shard_path.exists(), f"diting search shard missing for {kind}:{shard.get('id')}")
+            payload = load(shard_path)
+            assert_true(payload.get("kind") == kind, f"diting search shard kind mismatch for {kind}:{shard.get('id')}")
+            items = payload.get("items") or []
+            assert_true(len(items) == shard.get("item_count"), f"diting search shard count mismatch for {kind}:{shard.get('id')}")
+            assert_true(items, f"diting search shard should not be empty for {kind}:{shard.get('id')}")
+            shard_dates = {str(item.get("date") or "") for item in items}
+            assert_true(min(shard_dates) == shard.get("start_date") and max(shard_dates) == shard.get("end_date"), f"diting search shard date range mismatch for {kind}:{shard.get('id')}")
+            for record in items:
+                assert_true(str(record.get("ref") or "").startswith(f"{kind}:"), f"diting search record ref missing for {kind}:{shard.get('id')}")
+                assert_true(record.get("ref") not in refs, f"duplicate diting search ref: {record.get('ref')}")
+                refs.add(record.get("ref"))
+                assert_true(record.get("date") and record.get("section"), f"diting search record metadata missing for {kind}:{shard.get('id')}")
+            total_items += len(items)
+            total_dates.update(shard_dates)
+        assert_true(total_items == manifest.get("total_items"), f"diting search total item mismatch for {kind}")
+        assert_true(len(total_dates) == manifest.get("total_dates"), f"diting search total date mismatch for {kind}")
+        expected_items = sum(
+            int(entry.get("item_count") or 0)
+            for entry in index.get("items") or []
+            if entry.get("kind") == kind and entry.get("detail_available")
+        )
+        assert_true(total_items == expected_items, f"diting search index is out of sync with daily details for {kind}")
 
 
 def verify_tg_digest_item_quality(item, label: str) -> None:
@@ -366,6 +407,7 @@ def verify_lightweight_data_bundle(bundle_path: Path) -> None:
         re.compile(r"^dashboard-data/daily/\d{4}-\d{2}-\d{2}\.json$"),
         re.compile(r"^dashboard-data/platform-trends/[^/]+/daily/"),
         re.compile(r"^dashboard-data/dt-digests/daily/"),
+        re.compile(r"^dashboard-data/dt-digests/search/"),
     ]
     for key in bundle:
         assert_true(

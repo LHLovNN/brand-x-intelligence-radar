@@ -10,7 +10,7 @@ import re
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
@@ -35,6 +35,8 @@ configure_outbound_network()
 DEFAULT_BASE_URL = "https://codew1028.github.io/dt"
 DEFAULT_DETAIL_DAYS = 60
 DEFAULT_BUNDLE_DETAIL_DAYS = 7
+SEARCH_INDEX_SCHEMA_VERSION = 1
+SEARCH_SHARD_MAX_ITEMS = 600
 STRUCTURED_TG_JSON_START_DATE = "2026-08-19"
 KIND_LABELS = {
     "ai": "AI 日报",
@@ -154,6 +156,7 @@ def main() -> None:
 
     index = build_digest_index(entries, generated_at, base_url, args.detail_days)
     write_json(str(target / "index.json"), index)
+    build_diting_search_indexes(target, entries, generated_at)
     if not shared_asset_rebuild_deferred():
         update_data_bundle(output_dir)
         refresh_index_asset_versions(output_dir.parent / "index.html", asset_cache_token(index["latest_date"] or "dt-digests", generated_at))
@@ -1035,6 +1038,141 @@ def build_digest_index(entries: list[dict[str, Any]], generated_at: str, base_ur
         kind: next((entry["date"] for entry in entries if entry["kind"] == kind), "")
         for kind in KIND_LABELS
     }
+
+
+def build_diting_search_indexes(target: Path, entries: list[dict[str, Any]], generated_at: str) -> None:
+    for kind in KIND_LABELS:
+        kind_dir = target / "search" / kind
+        kind_dir.mkdir(parents=True, exist_ok=True)
+        dates = sorted(
+            {
+                str(entry.get("date") or "")
+                for entry in entries
+                if entry.get("kind") == kind and entry.get("detail_available") and entry.get("date")
+            },
+            reverse=True,
+        )
+        records: list[dict[str, Any]] = []
+        for date_text in dates:
+            daily_path = target / "daily" / kind / f"{date_text}.json"
+            if not daily_path.exists():
+                continue
+            try:
+                daily = json.loads(daily_path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError):
+                continue
+            records.extend(build_diting_search_records(kind, date_text, daily))
+
+        groups: list[tuple[str, list[dict[str, Any]]]] = []
+        for record in records:
+            week = search_week_start(record["date"])
+            if not groups or groups[-1][0] != week:
+                groups.append((week, []))
+            groups[-1][1].append(record)
+
+        shards: list[dict[str, Any]] = []
+        written_files: set[str] = set()
+        for week, week_records in groups:
+            for part, start in enumerate(range(0, len(week_records), SEARCH_SHARD_MAX_ITEMS), start=1):
+                chunk = week_records[start:start + SEARCH_SHARD_MAX_ITEMS]
+                shard_id = f"{week}-{part:02d}"
+                filename = f"{shard_id}.json"
+                write_json(
+                    str(kind_dir / filename),
+                    {
+                        "schema_version": SEARCH_INDEX_SCHEMA_VERSION,
+                        "kind": kind,
+                        "shard_id": shard_id,
+                        "week_start": week,
+                        "generated_at": generated_at,
+                        "items": chunk,
+                    },
+                )
+                written_files.add(filename)
+                shards.append(
+                    {
+                        "id": shard_id,
+                        "path": f"dashboard-data/dt-digests/search/{kind}/{filename}",
+                        "start_date": min(record["date"] for record in chunk),
+                        "end_date": max(record["date"] for record in chunk),
+                        "item_count": len(chunk),
+                        "date_count": len({record["date"] for record in chunk}),
+                    }
+                )
+
+        for stale in kind_dir.glob("*.json"):
+            if stale.name != "manifest.json" and stale.name not in written_files:
+                stale.unlink()
+
+        manifest = {
+            "schema_version": SEARCH_INDEX_SCHEMA_VERSION,
+            "kind": kind,
+            "generated_at": generated_at,
+            "latest_date": max((record["date"] for record in records), default=""),
+            "total_items": len(records),
+            "total_dates": len({record["date"] for record in records}),
+            "facets": {
+                "sections": sorted({record["section"] for record in records if record["section"]}) if kind == "ai" else [],
+                "channels": sorted({record["source"] for record in records if record["source"]}) if kind == "tg" else [],
+            },
+            "shards": shards,
+        }
+        write_json(str(kind_dir / "manifest.json"), manifest)
+
+
+def build_diting_search_records(kind: str, date_text: str, daily: dict[str, Any]) -> list[dict[str, Any]]:
+    records: list[dict[str, Any]] = []
+    flat_index = 0
+    for section in daily.get("sections") or []:
+        section_title = " ".join(str(section.get("title") or "日报内容").split()).strip()
+        for item in section.get("items") or []:
+            if not isinstance(item, dict):
+                continue
+            title = str(item.get("title") or "").strip()
+            summary = str(item.get("summary") or "").strip()
+            records.append(
+                {
+                    "ref": f"{kind}:{date_text}:{flat_index}",
+                    "date": date_text,
+                    "section": section_title,
+                    "source": search_item_source(kind, item),
+                    "channel": " ".join(str(item.get("channel") or "").split()).strip(),
+                    "time": " ".join(str(item.get("time") or "").split()).strip(),
+                    "title": title,
+                    "summary": summary,
+                    "links": search_item_links(item),
+                }
+            )
+            flat_index += 1
+    return records
+
+
+def search_item_source(kind: str, item: dict[str, Any]) -> str:
+    if kind == "tg":
+        raw = item.get("channel_name") or item.get("channelName") or item.get("channel") or item.get("source") or ""
+    else:
+        raw = item.get("source") or item.get("channel") or ""
+    return " ".join(str(raw).split()).strip()
+
+
+def search_item_links(item: dict[str, Any]) -> list[str]:
+    values: list[str] = []
+    for link in item.get("links") or []:
+        if isinstance(link, dict):
+            value = " ".join(str(part or "").strip() for part in (link.get("label"), link.get("href")) if part).strip()
+        else:
+            value = str(link or "").strip()
+        if value:
+            values.append(value)
+    return values
+
+
+def search_week_start(date_text: str) -> str:
+    try:
+        parsed = datetime.strptime(date_text, "%Y-%m-%d").date()
+    except ValueError:
+        return date_text[:7] or "unknown"
+    return (parsed - timedelta(days=parsed.weekday())).isoformat()
     latest_date = max([date for date in latest.values() if date] or [""])
     return {
         "generated_at": generated_at,

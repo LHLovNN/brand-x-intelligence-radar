@@ -15,6 +15,24 @@ const outDir = path.join(root, "qa-artifacts", "screenshots");
 const localBrowserCandidates = [
   process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE,
 ].filter(Boolean);
+const HISTORICAL_FIXTURE_DATE = "2026-10-20";
+
+function loadPublicJson(relativePath) {
+  return JSON.parse(fs.readFileSync(path.join(root, "public", relativePath), "utf8"));
+}
+
+function historicalFixtureQuery(kind) {
+  const fixture = loadPublicJson(`dashboard-data/dt-digests/daily/${kind}/${HISTORICAL_FIXTURE_DATE}.json`);
+  for (const section of fixture.sections || []) {
+    for (const item of section.items || []) {
+      const title = String(item.title || "").replace(/\s+/g, " ").trim();
+      if (title.length >= 6) return title;
+      const summary = String(item.summary || "").replace(/\s+/g, " ").trim();
+      if (summary.length >= 8) return summary.slice(0, 28);
+    }
+  }
+  throw new Error(`No historical fixture text found for ${kind}:${HISTORICAL_FIXTURE_DATE}`);
+}
 
 function isIgnorableConsoleError(text) {
   return /^Failed to load resource: the server responded with a status of (?:403|404|503)/i.test(String(text || ""));
@@ -132,6 +150,26 @@ async function main() {
     throw new Error("Default AI daily route loaded brand-monitoring data eagerly");
   }
   await page.screenshot({ path: path.join(outDir, "ai-daily-default.png"), fullPage: true });
+
+  if (requestedPaths.some((value) => value.includes("/dashboard-data/dt-digests/search/"))) {
+    throw new Error("Default AI daily route loaded the history search index eagerly");
+  }
+  const aiHistoryQuery = historicalFixtureQuery("ai");
+  await page.click('[data-dt-history-toggle="ai"]');
+  await page.waitForSelector('[data-dt-history-panel="ai"]', { timeout: 5000 });
+  const aiHistoryInput = page.locator('[data-dt-history-input="ai"]');
+  await aiHistoryInput.fill(aiHistoryQuery);
+  await aiHistoryInput.press("Enter");
+  const aiHistoryResult = page.locator(`[data-dt-history-results="ai"] [data-dt-history-jump][data-dt-history-date="${HISTORICAL_FIXTURE_DATE}"]`);
+  await aiHistoryResult.waitFor({ state: "visible", timeout: 15000 });
+  if (!requestedPaths.some((value) => value.includes("/dashboard-data/dt-digests/search/ai/"))) {
+    throw new Error("AI history search did not load search shards");
+  }
+  const aiHistoryFacetCount = await page.locator('[data-dt-history-facet="ai"] option').count();
+  if (aiHistoryFacetCount <= 1) throw new Error("AI history search did not expose section facets");
+  await page.screenshot({ path: path.join(outDir, "diting-history-search.png"), fullPage: true });
+  await aiHistoryResult.click();
+  await page.waitForSelector(".diting-card.search-target", { timeout: 5000 });
 
   await page.click('a[href="#/platform/xiaohongshu"]');
   await page.waitForSelector(".page-hero", { timeout: 5000 });
@@ -252,6 +290,18 @@ async function main() {
   const afterCommentRequests = requestedPaths.filter((value) => value.includes("/dashboard-data/lazy/tg-replies/")).length;
   if (afterCommentRequests <= beforeCommentRequests) throw new Error("TG comments were not loaded lazily from a separate payload");
   await page.click(".conversation-drawer-close");
+  const tgHistoryQuery = historicalFixtureQuery("tg");
+  await page.click('[data-dt-history-toggle="tg"]');
+  await page.waitForSelector('[data-dt-history-panel="tg"]', { timeout: 5000 });
+  const tgHistoryInput = page.locator('[data-dt-history-input="tg"]');
+  await tgHistoryInput.fill(tgHistoryQuery);
+  await tgHistoryInput.press("Enter");
+  const tgHistoryResult = page.locator(`[data-dt-history-results="tg"] [data-dt-history-jump][data-dt-history-date="${HISTORICAL_FIXTURE_DATE}"]`);
+  await tgHistoryResult.waitFor({ state: "visible", timeout: 15000 });
+  const tgHistoryFacetCount = await page.locator('[data-dt-history-facet="tg"] option').count();
+  if (tgHistoryFacetCount <= 1) throw new Error("TG history search did not expose channel facets");
+  await tgHistoryResult.click();
+  await page.waitForSelector(".tg-digest-card.search-target", { timeout: 5000 });
   await page.screenshot({ path: path.join(outDir, "tg-daily.png"), fullPage: true });
 
   await page.click('a[href="#/daily"]');

@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
+import json
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from scripts import sync_dt_digests as sync_module
 from scripts.sync_dt_digests import (
+    build_diting_search_indexes,
     clean_tg_markdown_links,
     details_to_sync,
     merge_targeted_digest_entries,
@@ -180,6 +184,68 @@ def main() -> None:
     assert tg_reply_policy_reason("要几把完蛋了") == "blocked"
     assert tg_reply_policy_reason("印度人加 AI 配合起来，简直是灾难") == "blocked"
     assert tg_reply_policy_reason("这是正常的技术讨论") is None
+
+    with tempfile.TemporaryDirectory() as temporary:
+        target = Path(temporary) / "dt-digests"
+        ai_dir = target / "daily" / "ai"
+        ai_dir.mkdir(parents=True)
+        daily_payloads = {
+            "2026-12-29": {
+                "date": "2026-12-29",
+                "sections": [
+                    {
+                        "title": "模型发布",
+                        "items": [
+                            {"title": "新模型发布", "summary": "第一条内容", "source": "来源A", "links": []},
+                            {"title": "第二条", "summary": "第二条内容", "source": "来源B", "links": [{"label": "链接", "href": "https://example.test/a"}]},
+                        ],
+                    }
+                ],
+            },
+            "2026-12-28": {
+                "date": "2026-12-28",
+                "sections": [{"title": "观点", "items": [{"title": "第三条", "summary": "第三条内容"}]}],
+            },
+            "2026-12-20": {
+                "date": "2026-12-20",
+                "sections": [{"title": "观点", "items": [{"title": "旧内容", "summary": "旧内容摘要"}]}],
+            },
+        }
+        for date_text, payload in daily_payloads.items():
+            (ai_dir / f"{date_text}.json").write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+        entries = [
+            {"kind": "ai", "date": date_text, "detail_available": True}
+            for date_text in sorted(daily_payloads, reverse=True)
+        ]
+        stale_dir = target / "search" / "ai"
+        stale_dir.mkdir(parents=True)
+        (stale_dir / "stale.json").write_text("{}", encoding="utf-8")
+
+        original_max = sync_module.SEARCH_SHARD_MAX_ITEMS
+        sync_module.SEARCH_SHARD_MAX_ITEMS = 2
+        try:
+            build_diting_search_indexes(target, entries, "2026-12-29T00:00:00Z")
+        finally:
+            sync_module.SEARCH_SHARD_MAX_ITEMS = original_max
+
+        manifest = json.loads((stale_dir / "manifest.json").read_text(encoding="utf-8"))
+        assert manifest["schema_version"] == 1
+        assert manifest["total_items"] == 4
+        assert manifest["total_dates"] == 3
+        assert set(manifest["facets"]["sections"]) == {"观点", "模型发布"}
+        assert manifest["facets"]["channels"] == []
+        assert len(manifest["shards"]) == 3
+        assert manifest["shards"][0]["start_date"] == "2026-12-29"
+        assert manifest["shards"][0]["end_date"] == "2026-12-29"
+        assert manifest["shards"][0]["item_count"] == 2
+        assert manifest["shards"][1]["end_date"] == "2026-12-28"
+        assert manifest["shards"][-1]["end_date"] == "2026-12-20"
+        first_shard = json.loads((target / "search" / "ai" / "2026-12-28-01.json").read_text(encoding="utf-8"))
+        assert first_shard["items"][0]["ref"] == "ai:2026-12-29:0"
+        assert first_shard["items"][0]["source"] == "来源A"
+        assert first_shard["items"][1]["ref"] == "ai:2026-12-29:1"
+        assert first_shard["items"][1]["links"] == ["链接 https://example.test/a"]
+        assert not (stale_dir / "stale.json").exists()
     print("Diting sync tests passed.")
 
 

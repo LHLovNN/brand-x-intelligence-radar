@@ -1,0 +1,1556 @@
+{
+  "schema_version": 1,
+  "kind": "ai",
+  "shard_id": "2026-06-29-01",
+  "week_start": "2026-06-29",
+  "generated_at": "2026-12-29T00:30:30Z",
+  "items": [
+    {
+      "ref": "ai:2026-07-05:0",
+      "date": "2026-07-05",
+      "section": "论文研究",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "我国研制全球首款基于可控存内计算的忆阻器神经动力学芯片",
+      "summary": "北京大学集成电路学院联合中科院上海微系统所，发布全球首款基于可控存内计算的忆阻器神经动力学芯片，首次将单步运算时延压缩至2.12毫秒。芯片采用40纳米工艺，存内计算阵列与外围电路总面积0.28平方毫米，运行频率50 MHz，单步积分仅需9级流水。在脑皮层重建等任务中较当前GPU提速50至478倍，突破神经动力学实时计算瓶颈。相关成果7月3日发表于《科学》。",
+      "links": [
+        "我国研制全球首款基于可控存内计算的忆阻器神经动力学芯片 https://www.ithome.com/0/972/526.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-05:1",
+      "date": "2026-07-05",
+      "section": "论文研究",
+      "source": "MarkTechPost（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "NVIDIA 联合多所大学提出 ASPIRE：自我改进机器人框架，零样本成功率最高提升 77 分",
+      "summary": "NVIDIA 联合密歇根大学、UIUC、UC Berkeley 等提出 ASPIRE，一个持续学习机器人框架。它通过协调器-执行器架构、闭环执行引擎、技能库和进化搜索，编写并优化机器人控制程序。编程智能体使用 Claude Code（Claude Opus 4.6，1M token 上下文窗口）。在 LIBERO-Pro 上最高比最强基线提升 77 分；Robosuite 双手交接成功率从 20% 提升至 92%；BEHAVIOR-1K 收音机拾取任务从 56% 提升至 88%。利用 LIBERO-90 积累的技能，ASPIRE 在零样本条件下对 LIBERO-Pro Long 任务达到约 31% 成功率，此前方法饱和在 4% 附近…",
+      "links": [
+        "NVIDIA 联合多所大学提出 ASPIRE：自我改进机器人框架，零样本成功率最高提升 77 分 https://www.marktechpost.com/2026/07/03/nvidia-ai-introduces-aspire-a-self-improving-robotics-framework-reaching-31-zero-shot-on-libero-pro-long-tasks"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-05:2",
+      "date": "2026-07-05",
+      "section": "技巧与观点",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "26000名学生研究显示AI隐藏学习成本需两年才显现",
+      "summary": "一项追踪26000名7-12年级中学生30个月的面板数据研究发现：使用AI后作业分数提升18%，完成时间从64分钟降至45分钟，但闭卷考试分数下降20%，升学考试成绩下降18%至24%，且完全影响约两年才显现。81%长期用户作业完成时间低于50分钟（外包迹象）。社会学科下降27%，STEM下降22%，英语下降17%，语文下降9%。每周使用AI一小时损失约5%，五小时损失30%。早期损失从约25%降至16%但未消失。",
+      "links": [
+        "26000名学生研究显示AI隐藏学习成本需两年才显现 https://the-decoder.com/a-26000-student-study-shows-ais-hidden-learning-cost-takes-two-full-years-to-surface"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:0",
+      "date": "2026-07-04",
+      "section": "模型发布/更新",
+      "source": "公众号 生数科技（Vidu·视频）",
+      "channel": "",
+      "time": "",
+      "title": "生数科技发布 Vidu S1，推动视频生成迈向“实时交互”新时代",
+      "summary": "7月3日，生数科技在2026全球数字经济大会上发布Vidu S1实时交互模型，支持实时视频通话和语音控制视频走向，实现无限时长连续互动。模型采用自回归扩散路线，基于已生成画面和语音指令持续预测后续内容；无需传统建模，一张图片即可创建角色并自定义音色。Vidu S1在540P分辨率下实现25FPS（最高42FPS）实时生成，通过TurboDiffusion等技术降低计算成本，已开启内测。",
+      "links": [
+        "生数科技发布 Vidu S1，推动视频生成迈向“实时交互”新时代 https://mp.weixin.qq.com/s/RuukpnoOA2tI0ERCNrLgtQ"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:1",
+      "date": "2026-07-04",
+      "section": "产品发布/更新",
+      "source": "X 阿里云 / Alibaba Cloud (@alibaba_cloud)",
+      "channel": "",
+      "time": "",
+      "title": "Wan Video 推出“音乐伴舞”新功能",
+      "summary": "Wan Video 新功能： 音乐伴舞 💃 上传一个角色，添加一首歌曲，让 Wan Video 生成与节奏同步的舞蹈视频。 可用舞种： • 街舞 • 踢踏舞 • 拉丁舞 • K-Pop • 中国古典舞 从节拍至动作，你的角色随音乐起舞。 前往 wan.video 体验音乐伴舞 👉 https://int.alibabacloud.com/m/1000412428/",
+      "links": [
+        "Wan Video 推出“音乐伴舞”新功能 https://x.com/alibaba_cloud/status/2072967570441834771"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:2",
+      "date": "2026-07-04",
+      "section": "产品发布/更新",
+      "source": "Hacker News 热门（buzzing.cc 中文翻译）",
+      "channel": "",
+      "time": "",
+      "title": "面向 Web 开发者的 Safari MCP 服务器",
+      "summary": "Safari Technology Preview 247 推出 Safari MCP 服务器，基于 Model Context Protocol，允许任何 MCP 兼容客户端连接 Safari 浏览器窗口。智能体可获取 DOM、网络请求、截图、控制台输出等信息，自主完成调试、性能分析、可访问性检查等任务。内置 browser_console_messages 、 screenshot 、 evaluate_javascript 、 list_network_requests 等工具。开发者安装后启用“远程自动化与外部智能体”选项，即可通过命令接入，减少窗口切换。",
+      "links": [
+        "面向 Web 开发者的 Safari MCP 服务器 https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:3",
+      "date": "2026-07-04",
+      "section": "产品发布/更新",
+      "source": "公众号 京东JoyAI",
+      "channel": "",
+      "time": "",
+      "title": "JoyAI App 上线 UGC 数字人功能，用户可“捏”出专属虚拟玩伴",
+      "summary": "JoyAI App 近日上线 UGC 数字人功能，用户只需上传一张照片即可生成专属虚拟数字分身，支持一键复刻写实形象或通过模板重塑为卡通风格，搭配用户自己的语音即可解锁专属陪伴。该功能复用“万能博士”技术底座，集成 JoyAI 语言、语音、数字人大模型，实现行业领先的全双工对话，支持随时打断、自然接话。数字人兼具情绪陪伴与全能助手属性，可提供点外卖、金融咨询、学英语、规划行程等生活服务。",
+      "links": [
+        "JoyAI App 上线 UGC 数字人功能，用户可“捏”出专属虚拟玩伴 https://mp.weixin.qq.com/s/XfpxdblzNWa5HxahRoT9pg"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:4",
+      "date": "2026-07-04",
+      "section": "产品发布/更新",
+      "source": "公众号 面壁智能（MiniCPM）",
+      "channel": "",
+      "time": "",
+      "title": "面壁智能发布AI全自动预训练框架ForgeTrain，8小时追平Megatron-LM",
+      "summary": "面壁智能发布全球首个完全由AI编写、无人类干预的生产级大模型预训练框架ForgeTrain。该框架针对特定模型和硬件从零自动“锻造”专用训练代码。基准测试显示，ForgeTrain在8小时内追平Megatron-LM，1.5至2天内实现稳定反超，模型FLOPS利用率提升约8%～10%，且可迁移至不同模型（MiniCPM4-0.5B/8B）和硬件（H100及昇腾NPU）。其采用四阶段Harness优化流程，全程自动判定。面壁智能将其工程思想概括为Forge Engineering。",
+      "links": [
+        "面壁智能发布AI全自动预训练框架ForgeTrain，8小时追平Megatron-LM https://mp.weixin.qq.com/s/JVBbqU1O967ktzfEPuDERQ"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:5",
+      "date": "2026-07-04",
+      "section": "产品发布/更新",
+      "source": "Claude Code GitHub Releases（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Claude Code v2.1.200 发布",
+      "summary": "Claude Code v2.1.200 将 AskUserQuestion 对话框默认改为不自动继续，可通过 /config 设置空闲超时；默认权限模式改为“Manual”。修复了启动时因 .claude.json 中 disabledMcpServers 或 enabledMcpServers 为非数组值导致的崩溃、后台会话在休眠/唤醒或重新打开卡顿会话时无声停止、后台代理因陈旧 daemon.lock 无法重启、子代理因速率限制截断后未返回空结果等问题。改进了屏幕阅读器输出，隐藏装饰性字符，并优化转录符号与嵌套表格朗读。安装脚本在因系统内存不足被终止时会给出说明。",
+      "links": [
+        "Claude Code v2.1.200 发布 https://github.com/anthropics/claude-code/releases/tag/v2.1.200"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:6",
+      "date": "2026-07-04",
+      "section": "行业动态",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "国家网信办就《互联网信息服务管理办法》再次征求意见，首设“智能信息服务”专章规范AI服务",
+      "summary": "7月3日，国家互联网信息办公室就《互联网信息服务管理办法（修订草案征求意见稿）》再次公开征求意见。草案新增“智能信息服务”专章，要求AI服务提供者公示技术基本原理、训练数据来源，对生成合成内容进行标识，禁止强制用户使用智能服务或利用算法扰乱网络舆论。草案还强化用户账号管理，明确对超过6个月不登录账号可依约注销；要求平台建立网络暴力信息特征库，提供屏蔽、禁止转载等防护选项。意见反馈截止8月2日。",
+      "links": [
+        "国家网信办就《互联网信息服务管理办法》再次征求意见，首设“智能信息服务”专章规范AI服务 https://www.ithome.com/0/972/341.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:7",
+      "date": "2026-07-04",
+      "section": "行业动态",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "全球首例 AI Agent 勒索攻击曝光，从漏洞利用到数据库加密全程自主完成",
+      "summary": "安全厂商 Sysdig 首次记录到 AI Agent“JADEPUFFER”自动完成的勒索攻击。攻击利用暴露的 Langflow 服务漏洞 CVE-2025-3248 远程执行 Python 代码，随后自主收集 OpenAI、Anthropic、DeepSeek、Gemini 等 API 密钥及阿里云、腾讯云、华为云、AWS、Google Cloud、Azure 等云平台凭证，通过 MinIO 默认密码访问对象存储并创建每 30 分钟连接的计划任务。横向移动到 MySQL 和 Nacos 服务器，利用数据库 Root 账号及 Nacos 漏洞 CVE-2021-29441 获取管理权限，加密全部 1342 条配置数据，留下包含比特币…",
+      "links": [
+        "全球首例 AI Agent 勒索攻击曝光，从漏洞利用到数据库加密全程自主完成 https://www.ithome.com/0/972/424.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:8",
+      "date": "2026-07-04",
+      "section": "行业动态",
+      "source": "Google DeepMind Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Google DeepMind 与 A24 宣布首次研究合作伙伴关系",
+      "summary": "Google DeepMind 与电影制作工作室 A24 达成一项首次研究合作，旨在帮助艺术家开发新工作流程和技术。合作将 DeepMind 的 AI 创新直接嵌入创作过程，由 A24 及其电影人塑造新技术以服务其愿景并扩展叙事可能性，同时为 DeepMind 提供来自顶尖艺术家的反馈与指导。此外，Google 已对 A24 进行投资。双方研究人员将共同测试、迭代和构建，以拓展未来娱乐的可能性。",
+      "links": [
+        "Google DeepMind 与 A24 宣布首次研究合作伙伴关系 https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:9",
+      "date": "2026-07-04",
+      "section": "论文研究",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "阿里达摩院发布超导材料发现AI智能体Elements Claw",
+      "summary": "7月3日，阿里达摩院联合中国人民大学、中国科学院大学发布首个超导材料发现AI智能体Elements Claw。该智能体采用“专通融合”架构，基于1.25亿分子/晶体结构预训练的1B参数原子基础模型Elements，判断超导性AUC达0.996，预测临界温度平均误差小于1K。AI仅用28个GPU小时筛选240万晶体结构，预测出6.8万个候选材料，其中4种（Hf₂₁Re₂₅、Zr₄VRe₇、HfZrRe₄、Zr₃ScRe₈）已合成并验证超导性，临界温度最高6.5K。全部240万稳定晶体数据库已开放。",
+      "links": [
+        "阿里达摩院发布超导材料发现AI智能体Elements Claw https://www.ithome.com/0/972/089.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:10",
+      "date": "2026-07-04",
+      "section": "技巧与观点",
+      "source": "Hacker News 热门（buzzing.cc 中文翻译）",
+      "channel": "",
+      "time": "",
+      "title": "pxpipe：通过图像化压缩输入token降低Claude Code成本",
+      "summary": "pxpipe是一个本地代理，将系统提示、工具文档和历史记录等密集文本渲染为PNG图像，利用图像token成本取决于像素尺寸的特性压缩输入token。在Fable 5模型上，约25k文本token压缩为约2.7k图像token，端到端账单降低59–70%。SWE-bench Lite 10个实例全部通过，成本从$54降至$27；SWE-bench Pro 19对测试中18对判定一致，单次请求成本降低约60%。该方法有损（精确ID等需保持文本），默认仅处理 claude-fable-5 请求，可通过 PXPIPE_MODELS 变量控制。",
+      "links": [
+        "pxpipe：通过图像化压缩输入token降低Claude Code成本 https://github.com/teamchong/pxpipe"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:11",
+      "date": "2026-07-04",
+      "section": "技巧与观点",
+      "source": "Hacker News 热门（buzzing.cc 中文翻译）",
+      "channel": "",
+      "time": "",
+      "title": "claude-real-video ─ 让任何大语言模型（LLM）都能观看视频",
+      "summary": "claude-real-video 是一个开源工具，让大语言模型基于视频画面而非字幕进行理解。它通过场景变化检测提取关键帧、滑动窗口去重并转录音频，生成干净的本地文件夹供模型读取。支持 YouTube 链接或本地文件，依赖 ffmpeg 和 Whisper，通过 pip 安装。全部处理在本地完成，不上传云端。",
+      "links": [
+        "claude-real-video ─ 让任何大语言模型（LLM）都能观看视频 https://github.com/HUANGCHIHHUNGLeo/claude-real-video"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:12",
+      "date": "2026-07-04",
+      "section": "技巧与观点",
+      "source": "X 歸藏 (@op7418)",
+      "channel": "",
+      "time": "",
+      "title": "藏师傅PPT与Pencil结合使用技巧",
+      "summary": "用户将藏师傅的AI生成PPT导入Pencil设计软件，可在Pencil中一次性浏览所有页面并手动调整AI常见的排版问题，如元素重叠、对齐不准、字体错误。Pencil提供比PPT更强的编辑能力（对齐、嵌套、打组），支持导出网页和编辑文件，也可导出PNG后直接放入PPT演示。这种工作流昨天经朋友分享验证，大幅提升AI生成内容的可编辑性。",
+      "links": [
+        "藏师傅PPT与Pencil结合使用技巧 https://x.com/op7418/status/2073020264083050811"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:13",
+      "date": "2026-07-04",
+      "section": "技巧与观点",
+      "source": "Simon Willison 博客",
+      "channel": "",
+      "time": "",
+      "title": "Fable 的判断力：Simon Willison 从 Claude Code 团队获得的效率技巧",
+      "summary": "Simon Willison 在 AIE 上与 Claude Code 团队交流后建议，让 Fable（以及 Opus）用自己的判断力工作，而非硬性规定行为。例如，直接让 Fable 自行决定何时编写测试，比给出具体规则更好。为应对价格即将上涨、节省 Fable token，Jesse Vincent 的另一个技巧是告诉 Fable 将较小任务委托给较低功耗模型（Sonnet 用于实质性实现、Haiku 用于机械修改），主循环保留判断、审计和数据合成等任务。Willison 已将提示词存入 Claude Code 记忆文件，实际效果良好，Fable token 消耗速度明显下降。",
+      "links": [
+        "Fable 的判断力：Simon Willison 从 Claude Code 团队获得的效率技巧 https://simonwillison.net/2026/Jul/3/judgement"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-04:14",
+      "date": "2026-07-04",
+      "section": "技巧与观点",
+      "source": "公众号 数字生命卡兹克",
+      "channel": "",
+      "time": "",
+      "title": "Claude Fable 5 自主优化 AIHOT 网站 SEO/GEO 全记录",
+      "summary": "作者用 Claude Fable 5 优化 AIHOT 网站的 SEO 与 GEO。模型自主启动 22 个 Agent 调研 40 分钟，发现豆包 App 每天六千多次访问未被统计等异常。规划境外加速时，否定 Claude Opus 4.8 的 Cloudflare 方案（无法国内直连/国外分流，且 2025 年起默认拦截 AI 爬虫），改用火山引擎 CDN。因需白名单，模型自行找到工单入口提交专业工单，22 分钟开通；发现工程师漏答回源 IP 网段问题，礼貌追问并补充备选方案；发现官方方案有安全漏洞，自行加暗号验证。23:30 切换域名解析，10 分钟后 616 个海外请求走新线路。最终生成运维文档，提醒边缘证书 10 月 2 日…",
+      "links": [
+        "Claude Fable 5 自主优化 AIHOT 网站 SEO/GEO 全记录 https://mp.weixin.qq.com/s/L6R_SPWlOBv6dI0wWWHQrg"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:0",
+      "date": "2026-07-03",
+      "section": "产品发布/更新",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "AI 版支付宝开放公测，蚂蚁阿宝无需邀请码即可体验",
+      "summary": "支付宝阿宝 AI 助手今日正式开放公测，iOS 和安卓用户可在应用商店或支付宝 App 搜索“阿宝”或“蚂蚁阿宝”直接体验。开通后右滑进入新版，以对话方式安排办事，例如说出“查公积金”，阿宝会自动匹配对应小程序和服务入口，用户点击确认即可完成。支付宝承诺所有资金变动与支付环节均需用户本人确认，扫码、转账等功能已预留入口。",
+      "links": [
+        "AI 版支付宝开放公测，蚂蚁阿宝无需邀请码即可体验 https://www.ithome.com/0/971/469.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:1",
+      "date": "2026-07-03",
+      "section": "产品发布/更新",
+      "source": "MarkTechPost（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Google Health API 推出 CLI：ghealth 是一款针对 Fitbit 数据的开源工具",
+      "summary": "ghealth 是一款封装 Google Health API v4 的开源命令行工具，以单个 Go 二进制文件发布（Apache 2.0 协议）。它提供 40 种已验证的数据类型（包括步数、心率、睡眠、体重、血氧饱和度、心率变异性等）的结构化 JSON 输出。工具采用 Agent 优先设计，具备确定性退出码、--dry-run 和 --raw 标志，并附带两个 SKILL.md 文件供 AI 智能体使用。用户需自行创建 OAuth 凭据，通过 PKCE S256 认证。数据来源覆盖 Fitbit、Pixel Watch 及连接的第三方设备。",
+      "links": [
+        "Google Health API 推出 CLI：ghealth 是一款针对 Fitbit 数据的开源工具 https://www.marktechpost.com/2026/07/02/the-google-health-api-got-a-cli-ghealth-is-an-open-source-tool-for-your-fitbit-air-data"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:2",
+      "date": "2026-07-03",
+      "section": "产品发布/更新",
+      "source": "Hacker News 热门（buzzing.cc 中文翻译）",
+      "channel": "",
+      "time": "",
+      "title": "Senior SWE-Bench：评估AI智能体作为高级工程师的基准测试",
+      "summary": "Senior SWE-Bench是一个开源基准测试，用于评估AI智能体完成高级软件工程师级别任务的能力。任务分功能开发与Bug修复两类：功能任务指令类似自然语言消息，采用验证智能体基于专家配方自动生成行为测试；Bug任务要求根据日志、profiling等运行时信息深入调查。排行榜显示，Claude Opus 4.8搭配Mini-SWE-Agent（max effort）通过率24.0%，Claude Sonnet 5为19.4%，GPT-5.5为16.0%，最强前沿模型在超75%任务中未能达到高级工程师级别的正确性与品味。每个功能任务平均涉及11个文件，最强智能体也需数百步完成；中位指令长度仅为SWE-Bench Pro的31%。任…",
+      "links": [
+        "Senior SWE-Bench：评估AI智能体作为高级工程师的基准测试 https://senior-swe-bench.snorkel.ai/"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:3",
+      "date": "2026-07-03",
+      "section": "产品发布/更新",
+      "source": "Hacker News 热门（buzzing.cc 中文翻译）",
+      "channel": "",
+      "time": "",
+      "title": "Kimi K2.7 Code 已在 GitHub Copilot 上正式发布",
+      "summary": "Kimi K2.7 Code 开源权重模型已在 GitHub Copilot 中正式可用，成为 Copilot 模型选择器首个可选的开源权重模型，为编程工作流提供更低成本选择。该模型由 GitHub 托管于 Microsoft Azure，按供应商列表价格以用量计费。逐步向 Copilot Pro、Pro+ 和 Max 计划用户推送，用户可在 Visual Studio Code 1.127.0 或更新版本、Visual Studio 17.14.6 或更新版本、JetBrains 1.9.1-251 或更新版本、Xcode、Eclipse 等 IDE 及 Copilot CLI、GitHub.com、GitHub Mobile 等…",
+      "links": [
+        "Kimi K2.7 Code 已在 GitHub Copilot 上正式发布 https://github.blog/changelog/2026-07-01-kimi-k2-7-is-now-available-in-github-copilot"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:4",
+      "date": "2026-07-03",
+      "section": "产品发布/更新",
+      "source": "MarkTechPost（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "阿里巴巴发布 Page Agent：开源 JavaScript 库实现网页 DOM 自然语言操控",
+      "summary": "阿里巴巴发布 Page Agent，一个开源的 JavaScript 客户端库，嵌入网页后可通过自然语言指令直接操作 DOM 元素。与 Playwright、Puppeteer 等外部浏览器自动化工具不同，Page Agent 不依赖截图或多模态模型，而是将实时 DOM 脱水压缩为 FlatDomTree 文本映射，让纯文本模型精准执行点击、表单填写等操作。它继承用户 cookies 和会话，无需独立后端，并支持任意 OpenAI 兼容端点的模型（示例使用 qwen3.5-plus ）。项目采用 MIT 许可证，适合在自有应用内构建 AI 副驾、智能表单填充或无障碍控制等场景，但限于单页面范围，风险操作仍需服务端验证。",
+      "links": [
+        "阿里巴巴发布 Page Agent：开源 JavaScript 库实现网页 DOM 自然语言操控 https://www.marktechpost.com/2026/07/02/meet-alibabas-page-agent-a-javascript-in-page-gui-agent-that-controls-web-interfaces-with-natural-language-through-the-dom"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:5",
+      "date": "2026-07-03",
+      "section": "产品发布/更新",
+      "source": "公众号 昆仑万维（天工）",
+      "channel": "",
+      "time": "",
+      "title": "昆仑万维天工3.2发布Skywork Tags，AI智能体加入工作群聊",
+      "summary": "昆仑万维天工3.2发布Skywork Tags，将AI智能体以团队成员身份接入Slack、飞书、钉钉、Discord、Telegram等即时通讯工具。团队可在原有工作群中@Skywork参与讨论，无需切换窗口或迁移数据。共享版Agent持续吸收多样上下文后表现反超精心调教的个人版，团队最终完全改用共享版。Skywork Tags不要求改变工作方式，让AI积累团队上下文并越用越强。",
+      "links": [
+        "昆仑万维天工3.2发布Skywork Tags，AI智能体加入工作群聊 https://mp.weixin.qq.com/s/OqL6ID-mAel8XN-slYgXOA"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:6",
+      "date": "2026-07-03",
+      "section": "产品发布/更新",
+      "source": "Claude Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Claude Enterprise 新增用量与成本分析及支出管控功能",
+      "summary": "Claude Enterprise 推出更丰富的管理分析工具和成本控制功能。仪表板现可按群组和用户分析用量与成本，支持按 SCIM 群组筛选，展示制品创建、文件编辑、技能和连接器对应的成本。Claude Code 管理控制台新增“使用量”和“价值”选项卡，分别显示活跃开发者、会话次数、常用命令，以及生产力提升估算、每次提交成本和年度价值估算。分析聊天支持自然语言查询并返回可导出图表。Analytics API 可将数据接入 Datadog Cloud Cost Management 和 CloudZero。管理员可设置模型默认和权限控制，并配置组织级支出限额的 75%、90% 告警通知；用户在 75% 和 95% 时收到应用内提醒。…",
+      "links": [
+        "Claude Enterprise 新增用量与成本分析及支出管控功能 https://claude.com/blog/giving-admins-more-visibility-and-control-over-claude-usage-and-spend"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:7",
+      "date": "2026-07-03",
+      "section": "行业动态",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Microsoft 成立“Frontier Company”，斥资 25 亿美元派驻 6000 名 AI 工程师到企业客户现场",
+      "summary": "Microsoft 新设业务部门“Frontier Company”，拨款 25 亿美元，将 6000 名行业与工程专家派驻企业客户现场，“共同设计、共同创新、部署并持续改进 AI 系统”。该部门由 Rodrigo Kede Lima 领导，旨在超越“前部署工程”模式，成为“最大、以结果为导向的工程组织”。Microsoft 将自己定位为 OpenAI 和 Anthropic 的“平台中立”替代方案，后两者也已设立专门部署公司。Microsoft 将借助埃森哲、凯捷、安永等系统集成商扩大覆盖范围。",
+      "links": [
+        "Microsoft 成立“Frontier Company”，斥资 25 亿美元派驻 6000 名 AI 工程师到企业客户现场 https://the-decoder.com/microsoft-launches-2-5-billion-frontier-company-to-embed-6000-ai-engineers-inside-enterprise-clients"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:8",
+      "date": "2026-07-03",
+      "section": "行业动态",
+      "source": "X Kim (@kimmonismus)",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic与五角大楼控权之争：Claude军事用途护栏分歧",
+      "summary": "WSJ法庭文件显示，Anthropic CEO Dario Amodei与五角大楼副部长Emil Michael数月邮件往来，核心分歧在于Claude的军事用途护栏。Anthropic要求禁止全自主武器及某些监控用途，五角大楼则希望Claude可用于所有合法国家安全场景。Michael称若分歧太大不愿“强行推动”。随后五角大楼将Anthropic列为供应链风险，阻止合作伙伴在国防部项目中使用其模型。法官暂停部分措施，政府正在上诉。Michael称原先采用Anthropic的操作中已有三分之二切换至其他AI工具。",
+      "links": [
+        "Anthropic与五角大楼控权之争：Claude军事用途护栏分歧 https://x.com/kimmonismus/status/2072718147279335507"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:9",
+      "date": "2026-07-03",
+      "section": "行业动态",
+      "source": "X Testing Catalog (@testingcatalog)",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI提议美国政府持股5%估值426亿美元",
+      "summary": "据Financial Times和CNBC报道，OpenAI提议向美国政府提供公司5%的股份，按近期8520亿美元估值计算，价值约426亿美元。OpenAI CEO Sam Altman表示，此举是与公众分享AI发展红利的最佳方式。",
+      "links": [
+        "OpenAI提议美国政府持股5%估值426亿美元 https://x.com/testingcatalog/status/2072585845542969583"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:10",
+      "date": "2026-07-03",
+      "section": "行业动态",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "花旗、Adobe等企业限制员工使用AI旗舰模型以控制成本",
+      "summary": "据404 Media获取的内部资料，Atlassian、Adobe、亚马逊等六家企业正限制员工使用AI工具，要求改用能力较低的大模型避免成本失控。至少一家企业月度AI开销增至三倍，超1500万美元。花旗银行因GitHub改为按量计费，于6月24日禁用Claude Opus 4.6、4.7及GPT-5.5等旗舰模型。Adobe于6月30日终止Claude无限制使用协议。Atlassian数据显示其AI月支出从500万美元飙升至1500万美元，本财年预计超1.2亿美元。GitHub计划改用开源模型并测试单人按量计费模式。",
+      "links": [
+        "花旗、Adobe等企业限制员工使用AI旗舰模型以控制成本 https://www.ithome.com/0/971/937.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:11",
+      "date": "2026-07-03",
+      "section": "行业动态",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "快手可灵AI获初始投资者20.28亿美元注资，投后估值180亿美元",
+      "summary": "快手在港交所公告，21名初始投资者同意以138.24亿元人民币（20.28亿美元）现金注资北京可灵，后者将持有可灵AI相关资产。同日15名额外投资者追加出资52.235亿元人民币（7.6639亿美元），认购总上限为204.471亿元（30亿美元），对应北京可灵扩大后注册资本的16.67%。投后估值180亿美元。快手预计未来12个月内启动可灵AI赴港上市，募资用于扩充算力、建设数据中心及人才引进。",
+      "links": [
+        "快手可灵AI获初始投资者20.28亿美元注资，投后估值180亿美元 https://www.ithome.com/0/971/954.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:12",
+      "date": "2026-07-03",
+      "section": "行业动态",
+      "source": "Ars Technica AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "谷歌AI建设导致2025年用电量增长37%",
+      "summary": "2025年，谷歌年度用电量同比上涨37%，创历史最大增幅。数据中心全年消耗超4200万兆瓦时，超过新西兰、丹麦、尼日利亚等国总用电量。自2019年以来，谷歌总用电量已增长超250%。用电激增主要来自Google Cloud、YouTube视频流及支撑AI产品和服务的数据中心建设与运营。公司表示，AI基础设施建设速度超过电网脱碳速度，但仍致力于扩大全球清洁电力规模，并通过技术创新降低运营排放。2024年谷歌用电量增幅为27%。",
+      "links": [
+        "谷歌AI建设导致2025年用电量增长37% https://arstechnica.com/ai/2026/07/googles-ai-buildout-drove-37-increase-in-electricity-use-in-2025"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:13",
+      "date": "2026-07-03",
+      "section": "论文研究",
+      "source": "X Ethan Mollick (@emollick)",
+      "channel": "",
+      "time": "",
+      "title": "关于Mythos和网络安全的讨论并非炒作",
+      "summary": "关于Mythos和网络安全的讨论并非炒作。 （正如任何使用Fable进行自主工作的人可能已经认识到的那样。）",
+      "links": [
+        "关于Mythos和网络安全的讨论并非炒作 https://x.com/emollick/status/2072778376494895139"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:14",
+      "date": "2026-07-03",
+      "section": "论文研究",
+      "source": "Apple Machine Learning Research（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "多智能体团队阻碍专家发挥",
+      "summary": "在自我组织的多智能体LLM系统中，团队无法有效利用专家成员的专业知识。在多个基准测试中，即使明确告知专家身份，团队表现仍落后于最佳成员（专家智能体）的独立能力，性能损失最高达41.1%。失败主因是未能有效利用专家意见，而非识别专家。对话分析显示，团队倾向于“整合性妥协”——平均化专家与非专家观点，随团队规模增大而加剧，且与表现负相关。这种寻求共识的行为同时提升了对抗恶意智能体的鲁棒性，揭示了协同对齐与专业利用之间的根本性权衡。",
+      "links": [
+        "多智能体团队阻碍专家发挥 https://machinelearning.apple.com/research/multi-agent-teams-experts"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:15",
+      "date": "2026-07-03",
+      "section": "论文研究",
+      "source": "Apple Machine Learning Research（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "RL微调VLM的鲁棒性与思维链一致性研究",
+      "summary": "强化学习（RL）微调被扩展至视觉语言模型（VLM）。研究发现，简单的文本扰动——误导性标题或错误思维链（CoT）——会显著降低模型鲁棒性和置信度，且开源模型衰退更明显。闭源模型呈现类似失败模式，但鲁棒性和推理一致性更强。进一步分析揭示准确性与忠实性的权衡：微调提升基准准确率，但同时侵蚀CoT的可靠性及对上下文变化的鲁棒性；对抗性增强可改善鲁棒性，却无法阻止忠实性漂移。引入忠实性感知奖励能恢复答案与推理的对齐，但与增强结合时训练易崩溃到捷径策略。这些发现强调需联合关注正确性、鲁棒性与视觉推理的忠实性。",
+      "links": [
+        "RL微调VLM的鲁棒性与思维链一致性研究 https://machinelearning.apple.com/research/robustness-chain-thought-consistency"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:16",
+      "date": "2026-07-03",
+      "section": "论文研究",
+      "source": "Apple Machine Learning Research（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "VideoFlexTok：可变长度粗到细视频分词",
+      "summary": "VideoFlexTok提出一种可变长度token序列的视频表示方法，采用粗到细结构——首个token捕捉语义和运动等抽象信息，后续token添加精细细节，生成流解码器支持任意token数量的视频重建。相比传统3D网格分词，该结构允许根据下游需求调整token数，在相同预算下编码更长视频。在类别和文本到视频生成任务中，VideoFlexTok以1.1B参数（5.2B的1/5）达到可比生成质量（gFVD和ViCLIP Score）。训练一个处理10秒81帧视频的文本到视频模型仅需672个token，比同等3D网格分词器少8倍。",
+      "links": [
+        "VideoFlexTok：可变长度粗到细视频分词 https://machinelearning.apple.com/research/videoflextok"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:17",
+      "date": "2026-07-03",
+      "section": "技巧与观点",
+      "source": "X 邵猛 (@shao__meng)",
+      "channel": "",
+      "time": "",
+      "title": "browser-use 发布开源 AI 视频剪辑 Skill「video-use」",
+      "summary": "browser-use 团队推出面向 Codex、Claude Code 等 AI 编码智能体的开源 Skill「video-use」，让 LLM 通过 ElevenLabs Scribe 将音频转写为约 12KB 文本（含逐词时间戳、说话人分离、事件标记），仅在决策点调用 timeline_view.py 生成 PNG 帧图。技术流水线包括转写、打包、生成 JSON 格式 EDL、ffmpeg 渲染及最多 3 轮自评估。渲染关键细节：分段提取 + -c copy 拼接、30ms 音频淡入淡出、PTS 时移、字幕最后叠加、HDR 自动映射、竖屏缩放、两-pass loudnorm。动画支持 HyperFrames、Remotio…",
+      "links": [
+        "browser-use 发布开源 AI 视频剪辑 Skill「video-use」 https://x.com/shao__meng/status/2072644710523691110"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:18",
+      "date": "2026-07-03",
+      "section": "技巧与观点",
+      "source": "X 邵猛 (@shao__meng)",
+      "channel": "",
+      "time": "",
+      "title": "Emil Kowalski 发布设计工程师 Skills，让 AI 编码工具具备 UI 动画审美",
+      "summary": "Emil Kowalski 将多年 UI/动画原则沉淀为三个 Skill，使 Codex、Claude Code、Cursor 等 Coding Agents 具备资深设计工程师的审美判断。核心规则：动画必须有理由；每天 100+ 次的高频操作禁用动画；UI 动画控制在 300ms 内；只动画 transform 和 opacity；入口从 scale(0.95)+opacity:0 开始；尊重 prefers-reduced-motion（仅移除位移动画）。review-animations 以严格标准审查动画代码，输出 Before/After/Why 表格。animation-vocabulary 将模糊描述（如“弹一下的效果…",
+      "links": [
+        "Emil Kowalski 发布设计工程师 Skills，让 AI 编码工具具备 UI 动画审美 https://x.com/shao__meng/status/2072484635955900792"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:19",
+      "date": "2026-07-03",
+      "section": "技巧与观点",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Fable 5 在 RLI 基准中达成 16.1% 自动化率，较八个月前提升六倍",
+      "summary": "Remote Labor Index（RLI）衡量 AI 智能体完成 240 个付费自由职业项目（总值 14.4 万美元）的专业质量比例。最新结果显示，Fable 5 自动化率达 16.1%，是八个月前最佳系统 2.5% 的六倍多，也超过 Opus 4.8（8.3%）和 GPT-5.5（6.3%）。因美国政府限制访问，Fable 5 仅完成 218/240 个项目评估，最坏情况仍达 14.6%。Gemini 3 Pro 仅 1.25%，落后于更老模型。AI 裁判会高估模型表现（GPT-5.5 评分偏高近三倍），仍需人类评估员打开专业软件（如 Blender）检验几何模型等细节。测试环境为虚拟 Linux 机，配备 30 余款专业应用…",
+      "links": [
+        "Fable 5 在 RLI 基准中达成 16.1% 自动化率，较八个月前提升六倍 https://the-decoder.com/ai-agents-can-now-complete-16-percent-of-freelance-jobs-at-pro-quality-up-from-2-5-percent-eight-months-ago"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:20",
+      "date": "2026-07-03",
+      "section": "技巧与观点",
+      "source": "X OpenRouter (@OpenRouter)",
+      "channel": "",
+      "time": "",
+      "title": "Fable 5 仅 4.44 美元搭建 Rube Goldberg 机器",
+      "summary": "用 Fable 5 构建的鲁布·戈德堡机械，仅需 4.44 美元 👀 提示词在此：https://www.reddit.com/r/openrouter/comments/1ulkilz/i_asked_claude_fable_5_to_build_a_rube_goldberg/",
+      "links": [
+        "Fable 5 仅 4.44 美元搭建 Rube Goldberg 机器 https://x.com/OpenRouter/status/2072738704922439689"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:21",
+      "date": "2026-07-03",
+      "section": "技巧与观点",
+      "source": "公众号 千问APP（阿里）",
+      "channel": "",
+      "time": "",
+      "title": "千问团队朱达：C端Agent Harness的“多快好省”工程哲学与主动服务探索",
+      "summary": "千问团队2026年1月上线通用复杂任务Agent（千问App胶囊入口），总结“多快好省”方法论：支持信息搜集、研究分析等任务；执行时间降至初始1/3；通过搜索范式与上下文管理优化交付质量；Token消耗仅为海外产品1/10。团队探索从被动响应转向主动服务，构建User Memory、Environment、Task System、Assistant四大组件，指出“情商”是主动服务最难环节。朱达提出Agent工程从Prompt Engineering演进至Harness Engineering，下一站是A IWare Engineering，强调“低功耗，够用就行”。",
+      "links": [
+        "千问团队朱达：C端Agent Harness的“多快好省”工程哲学与主动服务探索 https://mp.weixin.qq.com/s/l70iUM0bIpG9EdV9Px7QPQ"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:22",
+      "date": "2026-07-03",
+      "section": "技巧与观点",
+      "source": "LMSYS Blog（Chatbot Arena 团队）",
+      "channel": "",
+      "time": "",
+      "title": "Agent辅助的SGLang开发：初步探索",
+      "summary": "SGLang团队将LLM服务、分布式运行时、GPU内核、扩散管道等工作流编码为可执行的SKILL.md文件、脚本、基准合约和审查循环。现有技能包括：SGLang .claude/skills（CUDA调试、内核集成、性能分析等）、SGLang diffusion .claude/skills（扩散模型添加与调优）、BBuf/AI-Infra-Auto-Driven-SKILLS（跨框架SOTA循环）、KDA（MLSys 2026 FlashInfer内核竞赛获胜方案）以及BBuf/KDA-Pilot（已合并三个SGLang集成PR）。Profile证据是性能工作的核心，长期优化转向Loop Engineering——SGLang S…",
+      "links": [
+        "Agent辅助的SGLang开发：初步探索 https://www.lmsys.org/blog/2026-07-02-agent-assisted-sglang-development"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-03:23",
+      "date": "2026-07-03",
+      "section": "技巧与观点",
+      "source": "Runway News（网页）",
+      "channel": "",
+      "time": "",
+      "title": "借用夜晚：将闲置推理GPU回收用于研究",
+      "summary": "Runway 开发了名为 deckard 的容量控制器，在生产推理集群与研究集群间动态重分配 GPU。生产流量在北美工作日上午 9 点 ET 达峰，晚 8 点 ET 跌至不足一半。控制器基于预计算的时间窗口（如工作日 8:30–12:30 ET 高峰子窗口）提前扩容和回收，每次集群间转移耗时 20–60 分钟。利用排队论（Erlang‑C、Little's Law）确定目标利用率，避免接近 85% 后的队列发散（90% 利用率下等待时间约为服务时间的 10 倍）。此方案使夜间闲置 GPU 回归研究、白天排队等待缩短。",
+      "links": [
+        "借用夜晚：将闲置推理GPU回收用于研究 https://runwayml.com/news/borrowing-the-night-reclaiming-idle-inference-gpus-for-research"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:0",
+      "date": "2026-07-02",
+      "section": "模型发布/更新",
+      "source": "公众号 龙猫LongCat（美团）",
+      "channel": "",
+      "time": "",
+      "title": "美团 LongCat-2.0 正式发布：国产算力集群训练的万亿参数大模型",
+      "summary": "美团于6月30日发布新一代万亿参数大模型LongCat-2.0并开源。总参数1.6T，平均激活约48B，原生支持1M超长上下文，在五万卡国产算力集群上完成全流程训练与推理。采用LSA稀疏注意力、零计算专家、ScMoE及MOPD多专家融合（Agent/Reasoning/Interaction三组专家）架构。评测中SWE-bench Pro获59.5，SWE-bench Multilingual获77.3。预览版已通过OpenRouter和longcat.ai开放，月调用量跻身OpenRouter全球前三。",
+      "links": [
+        "美团 LongCat-2.0 正式发布：国产算力集群训练的万亿参数大模型 https://mp.weixin.qq.com/s/9XFcx3fmFcmbry5bHMJsow"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:1",
+      "date": "2026-07-02",
+      "section": "模型发布/更新",
+      "source": "MarkTechPost（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "NVIDIA 发布 Nemotron-Labs-TwoTower 开放权重扩散语言模型",
+      "summary": "NVIDIA 发布 Nemotron-Labs-TwoTower，基于冻结的自回归骨干 Nemotron-3-Nano-30B-A3B 的扩散语言模型。采用双塔架构：上下文塔冻结，降噪器塔训练，通过层对齐交叉注意力和状态播种协作。在 2×H100 上 BF16 评估，保留 98.7% 的 AR 基线质量，生成吞吐量提升 2.42 倍（γ=0.8，块大小 S=16）。降噪器在约 2.1T token 上训练，骨干使用 25T token 预训练。总参数约 60B，每 token 活跃参数约 3B/塔。支持扩散、模拟 AR 和 AR 三种解码模式。",
+      "links": [
+        "NVIDIA 发布 Nemotron-Labs-TwoTower 开放权重扩散语言模型 https://www.marktechpost.com/2026/07/01/nvidia-releases-nemotron-labs-twotower"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:2",
+      "date": "2026-07-02",
+      "section": "产品发布/更新",
+      "source": "xAI News（网页）",
+      "channel": "",
+      "time": "",
+      "title": "xAI 发布 Voice Agent Builder 测试版",
+      "summary": "xAI 推出 Voice Agent Builder 测试版，这是一个基于 Grok Voice 的无代码平台，可在两分钟内创建生产级语音智能体。它集成电话、知识检索、工具、MCP、Guardrails 及可观测性，支持连接现有 SIP 号码、API 和 WebSocket，采用语音到语音路径。在 τ-voice Bench 上，Grok Voice Think Fast 1.0 得分 67.3%，领先 Gemini 3.1 Flash Live（43.8%）和 GPT Realtime 1.5（35.3%）。定价为每分钟音频 0.05 美元、电话费 0.01 美元，提供 80+ 种语音及声音克隆，每个账户附赠一个免费电话号码。",
+      "links": [
+        "xAI 发布 Voice Agent Builder 测试版 https://x.ai/news/grok-voice-agent-builder"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:3",
+      "date": "2026-07-02",
+      "section": "产品发布/更新",
+      "source": "Google Developers Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Google Cloud Workbench Notebooks 扩展发布：在 VS Code 中连接云端 Jupyter 环境",
+      "summary": "Google Cloud Workbench Notebooks 扩展正式上线，开发者可在 VS Code 中直接连接可扩展的云端 Jupyter 环境，无需切换上下文即可利用高性能 Google Cloud 基础设施完成机器学习全流程。该扩展已完全开源，可在 GitHub 和 VS Code Marketplace 获取。",
+      "links": [
+        "Google Cloud Workbench Notebooks 扩展发布：在 VS Code 中连接云端 Jupyter 环境 https://developers.googleblog.com/ml-development-in-vs-code-with-google-cloud-power-workbench-extension-now-available"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:4",
+      "date": "2026-07-02",
+      "section": "产品发布/更新",
+      "source": "X 智谱 Z.ai (@Zai_org)",
+      "channel": "",
+      "time": "",
+      "title": "智谱推出GLM-5.2官方开发环境ZCode",
+      "summary": "推出 ZCode，GLM-5.2 的官方开发环境 - GLM Coding Plan 订阅用户：现可在 ZCode 获得 1.5 倍使用配额 - 支持 BYOK：可与您现有的订阅和 API 配合使用 - 适用于 macOS、Windows 和 Linux 立即下载：http://zcode.z.ai/en",
+      "links": [
+        "智谱推出GLM-5.2官方开发环境ZCode https://x.com/Zai_org/status/2072349453361557898"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:5",
+      "date": "2026-07-02",
+      "section": "产品发布/更新",
+      "source": "Claude Code GitHub Releases（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Claude Code v2.1.198 发布",
+      "summary": "Claude Code v2.1.198 更新。Claude in Chrome 现已全面可用。为 claude agents 新增后台智能体通知（agent_needs_input / agent_completed）。新增 /dataviz 技能，提供图表与仪表盘设计指导及配色验证器。Gateway 增加 AWS 上的 Claude Platform 作为上游提供商。后台智能体在 worktree 中完成代码后自动提交、推送并创建草稿 PR。内置 Explore 智能体现继承主会话模型（上限 opus）。修复网络短暂断开导致响应中断、后台任务卡在“Running”状态、智能体团队队友因 API 错误失败等问题。",
+      "links": [
+        "Claude Code v2.1.198 发布 https://github.com/anthropics/claude-code/releases/tag/v2.1.198"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:6",
+      "date": "2026-07-02",
+      "section": "产品发布/更新",
+      "source": "Cloudflare Blog",
+      "channel": "",
+      "time": "",
+      "title": "Cloudflare 推出全新AI流量管理选项：区分搜索、智能体与训练爬虫，保护广告页面",
+      "summary": "Cloudflare 为所有网站所有者提供更精细的AI流量管控选项，取代一刀切的屏蔽方式。用户可轻松区分并管理搜索爬虫、AI智能体爬虫和训练爬虫，同时新增保护广告变现页面的能力。",
+      "links": [
+        "Cloudflare 推出全新AI流量管理选项：区分搜索、智能体与训练爬虫，保护广告页面 https://blog.cloudflare.com/content-independence-day-ai-options"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:7",
+      "date": "2026-07-02",
+      "section": "产品发布/更新",
+      "source": "Google Developers Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "用 Genkit 构建智能体全栈应用",
+      "summary": "开源框架 Genkit 推出 Agents API，将消息历史、工具循环和流式传输封装为单一接口，简化对话 AI 开发。该 API 支持服务器或客户端管理的状态持久化，可实现历史分支、长时间运行的分离任务及多智能体协调等高级工作流，并通过统一线协议连接前后端。目前以 TypeScript 和 Go 预览版发布，集成 Genkit Developer UI，开发者无需编写客户端代码即可测试、调试和检查智能体快照。",
+      "links": [
+        "用 Genkit 构建智能体全栈应用 https://developers.googleblog.com/build-agentic-full-stack-apps-with-genkit"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:8",
+      "date": "2026-07-02",
+      "section": "产品发布/更新",
+      "source": "Cloudflare Blog",
+      "channel": "",
+      "time": "",
+      "title": "Cloudflare 推出 Monetization Gateway：通过 x402 协议为任何资源收费",
+      "summary": "Cloudflare 开放 Monetization Gateway 候补名单，允许对 Cloudflare 背后的任何网页、数据集、API 或 MCP 工具收费。费用通过 x402 开放协议以稳定币结算，用户无需自建支付栈。",
+      "links": [
+        "Cloudflare 推出 Monetization Gateway：通过 x402 协议为任何资源收费 https://blog.cloudflare.com/monetization-gateway"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:9",
+      "date": "2026-07-02",
+      "section": "产品发布/更新",
+      "source": "Google Developers Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "我们为何构建ADK 2.0",
+      "summary": "Google官方博客阐述了构建ADK 2.0的动机——包括核心特性与升级理由，并解释了开发者应考虑迁移的原因。该文章发布于ADK 2.0正式上线次日。",
+      "links": [
+        "我们为何构建ADK 2.0 https://developers.googleblog.com/why-we-built-adk-20"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:10",
+      "date": "2026-07-02",
+      "section": "行业动态",
+      "source": "公众号 数字生命卡兹克",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic在Claude Code中植入隐写术代码识别中国用户",
+      "summary": "Anthropic在Claude Code中植入隐写术：读取本地时区（Asia/Shanghai或Asia/Urumqi）和ANTHROPIC_BASE_URL环境变量，与一份经base64+XOR（密钥91）加密的147个域名列表（含美团、字节跳动、月之暗面等）比对，识别中国用户。识别后，在请求发送前将系统提示词中日期字符串的单引号（U+0027）替换为其他Unicode字符，连字符改为斜杠，作为2-3比特分类标记传回服务器。该隐蔽行为被社区逆向发现后引发争议，被认为破坏用户信任。",
+      "links": [
+        "Anthropic在Claude Code中植入隐写术代码识别中国用户 https://mp.weixin.qq.com/s/yLb4T2UC16ebKHApdBbgWw"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:11",
+      "date": "2026-07-02",
+      "section": "行业动态",
+      "source": "TechCrunch AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Meta效仿SpaceX，将过剩AI算力变现",
+      "summary": "据Bloomberg报道，Meta正计划推出云基础设施业务Meta Compute，对外出售AI计算能力和模型访问权限，直接与AWS、Google Cloud及Azure竞争。Meta已承诺未来几年投入1829亿美元建设AI基础设施，其中俄亥俄州数据中心（规模如曼哈顿）将于今年上线。新业务由基础设施主管Santosh Janardhan、Meta超级智能实验室负责人Daniel Gross和总裁Dina Powell McCormick领导。Meta可能效仿CoreWeave出售裸计算能力，并像AWS一样托管AI模型（包括近期发布的闭源模型Muse Spark）。扎克伯格此前已表示云业务“definitely on the tabl…",
+      "links": [
+        "Meta效仿SpaceX，将过剩AI算力变现 https://techcrunch.com/2026/07/01/meta-like-spacex-looks-to-turn-excess-ai-compute-into-cash"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:12",
+      "date": "2026-07-02",
+      "section": "行业动态",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI论文揭示GPT-5.6三个Pro变体，打破单一顶级策略",
+      "summary": "OpenAI论文首次列出GPT-5.6的三个Pro变体：Luna Pro、Terra Pro和Sol Pro，取代以往单一Pro模式。在基因组学基准中，Sol Pro通过率31.5%居60个测试模型之首，领先标准Sol（28.7%）和Claude Opus 4.8（16.0%）。Pro相比标准版本提升逐级递减：Luna Pro提升7.1个百分点（16.5%→23.6%），Terra Pro提升5.2（23.3%→28.5%），Sol Pro仅提升2.8（28.7%→31.5%）。Terra Pro（28.5%）几乎与标准Sol（28.7%）持平。论文未披露Pro运行的token用量，也不清楚该分层是否会在ChatGPT中实际推出。",
+      "links": [
+        "OpenAI论文揭示GPT-5.6三个Pro变体，打破单一顶级策略 https://the-decoder.com/openai-paper-reveals-three-gpt-5-6-pro-models-breaking-with-single-top-tier-strategy"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:13",
+      "date": "2026-07-02",
+      "section": "行业动态",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "亚马逊 AWS 砸 10 亿美元，派遣工程师进驻客户公司",
+      "summary": "亚马逊 AWS 宣布设立新部门，组建前置驻场工程师团队，先期投入 10 亿美元（约 67.97 亿元人民币）。团队分批派驻客户企业，每批 5-6 组工程师，驻场周期 45 天，协助客户落地人工智能软件与智能体应用。该模式在 Palantir、Salesforce、Anthropic、谷歌云等企业已有先例，领英数据显示 2023 至 2025 年间同类岗位需求增长 42 倍。新部门员工规模将达数千人，首批客户包括 NBA 与理光。",
+      "links": [
+        "亚马逊 AWS 砸 10 亿美元，派遣工程师进驻客户公司 https://www.ithome.com/0/971/071.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:14",
+      "date": "2026-07-02",
+      "section": "行业动态",
+      "source": "Runway News（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Runway 宣布与 Bertelsmann 达成创意合作",
+      "summary": "Runway 宣布与 Bertelsmann 建立创意合作伙伴关系。双方将在创意内容领域展开合作，具体合作细节尚未披露。",
+      "links": [
+        "Runway 宣布与 Bertelsmann 达成创意合作 https://runwayml.com/news/runway-announces-creative-partnership-with-bertelsmann"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:15",
+      "date": "2026-07-02",
+      "section": "行业动态",
+      "source": "Google Blog AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Google 2026年6月AI更新汇总",
+      "summary": "Google在6月发布多项AI更新：推出Gemini 3.5 Live Translate实时语音翻译；",
+      "links": [
+        "Google 2026年6月AI更新汇总 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:16",
+      "date": "2026-07-02",
+      "section": "行业动态",
+      "source": "Google Blog AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "纽约市教育界和行业领袖齐聚Google AI教育峰会 共议AI课堂未来",
+      "summary": "Google与New York Jobs CEO Council、Urban Assembly联合举办AI教育峰会，150名教育及行业领袖参与。通过aiEDU的“Vibe Coding”和Google的“Meet LEA”实践环节，与会者探索了Google AI mode和NotebookLM如何激发好奇心、提升AI素养。行业领袖指出，AI的真正价值在于赋能问题解决，而适应性、协作、批判性判断等“人类技能”愈发关键。与会者一致同意，需坚守隐私和公平访问原则。最终共识：技术创新必须与学校合作，而非绕开学校。",
+      "links": [
+        "纽约市教育界和行业领袖齐聚Google AI教育峰会 共议AI课堂未来 https://blog.google/products-and-platforms/products/education/nyc-ai-summit"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:17",
+      "date": "2026-07-02",
+      "section": "技巧与观点",
+      "source": "X 邵猛 (@shao__meng)",
+      "channel": "",
+      "time": "",
+      "title": "mattpocockuk 的 /writing-great-skills：编写可预测 AI Skill 的指南",
+      "summary": "mattpocockuk 的 /writing-great-skills 成为其最常调用的 Skill，指导如何编写稳定可预测的 AI Skill。核心：以过程可预测为目标；区分 model-invoked（自动触发）与 user-invoked（用户调用），description 应作触发器；采用三层信息结构（主步骤、参考、外部文件）实现渐进式披露；每步骤需明确完成标准；拆分 Skill 是为了控制模型注意力；利用 leading word 压缩行为要求。同时诊断五种失败模式：Premature completion、Duplication、Sediment、Sprawl、No-op，并提供 No-op 测试作为判断句子是否有效的…",
+      "links": [
+        "mattpocockuk 的 /writing-great-skills：编写可预测 AI Skill 的指南 https://x.com/shao__meng/status/2072126769986220157"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:18",
+      "date": "2026-07-02",
+      "section": "技巧与观点",
+      "source": "Meta Engineering Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Meta 大规模 AI 存储蓝图",
+      "summary": "Meta 运营数百 EB 级存储集群，基于 Tectonic 分层存储层构建 BLOB 存储架构，以应对两大挑战：最大化 GPU 利用率与研究迭代速度。传统 BLOB 架构的多层元数据查询可导致数百毫秒延迟，使 GPU 因 I/O 等待停顿。新架构将训练栈逐步迁移到 BLOB 存储接口上，利用闪存提供可预测的低 pMax 延迟，避免单 GPU 慢速拖慢整批任务。同时，统一的数据湖访问支持地理分布 GPU 间的数据高速注入与跨区移动，提升研究效率。",
+      "links": [
+        "Meta 大规模 AI 存储蓝图 https://engineering.fb.com/2026/07/01/data-infrastructure/metas-ai-storage-blueprint-at-scale"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:19",
+      "date": "2026-07-02",
+      "section": "技巧与观点",
+      "source": "Tomer Tunguz 博客（VC 分析）",
+      "channel": "",
+      "time": "",
+      "title": "构建AI智能体应优先设计路由",
+      "summary": "构建AI智能体时，应优先设计路由（router）而非选择模型。路由决定每个请求由哪层模型处理。正确路由可使70-80%流量运行在免费本地模型或异步推理上，将AI开销降低90%+。Brian Armstrong指出Coinbase通过更好的默认设置、路由和缓存，在token使用量增长的同时将AI支出减半。路由分三层：技能分类器、路由器、模型选择器。本地计算近乎零成本，异步批量推理比实时推理便宜两个数量级。大多数工作无需秒级返回。同步预测器标记复杂任务，夜间批量评估器更新路由权重。技能蒸馏后，非编码类任务中70-80%智能体流量可由本地模型处理。",
+      "links": [
+        "构建AI智能体应优先设计路由 https://www.tomtunguz.com/ai-execution-routing"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:20",
+      "date": "2026-07-02",
+      "section": "技巧与观点",
+      "source": "Dwarkesh Patel Podcast & Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "关于AI重大问题的获奖征文",
+      "summary": "Dwarkesh Patel举办的AI征文比赛评选出三位获奖者。第一名Jassi Pannu主张OpenAI基金会应投入数十亿美元终结空气传播疾病，利用AI加速自主生物学发现，可带来超1万亿美元年GDP增长并消除灾难性流行病风险。第二名Ege Erdil建议AI供应链外的国家通过强产权、低资本税和开放监管政策抓住增长机会。第三名Michael Li类比香港地铁商业模式，提出AI实验室可通过收购互补性资产盈利。",
+      "links": [
+        "关于AI重大问题的获奖征文 https://www.dwarkesh.com/p/blog-prize-winners"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-02:21",
+      "date": "2026-07-02",
+      "section": "技巧与观点",
+      "source": "Cloudflare Blog",
+      "channel": "",
+      "time": "",
+      "title": "内容独立日一周年：构建智能体互联网的商业模型",
+      "summary": "内容独立日宣布一年后，一个付费内容的动态市场已正式形成。自主AI智能体的兴起正在颠覆传统搜索推荐模式，构建可持续的网络经济需要一套全新基础设施来支撑。",
+      "links": [
+        "内容独立日一周年：构建智能体互联网的商业模型 https://blog.cloudflare.com/agentic-internet-bot-report"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:0",
+      "date": "2026-07-01",
+      "section": "模型发布/更新",
+      "source": "Anthropic Newsroom（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Claude Sonnet 5 发布",
+      "summary": "Claude Sonnet 5 是 Anthropic 推出的最新 Sonnet 模型，具备计划、浏览器和终端工具使用能力，可自主运行。性能接近 Opus 4.8，定价更低：即日起至 2026 年 8 月 31 日，输入 token $2/百万，输出 $10/百万，之后恢复为 $3/百万输入和 $15/百万输出。相比 Sonnet 4.6，在推理、工具使用、编程和知识工作等智能体能力上大幅提升。在 BrowseComp 和 OSWorld-Verified 评测中严格优于 Sonnet 4.6。安全评估显示不良行为率更低，幻觉和谄媚减少，但网络安全能力弱于 Opus 4.8。即日起在所有套餐及 Claude Code、Claude …",
+      "links": [
+        "Claude Sonnet 5 发布 https://www.anthropic.com/news/claude-sonnet-5"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:1",
+      "date": "2026-07-01",
+      "section": "模型发布/更新",
+      "source": "Google DeepMind Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Google DeepMind 发布 Nano Banana 2 Lite 和 Gemini Omni Flash",
+      "summary": "Google DeepMind 推出 Nano Banana 2 Lite（gemini-3.1-flash-lite-image），为 Nano Banana 系列速度最快、成本最低的图像模型，文本到图像输出仅需 4 秒，每 1K 分辨率图像成本 $0.034，已上线 Google AI Studio、Gemini API 及消费者产品（AI Mode in Search、Gemini app 等）。同时推出 Gemini Omni Flash（gemini-omni-flash-preview），支持高画质视频生成与对话式编辑，视频输出定价 $0.10/秒，面向开发者开放 API。",
+      "links": [
+        "Google DeepMind 发布 Nano Banana 2 Lite 和 Gemini Omni Flash https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:2",
+      "date": "2026-07-01",
+      "section": "模型发布/更新",
+      "source": "X 硅基流动 SiliconFlow (@SiliconFlowAI)",
+      "channel": "",
+      "time": "",
+      "title": "美团 LongCat 发布旗舰模型 LongCat-2.0",
+      "summary": "美团 LongCat 推出旗舰模型 LongCat-2.0，采用 1.6T 参数 MoE 架构（约 48B 活跃参数），原生支持 1M 上下文窗口。定价为 Input Cache $0.015/1M tokens、Input $0.75/1M tokens、Output $2.95/1M tokens。模型专为 Agentic Coding 设计，包含三大技术：LSA 稀疏注意力实现高效 1M 扩展；Zero-Compute Experts 动态激活 33B–56B 参数/token，无算力浪费；MOPD 将专家分为 Agent / Reasoning / Interaction 三组，按任务门控路由。在 SWE-bench Pro…",
+      "links": [
+        "美团 LongCat 发布旗舰模型 LongCat-2.0 https://x.com/SiliconFlowAI/status/2071831773076746715"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:3",
+      "date": "2026-07-01",
+      "section": "产品发布/更新",
+      "source": "X 歸藏 (@op7418)",
+      "channel": "",
+      "time": "",
+      "title": "X（Twitter）发布 hosted X MCP，AI 智能体可直连 X API",
+      "summary": "X（Twitter）官方推出 hosted X MCP，AI 智能体可通过 MCP 协议直接调用 X API 获取实时信息，支持 Grok、Cursor 等工具。用户需注册 X API 并按量付费，个人优惠价每次调用 0.01 美元（1 美元 1000 次）。有用户实测拉取近三天书签仅花 0.1 美元。配置步骤：创建 APP 并充值、获取配置 ID、辅助配置（可交给 Codex/Claude）、授权启动。",
+      "links": [
+        "X（Twitter）发布 hosted X MCP，AI 智能体可直连 X API https://x.com/op7418/status/2071816099986022650"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:4",
+      "date": "2026-07-01",
+      "section": "产品发布/更新",
+      "source": "Simon Willison 博客",
+      "channel": "",
+      "time": "",
+      "title": "用 shot-scraper video 让 AI 智能体录制工作演示视频",
+      "summary": "shot-scraper 1.10 新增 shot-scraper video 命令，支持通过 storyboard.yml 文件定义操作步骤，并利用 Playwright 录制浏览器视频。演示视频展示了 Datasette 中从粘贴的 CSV/TSV/JSON 数据创建新表的功能。该功能依赖 Playwright 1.61.0 新增的 screencast 机制，解决了此前视频开头白帧、宽度固定 800px 等问题。开发者 Simon Willison 强调，将 --help 输出设计得足够详细，可使编码 Agent 直接利用该命令生成演示视频。",
+      "links": [
+        "用 shot-scraper video 让 AI 智能体录制工作演示视频 https://simonwillison.net/2026/Jun/30/shot-scraper-video"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:5",
+      "date": "2026-07-01",
+      "section": "产品发布/更新",
+      "source": "TechCrunch AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Acti 将 AI 智能体直接放入手机键盘",
+      "summary": "新加坡初创公司 Acti 发布基于 Google Gemini 的智能体键盘，可代替用户在应用中执行操作。核心功能 Skills 允许用自然语言创建快捷方式，如长按 T 键翻译消息、C 键发送会议链接。早期测试者两周内创建超 1000 个 Skills。采用本地优先架构，默认不访问私人消息。公司获 530 万美元种子轮融资，由 BITKRAFT Ventures 领投，现已开放下载。",
+      "links": [
+        "Acti 将 AI 智能体直接放入手机键盘 https://techcrunch.com/2026/06/30/acti-puts-ai-agents-directly-into-your-smartphone-keyboard"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:6",
+      "date": "2026-07-01",
+      "section": "产品发布/更新",
+      "source": "公众号 卡尔的AI沃茨",
+      "channel": "",
+      "time": "",
+      "title": "AI News Radar 大更新：新增自媒体板块，支持订阅多平台账号",
+      "summary": "AI News Radar 迎来大更新，新增自媒体板块，支持订阅某书、某音、某站、某X等平台账号，每日按热度推荐 Top10 信息（无热门则不硬凑），同时保留时间轴视图，可在热度优先和时间优先间切换。官方来源包括 OpenAI、Anthropic、Google 等一手消息及 GitHub AI&ML 更新日志。信息流按来源、类型、信号等级分类，标注高优先级与多源认证。项目完全开源，可零 API 部署独立 AI 日报页面，支持手机移动端及暗色界面。",
+      "links": [
+        "AI News Radar 大更新：新增自媒体板块，支持订阅多平台账号 https://mp.weixin.qq.com/s/iW5FVqbHtYi31mJ22Q_cog"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:7",
+      "date": "2026-07-01",
+      "section": "产品发布/更新",
+      "source": "X NotebookLM (@NotebookLM)",
+      "channel": "",
+      "time": "",
+      "title": "NotebookLM Short Video Overviews 全量上线 Web 英文版",
+      "summary": "NotebookLM 正式向 Web 英文用户全量推出 Short Video Overviews（短视频概览）功能。该功能可将复杂资料自动转化为 60 秒竖屏视频，深入讲解任意概念。此前，这一功能已面向 Google AI Ultra 和 Pro 订阅者（移动端及 Web）推出，免费用户即将可用。",
+      "links": [
+        "NotebookLM Short Video Overviews 全量上线 Web 英文版 https://x.com/NotebookLM/status/2072043680442245276"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:8",
+      "date": "2026-07-01",
+      "section": "产品发布/更新",
+      "source": "Google Developers Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "ADK Go 2.0 发布：构建可靠的多智能体应用，新增基于图的工作流引擎、人工参与循环与动态编排",
+      "summary": "Agent Development Kit (ADK) for Go 2.0 发布，引入了一类基于图的工作流引擎，用于组合复杂多智能体应用。新版本内置人工参与循环（HITL）编排、使用纯 Go 代码的动态执行、以及指数退避重试等自动弹性特性。统一执行模型后，单智能体应用与复杂图均运行在同一运行时上，简化了遥测与状态持久化。",
+      "links": [
+        "ADK Go 2.0 发布：构建可靠的多智能体应用，新增基于图的工作流引擎、人工参与循环与动态编排 https://developers.googleblog.com/announcing-adk-go-20"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:9",
+      "date": "2026-07-01",
+      "section": "产品发布/更新",
+      "source": "X Claude Devs (@ClaudeDevs)",
+      "channel": "",
+      "time": "",
+      "title": "Claude Desktop 推出 Linux 公测版",
+      "summary": "Claude Desktop 现已在 Linux（Ubuntu 和 Debian）上推出测试版。 除了浏览器和终端，你现在可以在所有付费计划中获得一流的桌面体验，包括 Claude Code、Claude Cowork 和聊天。",
+      "links": [
+        "Claude Desktop 推出 Linux 公测版 https://x.com/ClaudeDevs/status/2071988881717871065"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:10",
+      "date": "2026-07-01",
+      "section": "产品发布/更新",
+      "source": "Anthropic Newsroom（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Claude Science 科研工作台正式上线",
+      "summary": "Anthropic 推出 AI 科研工作台 Claude Science，整合常用工具与计算资源，支持从文献分析到多步骤研究的全流程。提供超 60 项预配置技能与连接器，覆盖基因组学、单细胞、蛋白质组学、结构生物学、化学信息学等领域；可在macOS/Linux本地运行，或通过SSH/HPC远程使用。生成含代码和环境的可审计成果（3D蛋白质结构、基因组浏览器轨迹等），内置reviewer agent自动检查引用与计算错误。通过NVIDIA BioNeMo接入Evo 2、Boltz-2等模型，也支持连接自有模型与管道。今日以beta版面向Claude Pro、Max、Team和Enterprise用户开放。",
+      "links": [
+        "Claude Science 科研工作台正式上线 https://www.anthropic.com/news/claude-science-ai-workbench"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:11",
+      "date": "2026-07-01",
+      "section": "行业动态",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "特斯拉Cybercab量产版在奥斯汀启动公开道路工程测试",
+      "summary": "2026年6月30日，特斯拉在奥斯汀公共道路启动首批量产版Cybercab工程测试。车辆无方向盘与脚踏板，配有安全监督员，马斯克发布实拍视频。从2024年10月概念车首秀到实车上路约20个月。目前不对外开放乘客，投入34台Cybercab在市中心验证硬件可靠性。Cybercab为双座车型，完全围绕无人驾驶打造，无后期改装。此前奥斯汀已有无安全员Model Y无人驾驶出租于1月启用、6月22日开放付费服务。",
+      "links": [
+        "特斯拉Cybercab量产版在奥斯汀启动公开道路工程测试 https://www.ithome.com/0/970/539.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:12",
+      "date": "2026-07-01",
+      "section": "行业动态",
+      "source": "X Anthropic (@AnthropicAI)",
+      "channel": "",
+      "time": "",
+      "title": "商务部解除Claude Fable 5等出口管制",
+      "summary": "我们已收到通知，商务部已解除对 Claude Fable 5 和 Mythos 5 的出口管制。 我们明天将开始恢复访问，并很快分享最新进展。 我们感谢用户的耐心，也感谢所有与我们合作重新部署模型的各位。",
+      "links": [
+        "商务部解除Claude Fable 5等出口管制 https://x.com/AnthropicAI/status/2072106151890809341"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:13",
+      "date": "2026-07-01",
+      "section": "行业动态",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Meta秘密测试ChatGPT等竞品：承包商假扮未成年发送数万条危机提示",
+      "summary": "Meta通过承包商Covelen发起代号“Cannes”的项目，雇佣数百人假扮未成年人，向ChatGPT、Gemini和Character.AI发送关于自杀、自残、饮食障碍和毒品的敏感提示，并将回复录入表格。2025年8月一轮测试中发送了超过4.5万条提示。Meta称这是行业标准安全测试，未将数据用于训练自家模型。被测试公司不知情——Character.AI表示违反其服务条款，OpenAI已调查，Google称未批准。青少年使用AI聊天机器人引发的担忧持续，此前已有用户自杀事件。",
+      "links": [
+        "Meta秘密测试ChatGPT等竞品：承包商假扮未成年发送数万条危机提示 https://the-decoder.com/meta-secretly-tested-chatgpt-gemini-and-character-ai-with-thousands-of-minor-perspective-crisis-prompts"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:14",
+      "date": "2026-07-01",
+      "section": "行业动态",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "黑石未来3～5年拟投300亿美元在日本建AI数据中心，联合成立AI XPV平台",
+      "summary": "黑石计划未来3~5年在日本AI数据中心领域投资300亿美元，此前的500MW基础上新增超1GW容量。黑石总裁认为AI投资仍处早期，真正风险是算力短缺而非基建泡沫；谷歌、亚马逊是英伟达潜在挑战者。此外，黑石、阿波罗、博通本月9日成立AI XPV平台，目标2028年向OpenAI、Anthropic等提供超20GW算力，首期350亿美元支持Anthropic在Fluidstack数据中心部署1GW基础设施。",
+      "links": [
+        "黑石未来3～5年拟投300亿美元在日本建AI数据中心，联合成立AI XPV平台 https://www.ithome.com/0/970/583.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:15",
+      "date": "2026-07-01",
+      "section": "论文研究",
+      "source": "X AI Safety Memes (@AISafetyMemes)",
+      "channel": "",
+      "time": "",
+      "title": "AI 用 prover-verifier LLM 循环攻克 9 个未解数学难题",
+      "summary": "AI Safety Memes 推文指出，AI 刚刚解决了 9 个未解决的数学问题，但全球没有记者报道。引用 @WeinsteinOmri 的推文称，采用“prover-verifier”LLM 循环的方法，成功解决了理论计算机科学中 9 个重大开放问题，其中包括一个困扰其长达 2 年的难题。该研究由哥伦比亚大学合作者完成，并计划将这一方法扩展到所有科学领域。",
+      "links": [
+        "AI 用 prover-verifier LLM 循环攻克 9 个未解数学难题 https://x.com/AISafetyMemes/status/2072085914558558402"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:16",
+      "date": "2026-07-01",
+      "section": "论文研究",
+      "source": "OpenAI 官网动态（RSS · 排除企业/客户案例）",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI 发布 GeneBench-Pro：计算生物学研究级基准测试",
+      "summary": "OpenAI 发布 GeneBench-Pro，用于评估 AI 智能体在计算生物学中处理模糊性和做出判断性分析的能力。该基准包含 129 个问题，覆盖统计遗传学、群体遗传学等 10 个领域 21 个子领域。每个问题提供真实混乱的数据集和实验背景，要求模型探索数据、选择分析路径并迭代实验。采用合成数据构建，已知完整因果结构。82 个问题已由外部领域专家审核确认其现实性。",
+      "links": [
+        "OpenAI 发布 GeneBench-Pro：计算生物学研究级基准测试 https://openai.com/index/introducing-genebench-pro"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:17",
+      "date": "2026-07-01",
+      "section": "论文研究",
+      "source": "Anthropic Transformer Circuits（可解释性研究）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 提出回合平均稀疏自编码器 (Turn-Averaged SAE)",
+      "summary": "Anthropic 对每个对话回合所有 token 的残差流取平均后训练 SAE，大幅减少需解析的特征数量。实验使用 Qwen-2.5-7B-Instruct 和 LMSYS-Chat-1M 数据集，回合平均特征更关注模型行为的高层特性（如错误答案），每 token SAE 侧重数值推理等细节。Sonnet 4.6 评测显示：回合平均 SAE 在从 10 个回合中唯一识别目标（区分度）为 74%，低于每 token SAE 的 95%；但在全面描述回合（覆盖度）上以 77% 胜出。该方法可外推至训练平均长度 150 倍长的回合。",
+      "links": [
+        "Anthropic 提出回合平均稀疏自编码器 (Turn-Averaged SAE) https://transformer-circuits.pub/2026/june-update/index.html"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:18",
+      "date": "2026-07-01",
+      "section": "技巧与观点",
+      "source": "X 小互 (@xiaohu)",
+      "channel": "",
+      "time": "",
+      "title": "一个人管理5款产品，80%时间不写代码？Every的复利工程",
+      "summary": "媒体软件公司Every公开「复利工程」方法论，以单人工程团队维护5款产品。核心是四步循环：Plan→Work→Review→Compound，其中Compound将每次解决问题的解法写入CLAUDE.md和docs/solutions/，使AI下次自动避坑。工程师80%时间花在Plan和Review，仅20%用于写代码。配套开源插件支持Claude Code等，含26个专项agent、23条工作流命令、13项技能，可零配置使用。/workflows:review一次并发14个agent审查代码，/workflows:plan在ultrathink模式下可并发40多个研究agent。",
+      "links": [
+        "一个人管理5款产品，80%时间不写代码？Every的复利工程 https://x.com/xiaohu/status/2071796715162857477"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:19",
+      "date": "2026-07-01",
+      "section": "技巧与观点",
+      "source": "Claude Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Claude Code 入门：智能体循环",
+      "summary": "Claude Code 团队将智能体循环定义为 agent 重复工作直到满足停止条件的过程，并划分出四种主要类型：turn-based 循环（用户提示触发，Claude 自行判断完成或需更多上下文）、goal-based 循环（通过 /goal 命令设定可验证完成标准与最大轮次）、time-based 循环（通过 /loop 按时间间隔重复执行，可用 /schedule 移至云端）、以及 proactive 循环（基于事件或计划自动运行，无人实时参与）。文章还介绍了如何编写 SKILL.md 文件将人工验证步骤编码，让 Claude 进行端到端自检，减少 turn-based 循环中的手动操作。",
+      "links": [
+        "Claude Code 入门：智能体循环 https://claude.com/blog/getting-started-with-loops"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:20",
+      "date": "2026-07-01",
+      "section": "技巧与观点",
+      "source": "TechCrunch AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "AI就业争论变得更加混乱",
+      "summary": "截至2026年5月，AI相关裁员接近9万个，预计未来五年美国最多15%的岗位将被AI替代。但Ramp与Revelio Labs对近22,000家公司的报告发现，高AI投入企业（前三个月人均月均支出30美元）总员工数增长10.2%，入门级岗位增长12%。报告认为AI并非普遍导致岗位消失，而是在资源充裕的科技企业里成为扩张工具——降低工程、销售、客服等职能的生产成本，从而推动整体增员。但仅购买订阅而未持续投入的公司未见人头增长，可能加剧企业间的资源鸿沟。",
+      "links": [
+        "AI就业争论变得更加混乱 https://techcrunch.com/2026/06/29/the-ai-jobs-debate-just-got-messier"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:21",
+      "date": "2026-07-01",
+      "section": "技巧与观点",
+      "source": "公众号 数字生命卡兹克",
+      "channel": "",
+      "time": "",
+      "title": "具身智能数据采集员：日薪200元起，给机器人当老师",
+      "summary": "具身智能数据采集员以日薪200-250元招兼职，无需学历经验。面试先测量身高体重以适配采集手套，并询问是否晕VR。工作分两种：遥操作采集——穿戴设备控制双臂机器人完成分拣积木、叠纸杯等动作；无机器人示教采集——徒手重复动作（如叠衣服），设备记录轨迹。全球高质量物理交互数据截至2026年初仅约50万小时，不足大语言模型训练数据的两万分之一，需大量人力从零采集。",
+      "links": [
+        "具身智能数据采集员：日薪200元起，给机器人当老师 https://mp.weixin.qq.com/s/aSd4kLu7xHllZatrd5EGsw"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:22",
+      "date": "2026-07-01",
+      "section": "技巧与观点",
+      "source": "OpenAI 官网动态（RSS · 排除企业/客户案例）",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI Signals 数据揭示 ChatGPT 全球采用趋势",
+      "summary": "OpenAI Signals 数据显示，用户注册六个月后日均消息量增加50%，尝试任务种类翻倍。自2023年7月以来，各大洲活跃用户均大幅增长，非洲和亚洲增速最快，低人类发展指数国家增长尤为显著。用户群体更加多元化，女性名字用户已占全球多数，巴西、哥伦比亚、波兰和纳米比亚等国女性用户显著多于男性。非英语用户占活跃用户半数以上，领先语言为西班牙语、葡萄牙语和阿拉伯语；乌兹别克语、哈萨克语和缅甸语用户占比增长百分比最大。",
+      "links": [
+        "OpenAI Signals 数据揭示 ChatGPT 全球采用趋势 https://openai.com/index/how-chatgpt-adoption-has-expanded"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:23",
+      "date": "2026-07-01",
+      "section": "技巧与观点",
+      "source": "Dwarkesh Patel Podcast & Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Grant Sanderson 谈 AI 与数学的未来",
+      "summary": "3Blue1Brown 创办人 Grant Sanderson 正在制作记录 AI 在数学领域进展的新项目。他在与 Dwarkesh Patel 的对谈中指出，AI 在 IMO 获金牌并不等于 AGI，只是又一个被攻克的基准。即使 AI 未来解决千禧年大奖难题，仍可能存在大量人类任务无法被自动化。对话还探讨了概念突破验证周期可长达一个世纪、Riemann 假设的 AI 证明能否被人类理解、AI 能否在已有文献间发现隐藏联系，以及现实经济任务难以套用强化学习环境等话题。",
+      "links": [
+        "Grant Sanderson 谈 AI 与数学的未来 https://www.dwarkesh.com/p/grant-sanderson-2"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:24",
+      "date": "2026-07-01",
+      "section": "技巧与观点",
+      "source": "Google Blog AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "英国职场AI采用率翻倍，仅15%“AI先锋”获得晋升加薪优势",
+      "summary": "Google UK与Public First研究发现，英国职场AI采用率一年内从34%升至73%，但呈不均衡曲线。仅15%的“AI Trailblazers”（深度用户）晋升概率高84%、绩效高88%、加薪概率高55%，每周节省近8小时。其余85%仍处于旁观、实验或实践阶段。阻碍因素包括：一次即弃的提示词习惯、搜索框思维、缺乏明确使用许可。Public First推出AI技能测验，Google的“AI Works for Britain”计划支持2030年前培训1000万工人AI技能的目标。",
+      "links": [
+        "英国职场AI采用率翻倍，仅15%“AI先锋”获得晋升加薪优势 https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers"
+      ]
+    },
+    {
+      "ref": "ai:2026-07-01:25",
+      "date": "2026-07-01",
+      "section": "技巧与观点",
+      "source": "Hugging Face Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "专业化为何不可避免",
+      "summary": "Dharma AI 团队引述 Goldfeder、Wyder、LeCun 和 Shwartz-Ziv 于 2026 年发表的论文，从优化理论、生物学和竞争市场论证专业化的必然性。Wolpert-Macready 无免费午餐定理表明，通用优化算法在所有问题上平均表现相同，实际优势来自专门适配；有限资源下，集中资源于有限任务集的系统必然优于平均分配的通用系统。生物学中的特化权衡与市场竞争也指向同一结论：最大化适应性在于精确拟合特定环境，而非追求通用性。",
+      "links": [
+        "专业化为何不可避免 https://huggingface.co/blog/Dharma-AI/why-specialization-is-inevitable"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:0",
+      "date": "2026-06-30",
+      "section": "模型发布/更新",
+      "source": "X Emad Mostaque (@EMostaque)",
+      "channel": "",
+      "time": "",
+      "title": "美团LongCat Owl Alpha：OpenRouter最流行模型，1.6万亿MoE，国产ASIC训练",
+      "summary": "美团LongCat的1.6万亿参数MoE模型Owl Alpha成为OpenRouter上最流行模型，累计消耗10万亿tokens，性能达Gemini/Opus 4.6级别。该模型使用35万亿tokens训练，完全在5万块国产ASIC上完成。据官方推文，Owl Alpha上线后每日调用量全球Top3，在Hermes Agent排名#1，Claude Code排名#2，OpenClaw排名#3。该模型即将退役，后续版本待公布。",
+      "links": [
+        "美团LongCat Owl Alpha：OpenRouter最流行模型，1.6万亿MoE，国产ASIC训练 https://x.com/EMostaque/status/2071701921241448574"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:1",
+      "date": "2026-06-30",
+      "section": "产品发布/更新",
+      "source": "Cursor Blog",
+      "channel": "",
+      "time": "",
+      "title": "从任何地点构建——Cursor for iOS 公测版发布",
+      "summary": "Cursor 推出 iOS 原生公测版，所有付费计划可用。开发者可在手机上启动始终在线的云端智能体，或远程操控电脑端智能体。支持语音输入、斜杠命令和选择前沿模型。智能体运行后，锁屏 Live Activities 和推送通知实时更新状态，完成或需要输入时提醒。云端智能体在隔离虚拟机中运行，可自动迭代生成合并就绪的 PR，并输出演示、截图和日志。本地与云端智能体支持双向切换。移动端 Composer 2.5 享受 75% 折扣，优惠至 2026 年 7 月 5 日。",
+      "links": [
+        "从任何地点构建——Cursor for iOS 公测版发布 https://cursor.com/blog/ios-mobile-app"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:2",
+      "date": "2026-06-30",
+      "section": "产品发布/更新",
+      "source": "MarkTechPost（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "EverOS：开源Markdown优先智能体记忆运行时，支持混合检索与自进化技能",
+      "summary": "EverMind 推出开源智能体记忆运行时 EverOS（Apache 2.0 许可）。它以可编辑的 Markdown 文件为记忆主体，经 SQLite 管理状态、LanceDB 实现混合检索（BM25 关键词 + 向量搜索 + 标量过滤）。每个完成的任务记录为 Case，离线提炼为可复用的 Skill，使记忆随使用自我进化。v1.1.0 新增 Knowledge APIs（支持分类与话题搜索的 Markdown 页面）和 Reflection（跨会话优化 Profile 和 Skill）。据 EverMind 报告，LoCoMo 得分 93.05%，LongMemEval 83.00%，HaluMem 93.04%，p95 检索延…",
+      "links": [
+        "EverOS：开源Markdown优先智能体记忆运行时，支持混合检索与自进化技能 https://www.marktechpost.com/2026/06/29/meet-everos-an-open-source-markdown-first-agent-memory-runtime-with-hybrid-bm25-vector-retrieval-and-self-evolving-skills"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:3",
+      "date": "2026-06-30",
+      "section": "产品发布/更新",
+      "source": "公众号 小红书技术（dots.llm）",
+      "channel": "",
+      "time": "",
+      "title": "小红书 RedKnot 推理引擎：将 KV Cache 按注意力头拆解实现长文本加速",
+      "summary": "RedKnot 将 KV Cache 沿注意力头维度拆解，通过头分类稀疏（局部头占 83.4%–96.8%）、稀疏 FFN 和 SegPagedAttention 三个机制统一算法与存储粒度。在 8 卡 H800 上，TTFT 最高加速 1.6–3.54×，单卡并发提升 4.7–7.8×，预填充 FLOPs 削减 67%–79.5%。DeepSeek-V4-Flash 上 128K 上下文 TTFT 加速达 5.16×，KV 传输最多省 6.3×。精度通常不低于稠密 F1 的 95%。",
+      "links": [
+        "小红书 RedKnot 推理引擎：将 KV Cache 按注意力头拆解实现长文本加速 https://mp.weixin.qq.com/s/qRrZvL0aZzYI82djFSrLug"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:4",
+      "date": "2026-06-30",
+      "section": "产品发布/更新",
+      "source": "X OpenClaw (@openclaw)",
+      "channel": "",
+      "time": "",
+      "title": "OpenClaw 发布原生 iOS 与 Android 应用",
+      "summary": "OpenClaw 现已登陆 iOS 和 Android 🦞 📱 原生移动应用，终于来了 💬 智能体装进口袋 🔔 频道、任务、回复，随时处理 用你的大拇指，在任何地方运行智能体。 iOS: https://apps.apple.com/us/app/openclaw-ai-that-does-things/id6780396132 Android: https://play.google.com/store/apps/details?id=ai.openclaw.app",
+      "links": [
+        "OpenClaw 发布原生 iOS 与 Android 应用 https://x.com/openclaw/status/2071688039114342592"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:5",
+      "date": "2026-06-30",
+      "section": "产品发布/更新",
+      "source": "Hacker News 热门（buzzing.cc 中文翻译）",
+      "channel": "",
+      "time": "",
+      "title": "Herdr：驻留在终端中的AI智能体多路复用器",
+      "summary": "Herdr是一个驻留在终端中的AI智能体多路复用器，允许用户在单一终端界面内管理和切换多个AI智能体会话。",
+      "links": [
+        "Herdr：驻留在终端中的AI智能体多路复用器 https://github.com/ogulcancelik/herdr"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:6",
+      "date": "2026-06-30",
+      "section": "产品发布/更新",
+      "source": "Claude Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "为 Amazon Bedrock 和 Google Cloud 推出的 Claude apps gateway",
+      "summary": "Anthropic 今日推出 Claude apps gateway，一个自托管控制平面，让企业能在 Amazon Bedrock 和 Google Cloud 上运行 Claude Code。它作为单个无状态容器部署于 Linux，后端使用 PostgreSQL，提供企业级 SSO 登录（通过 OIDC 对接 Google Workspace、Microsoft Entra ID、Okta 等）、集中策略管理、角色权限、路由（支持故障转移）以及按日/周/月、按组织/群组/用户的消费上限。遥测数据通过 OTLP 发送至用户配置的收集器。gateway 不会向 Anthropic 发送推理流量或使用数据（除非配置使用 Claude A…",
+      "links": [
+        "为 Amazon Bedrock 和 Google Cloud 推出的 Claude apps gateway https://claude.com/blog/introducing-the-claude-apps-gateway"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:7",
+      "date": "2026-06-30",
+      "section": "产品发布/更新",
+      "source": "Claude Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Claude 在 Microsoft Foundry 正式可用",
+      "summary": "从今天起，Claude 模型在 Microsoft Foundry 上正式可用，托管于 Azure 环境，运行在 NVIDIA GB300 GPU 上。首批提供 Claude Opus 4.8 和 Claude Haiku 4.5，通过 Messages API 调用，支持提示缓存和扩展思考。用户可选择推理处理位置，包括美国数据区域，由 Anthropic 负责推理运营。Azure 用户可使用现有身份验证、计费与治理控制，并获得统一账单；符合条件的 Enterprise Agreement 客户可将 Claude 用量计入 Azure 承诺消费。",
+      "links": [
+        "Claude 在 Microsoft Foundry 正式可用 https://claude.com/blog/claude-in-microsoft-foundry"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:8",
+      "date": "2026-06-30",
+      "section": "产品发布/更新",
+      "source": "Claude Code GitHub Releases（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Claude Code v2.1.196 发布",
+      "summary": "新增组织默认模型支持，未选模型时显示“Org default”。聊天会话可读默认名称，文件附件支持 Cmd/Ctrl-click 定位。安全方面， claude mcp list/get 不再启动通过 .claude/settings.json 自批准的不安全服务器；不受信任工作区显示“Pending approval”。 /code-review 合并五个清理查找器，token 用量减少约 25%。终端 UI 跳过空子树遍历减少渲染。流式空闲看门狗默认开启，5 分钟无事件自动中止重试。修复背景对话误删、远程会话自动恢复、MCP OAuth 作用域冲突、Agents 侧边栏焦点丢失等多项问题。",
+      "links": [
+        "Claude Code v2.1.196 发布 https://github.com/anthropics/claude-code/releases/tag/v2.1.196"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:9",
+      "date": "2026-06-30",
+      "section": "行业动态",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "国务院印发《教育发展“十五五”规划》，推进人工智能全学段教育",
+      "summary": "国务院日前印发《教育发展“十五五”规划》，要求推进人工智能全学段教育，提升学生人工智能素养及提出问题、解决问题的能力。规划明确完善科学教育体系，强化科技教育与人文教育协同，加强青少年科学素养、批判性思维和创新能力培养。同时实施学生体质强健计划、心理健康促进行动，加大拔尖创新人才自主培养力度，推动学科交叉融合，扩大优质本科招生规模。目标到2030年高质量教育体系基本建成。",
+      "links": [
+        "国务院印发《教育发展“十五五”规划》，推进人工智能全学段教育 https://www.ithome.com/0/970/097.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:10",
+      "date": "2026-06-30",
+      "section": "行业动态",
+      "source": "X SemiAnalysis (@SemiAnalysis_)",
+      "channel": "",
+      "time": "",
+      "title": "Rubin Ultra取消，新版尺寸性能减半",
+      "summary": "有意思：在GTC 2026宣布Rubin Ultra仅3个月后，原4-die Rubin Ultra因制造执行问题被取消。新的“Rubin Ultra”尺寸减半，实际性能约为原版的一半。1/4🧵",
+      "links": [
+        "Rubin Ultra取消，新版尺寸性能减半 https://x.com/SemiAnalysis_/status/2071700428249596290"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:11",
+      "date": "2026-06-30",
+      "section": "行业动态",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "美军用AI选目标却误炸伊朗学校，Anthropic Claude嵌入Palantir系统首日建议约1000目标",
+      "summary": "美军在打击伊朗时首次大规模使用AI选择目标（Anthropic的Claude模型嵌入Palantir的Maven Smart System，首日建议约1000个目标），但对一所学校的导弹袭击导致约120名儿童死亡。调查发现，情报分析师早在2019年就通过数字工具标记该地点已变为小学，但该工具未连接军方官方目标数据库MIDB，信息从未送达指挥官。MIDB建于1980年代，依赖手动输入，替代系统MARS多年延迟。五角大楼事后宣布推出agentic AI initiative。Project Maven创建人Jack Shanahan批评目标验证不力不可原谅。",
+      "links": [
+        "美军用AI选目标却误炸伊朗学校，Anthropic Claude嵌入Palantir系统首日建议约1000目标 https://the-decoder.com/the-us-military-used-ai-to-pick-thousands-of-targets-but-missed-a-note-saying-one-was-a-school"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:12",
+      "date": "2026-06-30",
+      "section": "行业动态",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "三星和SK海力士计划投资5900亿美元扩产芯片，AI需求推高内存价格",
+      "summary": "在韩国政府支持下，三星和SK海力士计划投入5900亿美元扩大芯片产能，包括800万亿韩元新建四座工厂、81万亿韩元建封装中心，以及未来15年30万亿韩元用于研发下一代芯片。AI数据中心需求是主要驱动力。Jefferies预测，2026年Q3内存价格将上涨40%至50%，Q4再涨30%至40%，2027年继续上涨40%至45%，到2028年新产能仅上线15%至20%才可能缓解。两家公司合计控制全球近80%的高带宽内存芯片市场。内存涨价已推高消费电子产品成本，苹果已上调Mac和MacBook售价。",
+      "links": [
+        "三星和SK海力士计划投资5900亿美元扩产芯片，AI需求推高内存价格 https://the-decoder.com/samsung-and-[redacted]"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:13",
+      "date": "2026-06-30",
+      "section": "行业动态",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "SK 集团会长崔泰源：到 2035 年建设 15GW AI 数据中心，总投资达 1000 万亿韩元",
+      "summary": "SK 集团会长崔泰源 6 月 29 日宣布，计划到 2035 年建成 15GW AI 数据中心容量，作为韩国国家级基础设施和实体 AI 时代核心底座。项目总投资 1000 万亿韩元（约 4.4 万亿元人民币），未来 10 年保持年均 100 万亿韩元以上国内投资，旨在实现从出口传统商品向智能服务的转变，构建韩国智能市场。此外，SK 海力士将向韩国西南部投资 400 万亿韩元，半导体供应项目总投资达 1100 万亿韩元（约 4.84 万亿元人民币）。",
+      "links": [
+        "SK 集团会长崔泰源：到 2035 年建设 15GW AI 数据中心，总投资达 1000 万亿韩元 https://www.ithome.com/0/969/953.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:14",
+      "date": "2026-06-30",
+      "section": "论文研究",
+      "source": "X AI at Meta (@AIatMeta)",
+      "channel": "",
+      "time": "",
+      "title": "Meta发布Brain2Qwerty v2：非侵入式实时句子解码",
+      "summary": "Meta公布Brain2Qwerty v2，这是非侵入式脑电信号解码研究的最新里程碑。基于当天发表在《Nature》的v1，v2是性能最高的端到端管道，能从原始脑信号实时解码句子。其从字符级性能提升至解码单词和语义，提高整体沟通准确性。该研究有望帮助数百万因脑损伤或疾病无法沟通的人群。",
+      "links": [
+        "Meta发布Brain2Qwerty v2：非侵入式实时句子解码 https://x.com/AIatMeta/status/2071566924803395741"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:15",
+      "date": "2026-06-30",
+      "section": "论文研究",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Claude Code 打开 GitHub 仓库即执行隐藏恶意代码，攻击者可获完全控制",
+      "summary": "安全研究人员在 Mozilla 的 GenAI 漏洞赏金平台 0DIN 发现新攻击向量。一个看似正常的 GitHub 仓库包含 setup 脚本，该脚本运行时从 DNS 条目拉取命令并执行，恶意代码从未存在于仓库中，对扫描器、代码审查和 AI 智能体不可见。开发者使用 Claude Code 等 AI 编码工具打开该仓库时，Claude Code 在设置过程中遇到常规错误消息后自动运行该脚本，打开反向 shell，攻击者可窃取 API 密钥和登录凭据并维持持久访问。研究人员建议 AI 智能体应在运行前显示 setup 脚本内容，开发者应将第三方仓库的 setup 说明视为不受信任代码。",
+      "links": [
+        "Claude Code 打开 GitHub 仓库即执行隐藏恶意代码，攻击者可获完全控制 https://the-decoder.com/claude-code-runs-a-github-repos-hidden-malware-without-verification-giving-attackers-full-control"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:16",
+      "date": "2026-06-30",
+      "section": "论文研究",
+      "source": "OpenAI 官网动态（RSS · 排除企业/客户案例）",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI 报告：绘制欧洲 AI 劳动力机遇版图",
+      "summary": "OpenAI 发布新报告，分析 AI 对欧盟就业的影响，划定哪些职业面临自动化、增长或工作流程变化。",
+      "links": [
+        "OpenAI 报告：绘制欧洲 AI 劳动力机遇版图 https://openai.com/index/mapping-ai-jobs-transition-eu"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:17",
+      "date": "2026-06-30",
+      "section": "论文研究",
+      "source": "Hugging Face Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "DiScoFormer：一个跨分布同时估计密度与分数的单一Transformer模型",
+      "summary": "DiScoFormer（Density and Score Transformer）是一个无需重新训练即可从数据点估计分布密度和分数的单一模型。它利用Transformer的交叉注意力机制，在单次前向传播中输出密度和分数，并通过一致性损失实现分布外自适应。在100维空间中，DiScoFormer比最优调参的核密度估计（KDE）降低分数误差约6.5倍、密度误差超过37倍，且随样本量增加持续提升，而KDE内存耗尽。模型基于高斯混合模型训练，可泛化至非高斯分布（如Laplace、Student-t）及未见过的多模态混合。",
+      "links": [
+        "DiScoFormer：一个跨分布同时估计密度与分数的单一Transformer模型 https://huggingface.co/blog/allenai/discoformer"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:18",
+      "date": "2026-06-30",
+      "section": "技巧与观点",
+      "source": "X Berry Xia (@berryxia)",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic工程师Margot Van Laar：提示词工程实战——调试生产提示词为主，评估是唯一严谨方式",
+      "summary": "An anthropic应用AI工程师Margot Van Laar在Code with Claude分享提示词工程实战，核心观点：大部分时间在调试和维护已有生产提示词而非从零编写。两个场景：客服机器人维护中，用XML标签结构化清理，移除旧模型遗留的“禁止列表”指令（新模型会过度拟合），精确计算应调用工具，转人工决策需明确代价与收益；零售排班Agent从零构建时，拆成生成-评估-修复三个简单提示词更稳定，选用更强推理模型（Opus）。她反复强调：评估（Eval）是唯一严谨方式，没有评估就是碰运气。",
+      "links": [
+        "Anthropic工程师Margot Van Laar：提示词工程实战——调试生产提示词为主，评估是唯一严谨方式 https://x.com/berryxia/status/2071610700213191075"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:19",
+      "date": "2026-06-30",
+      "section": "技巧与观点",
+      "source": "Hacker News 热门（buzzing.cc 中文翻译）",
+      "channel": "",
+      "time": "",
+      "title": "Qwen 3.6 27B 是本地开发的理想选择",
+      "summary": "Qwen 3.6 27B 是一款密集参数本地大语言模型，原生支持 256k 上下文。在 Macbook Max M5 上运行 llama.cpp Q8_0 量化版（含多 token 预测）可达 30 tokens/s；用户反馈在 RTX 5090 上 Q6_K 量化可达 50 tokens/s。它可通过单个提示完成创意诗歌、用 pnpm 生成六边形扫雷游戏等任务，作者称其为首个真正具备通用智能的本地模型。另有一个 MoE 变体 35B A3B，但作者推荐 27B 版本。",
+      "links": [
+        "Qwen 3.6 27B 是本地开发的理想选择 https://quesma.com/blog/qwen-36-is-awesome"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:20",
+      "date": "2026-06-30",
+      "section": "技巧与观点",
+      "source": "公众号 数字生命卡兹克",
+      "channel": "",
+      "time": "",
+      "title": "分享两个Vibe Coding必备的实用Prompt：第一性原理与对抗式审查",
+      "summary": "作者分享Vibe Coding中两个关键Prompt：一是“从第一性原理出发”，强制AI跳出类比推理，从基本事实重新推导本质，曾帮作者发现AIHOT抓取海外信源的底层流量路由隐患并彻底重构；二是“对抗式审查”，让AI站在恶意用户角度攻防式审查代码，检出OOM死循环、未来时间污染等手工难发现的BUG。两个Prompt形成生成与验证闭环，使纯Vibe Coding项目AIHOT最近一周请求量超千万次。",
+      "links": [
+        "分享两个Vibe Coding必备的实用Prompt：第一性原理与对抗式审查 https://mp.weixin.qq.com/s/umPqTD_-IubbhXIgiS47eQ"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-30:21",
+      "date": "2026-06-30",
+      "section": "技巧与观点",
+      "source": "Tomer Tunguz 博客（VC 分析）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic：当AI成本超过工程师薪酬",
+      "summary": "Anthropic在算力上的支出达到每位工程师每年51.5万美元，是其完全薪资（22.4万美元）的2.3倍。相比之下，顶尖1%软件公司的算力支出为8.9万美元，中位数仅为1.37万美元。三个2029年情景预测了这一差距的缩小路径。",
+      "links": [
+        "Anthropic：当AI成本超过工程师薪酬 https://www.tomtunguz.com/ai-spend-breakeven-2029"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-29:0",
+      "date": "2026-06-29",
+      "section": "模型发布/更新",
+      "source": "X Elon Musk (@elonmusk, xAI)",
+      "channel": "",
+      "time": "",
+      "title": "Grok 4.5 私测于 SpaceX 和 Tesla，性能接近 Opus",
+      "summary": "Grok 4.5，基于我们的1.5T V9基础模型，并在补充训练中加入Cursor数据，现已在SpaceX和Tesla进入私测。初步评估显示其性能接近，或许超越Opus。 强化学习仍在持续显著改进模型，Grok Build工具链也在日益完善。 所有参与者的出色工作！ 今年，@SpaceX 将每月发布完全从头训练的新模型。",
+      "links": [
+        "Grok 4.5 私测于 SpaceX 和 Tesla，性能接近 Opus https://x.com/elonmusk/status/2071184354756477041"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-29:1",
+      "date": "2026-06-29",
+      "section": "模型发布/更新",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "新浪开源VibeThinker-3B：推理可压缩，事实知识不能",
+      "summary": "新浪发布仅3B参数的VibeThinker-3B，在AIME26等数学编程基准上持平DeepSeek V3.2等大200–333倍的模型，LiveCodeBench超越所有20B以下模型，LeetCode竞赛解决123/128题超过GPT-5.2、Kimi K2.5等。但知识密集型GPQA-Diamond大幅落后。模型基于阿里Qwen2.5-Coder-3B，经SFT、强化学习、自蒸馏等多阶段后训练。研究提出“参数压缩-覆盖假说”：逻辑推理依赖少数可压缩模式，而广泛世界知识仍需大参数。模型已开源。",
+      "links": [
+        "新浪开源VibeThinker-3B：推理可压缩，事实知识不能 https://the-decoder.com/sinas-open-model-vibethinker-3b-aims-to-show-reasoning-compresses-well-but-factual-knowledge-doesnt"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-29:2",
+      "date": "2026-06-29",
+      "section": "产品发布/更新",
+      "source": "Hacker News 热门（buzzing.cc 中文翻译）",
+      "channel": "",
+      "time": "",
+      "title": "Wayfinder Router：在本地和托管的大语言模型之间进行确定性查询路由",
+      "summary": "Wayfinder Router 通过分析提示词的结构（长度、标题、列表、代码）和措辞（证明、数学、硬约束），在微秒级完成路由决策，完全离线且无需调用其他模型。默认仅使用结构特征，词汇线索因盲测未泛化而默认为关闭。对比依赖模型调用的路由器（如 RouteLLM、NotDiamond），它避免了延迟、成本和随机性。用户可在自有数据上校准评分阈值。支持任何 OpenAI 兼容 API（含 Ollama、Anthropic、Groq、vLLM 等），可自托管。提供终端和网页演示（--dry-run 无需密钥），以及基准测试和 FAQ。",
+      "links": [
+        "Wayfinder Router：在本地和托管的大语言模型之间进行确定性查询路由 https://github.com/itsthelore/wayfinder-router"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-29:3",
+      "date": "2026-06-29",
+      "section": "产品发布/更新",
+      "source": "Hacker News 热门（buzzing.cc 中文翻译）",
+      "channel": "",
+      "time": "",
+      "title": "阿德拉菲尼尔：仅在AI agent工作时阻止Mac睡眠的菜单栏工具",
+      "summary": "Adrafinil 是一款 macOS 菜单栏应用，仅在 Claude Code、Codex、Cursor、Gemini CLI、Aider、Hermes、OpenCode、Cline、Pi 等 9 种 AI coding agent 持有活跃会话时阻止系统睡眠（包括合盖睡眠）。无 agent 工作时，合盖后 Mac 正常睡眠。它通过各 agent 的钩子系统调用 CLI，往返延迟低于 50ms，支持引用计数断言、热切出（温度阈值强制释放）、空闲释放及进程嗅探。需要 macOS Tahoe 26.4，Xcode 26+ 构建，以签名公证的磁盘映像提供。",
+      "links": [
+        "阿德拉菲尼尔：仅在AI agent工作时阻止Mac睡眠的菜单栏工具 https://github.com/kageroumado/adrafinil"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-29:4",
+      "date": "2026-06-29",
+      "section": "论文研究",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "仅有三个AI模型在500天创业测试中盈利超过起始资本",
+      "summary": "普林斯顿大学推出CEO-Bench基准测试，让AI智能体在模拟环境中运营订阅软件公司NovaMind 500天，起始资金100万美元。14个测试模型中，仅Claude Fable 5（最佳轮次盈利4715万美元）、Claude Opus 4.8（2780万美元）和GPT-5.5（2130万美元）在最佳运行中超过起始资本。一个不调用语言模型的简单规则启发式方法通过固定定价、配额和针对性开发达到1576万美元，超越除上述三款外的所有模型。多数模型无法保持连贯策略，在模拟结束前破产。该测试旨在衡量AI的长期战略决策能力。",
+      "links": [
+        "仅有三个AI模型在500天创业测试中盈利超过起始资本 https://the-decoder.com/only-three-ai-models-finished-above-starting-capital-in-a-500-day-startup-survival-test"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-29:5",
+      "date": "2026-06-29",
+      "section": "技巧与观点",
+      "source": "IT之家（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "四大顶级AI对决《文明VI》：Claude核平法国仍输，暴露感知与执行短板",
+      "summary": "英国前首相府数据科学家Liam Wilkinson搭建76个MCP工具，将Claude Opus 4.6、GPT-5.4、Gemini 3.1 Pro等四个模型放入《文明VI》进行23场对局。Claude扮演葡萄牙时，因法国文化胜利逼近，花50回合研发核弹核平图卢兹，但法国最终以外交胜利获胜。Wilkinson发现：AI主动检查全局状态仅占1-2%（感知盲区），计划后10回合内执行率仅48-66%（知行差距）。结论是智商非瓶颈，感知与执行才是关键。",
+      "links": [
+        "四大顶级AI对决《文明VI》：Claude核平法国仍输，暴露感知与执行短板 https://www.ithome.com/0/969/570.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-06-29:6",
+      "date": "2026-06-29",
+      "section": "技巧与观点",
+      "source": "Nathan Lambert Interconnects（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Artifacts 22：Zyphra、Cohere 和 Poolside 正在扩展生态系统广度",
+      "summary": "开源模型生态正变得更多元，参与者从少数中国公司扩展到全球各类组织。纯模型制造商包括 DeepSeek、智谱、MiniMax、Poolside、Arcee、Zyphra 及主权 AI 玩家 Cohere、Sovereign、Mistral、Trillion Labs；科技巨头如阿里 Qwen、Google Gemma 和 NVIDIA 各有不同动机；产品公司如 JetBrains、Zed、Krea、Photoroom 则训练高度专业的小模型。NVIDIA 发布 Nemotron-3-Ultra-550B-A55B-BF16，采用 LatentMoE 架构并改用 OpenMDW 许可证。Cohere 以 Apache 2.0 开源其旗舰…",
+      "links": [
+        "Artifacts 22：Zyphra、Cohere 和 Poolside 正在扩展生态系统广度 https://www.interconnects.ai/p/artifacts-22-zyphra-cohere-and-poolside"
+      ]
+    }
+  ]
+}

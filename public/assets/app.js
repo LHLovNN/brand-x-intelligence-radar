@@ -1,3 +1,25 @@
+const DITING_HISTORY_RESULT_PAGE_SIZE = 30;
+const DITING_HISTORY_SEARCH_DEBOUNCE_MS = 300;
+
+function emptyDitingHistorySearchState() {
+  return {
+    open: false,
+    query: "",
+    range: "all",
+    facet: "all",
+    loading: false,
+    complete: false,
+    error: "",
+    results: [],
+    visibleLimit: DITING_HISTORY_RESULT_PAGE_SIZE,
+    searchedShards: 0,
+    totalShards: 0,
+    coverageLabel: "",
+    requestId: 0,
+    debounceTimer: 0,
+  };
+}
+
 const state = {
   overview: null,
   daily: null,
@@ -27,6 +49,14 @@ const state = {
     ai: { date: "", section: "all", source: "all", query: "" },
     tg: { date: "", section: "all", source: "all", query: "" },
   },
+  dtHistorySearch: {
+    ai: emptyDitingHistorySearchState(),
+    tg: emptyDitingHistorySearchState(),
+  },
+  dtHistorySearchManifests: { ai: null, tg: null },
+  dtHistorySearchManifestLoads: new Map(),
+  dtHistorySearchShardCache: { ai: new Map(), tg: new Map() },
+  pendingDitingResult: null,
   dtDateRailScroll: { ai: 0, tg: 0 },
   platformExpandedDates: new Set(),
   platformTagFilter: "",
@@ -669,6 +699,8 @@ function route() {
 
 function render() {
   const current = route();
+  const activeDitingKind = current.name === "aiDaily" ? "ai" : current.name === "tgDaily" ? "tg" : "";
+  syncDitingHistorySearchVisibility(activeDitingKind);
   const routeKey = current.name;
   const previousRouteKey = state.lastRouteKey;
   const content = document.getElementById("content");
@@ -1223,6 +1255,7 @@ function platformTimelineCard(item) {
 
 function ditingDigestPage(kind) {
   const config = DT_DIGEST_KIND_CONFIG[kind];
+  const historySearch = state.dtHistorySearch[kind];
   const entries = ditingDigestEntries(kind);
   const loadedDetails = state.dtDigests[kind] || [];
   const filters = state.dtDigestFilters[kind] || { date: "", section: "all", source: "all", query: "" };
@@ -1262,14 +1295,22 @@ function ditingDigestPage(kind) {
           <strong>${escapeHtml(selected.title || config.label)}</strong>
           <span>${escapeHtml(selected.hero_date || `${selected.date || "未同步"} · ${allItems.length} 条内容`)}</span>
         </div>
-        <button
-          class="text-button primary${todayEntry ? "" : " disabled"}"
-          type="button"
-          data-dt-today="${escapeHtml(kind)}"
-          data-dt-today-date="${escapeHtml(todayDate)}"
-          ${todayEntry ? "" : "disabled"}
-          title="${todayEntry ? "切换到系统当前日期的站内日报" : "今日日报尚未同步"}"
-        >查看今日日报</button>
+        <div class="diting-toolbar-actions">
+          <button
+            class="text-button${historySearch?.open ? " primary" : ""}"
+            type="button"
+            data-dt-history-toggle="${escapeHtml(kind)}"
+            aria-expanded="${historySearch?.open ? "true" : "false"}"
+          >全历史搜索</button>
+          <button
+            class="text-button primary${todayEntry ? "" : " disabled"}"
+            type="button"
+            data-dt-today="${escapeHtml(kind)}"
+            data-dt-today-date="${escapeHtml(todayDate)}"
+            ${todayEntry ? "" : "disabled"}
+            title="${todayEntry ? "切换到系统当前日期的站内日报" : "今日日报尚未同步"}"
+          >查看今日日报</button>
+        </div>
       </div>
       ${ditingDateRail(kind, entries, selected.date, loadedDetails)}
       <div class="diting-filter-row${structuralFilters ? "" : " search-only"}">
@@ -1305,6 +1346,7 @@ function ditingDigestPage(kind) {
         <span>${escapeHtml(state.dtDigestIndex?.generated_at_label || "")}</span>
       </div>
     </section>
+    ${historySearch?.open ? ditingHistorySearchPanel(kind) : ""}
     <section class="diting-digest-feed">
       ${detailError
         ? inlineLoadError(`${config.title}该日内容加载失败`, detailError, "diting", selectedEntry?.date || filters.date, kind)
@@ -1347,11 +1389,18 @@ function flattenDitingDigestItems(digest) {
 }
 
 function ditingFilteredSections(digest, config, filters) {
+  const kindKey = config.routeName === "tgDaily" ? "tg" : "ai";
+  const dateKey = String(digest.date || "");
+  let flatIndex = 0;
   return (digest.sections || [])
     .map((section) => {
       const sectionTitle = section.title || "日报内容";
       const items = (section.items || [])
-        .map((item) => ({ ...item, section_title: sectionTitle }))
+        .map((item) => ({
+          ...item,
+          section_title: sectionTitle,
+          _search_ref: dateKey ? `${kindKey}:${dateKey}:${flatIndex++}` : "",
+        }))
         .filter((item) => ditingItemMatchesFilters(item, config, filters));
       return { ...section, title: sectionTitle, items };
     })
@@ -1387,6 +1436,385 @@ function ditingSectionOptions(digest) {
 function ditingSourceOptions(items, config) {
   return [...new Set(items.map((item) => ditingItemSource(item, config)).filter(Boolean))]
     .sort((a, b) => a.localeCompare(b, "zh-Hans-CN"));
+}
+
+const DITING_HISTORY_RANGES = [
+  ["all", "全部历史"],
+  ["30d", "近30天"],
+  ["90d", "近90天"],
+  ["year", "本年度"],
+];
+
+function ditingHistoryRangeLabel(range) {
+  return DITING_HISTORY_RANGES.find(([value]) => value === range)?.[1] || "全部历史";
+}
+
+function ditingHistorySearchTerms(query) {
+  return String(query || "")
+    .trim()
+    .toLowerCase()
+    .split(/\s+/)
+    .filter(Boolean);
+}
+
+function ditingDateDaysBefore(dateText, days) {
+  const parts = String(dateText || "").split("-").map(Number);
+  if (parts.length !== 3 || parts.some((part) => !Number.isFinite(part))) return "";
+  const value = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+  value.setUTCDate(value.getUTCDate() - days);
+  return value.toISOString().slice(0, 10);
+}
+
+function ditingHistoryCutoff(range, latestDate) {
+  if (range === "30d") return ditingDateDaysBefore(latestDate, 29);
+  if (range === "90d") return ditingDateDaysBefore(latestDate, 89);
+  if (range === "year") return latestDate ? `${String(latestDate).slice(0, 4)}-01-01` : "";
+  return "";
+}
+
+function ditingHistoryRecordHaystack(record) {
+  if (record._historyHaystack) return record._historyHaystack;
+  record._historyHaystack = [
+    record.title,
+    record.summary,
+    record.source,
+    record.channel,
+    record.time,
+    record.section,
+    ...(Array.isArray(record.links) ? record.links : []),
+  ]
+    .join(" ")
+    .toLowerCase();
+  return record._historyHaystack;
+}
+
+function ditingHistoryRecordMatches(record, terms) {
+  const haystack = ditingHistoryRecordHaystack(record);
+  return terms.every((term) => haystack.includes(term));
+}
+
+function escapeSearchRegExp(value) {
+  return String(value || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function ditingHistoryHighlightHtml(value, terms) {
+  const text = String(value || "");
+  const activeTerms = [...new Set(terms.filter(Boolean))].sort((a, b) => b.length - a.length);
+  if (!text || !activeTerms.length) return escapeHtml(text);
+  const pattern = new RegExp(`(${activeTerms.map(escapeSearchRegExp).join("|")})`, "gi");
+  return text
+    .split(pattern)
+    .map((part, index) => (index % 2 ? `<mark>${escapeHtml(part)}</mark>` : escapeHtml(part)))
+    .join("");
+}
+
+function ditingHistoryFacetLabel(kind) {
+  return kind === "tg" ? "频道" : "板块";
+}
+
+function ditingHistoryFacetOptions(kind, searchState) {
+  const manifest = state.dtHistorySearchManifests[kind];
+  const values = manifest?.facets?.[kind === "tg" ? "channels" : "sections"] || [];
+  const options = new Set(values);
+  if (searchState.facet && searchState.facet !== "all") options.add(searchState.facet);
+  return [...options].sort((a, b) => a.localeCompare(b, "zh-Hans-CN"));
+}
+
+function updateDitingHistoryFacetOptions(kind) {
+  const select = document.querySelector(`[data-dt-history-facet="${cssAttributeValue(kind)}"]`);
+  if (!select) return;
+  const searchState = state.dtHistorySearch[kind];
+  if (!searchState) return;
+  const label = ditingHistoryFacetLabel(kind);
+  select.innerHTML = `<option value="all">全部${escapeHtml(label)}</option>${ditingHistoryFacetOptions(kind, searchState)
+    .map((value) => `<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`)
+    .join("")}`;
+  select.value = searchState.facet || "all";
+}
+
+function ditingHistorySnippet(record, terms) {
+  const summary = compactDisplayText(record.summary || "");
+  if (!summary) return "";
+  const lower = summary.toLowerCase();
+  let matchIndex = -1;
+  terms.forEach((term) => {
+    const index = lower.indexOf(term);
+    if (index >= 0 && (matchIndex < 0 || index < matchIndex)) matchIndex = index;
+  });
+  if (matchIndex < 0) return summary.length > 220 ? `${summary.slice(0, 220)}…` : summary;
+  const start = Math.max(0, matchIndex - 42);
+  const end = Math.min(summary.length, start + 220);
+  return `${start > 0 ? "…" : ""}${summary.slice(start, end)}${end < summary.length ? "…" : ""}`;
+}
+
+function ditingHistorySearchPanel(kind) {
+  const searchState = state.dtHistorySearch[kind];
+  if (!searchState?.open) return "";
+  const config = DT_DIGEST_KIND_CONFIG[kind];
+  const facetLabel = ditingHistoryFacetLabel(kind);
+  return `
+    <section class="diting-history-panel" data-dt-history-panel="${escapeHtml(kind)}" aria-label="${escapeHtml(config.title)}全历史搜索">
+      <div class="diting-history-head">
+        <div>
+          <strong>搜索全部历史${escapeHtml(config.label)}</strong>
+          <span>按时间从新到旧逐个加载搜索分片，不影响当前日报首屏</span>
+        </div>
+        <button class="text-button" type="button" data-dt-history-close="${escapeHtml(kind)}">关闭</button>
+      </div>
+      <form class="diting-history-form" data-dt-history-form="${escapeHtml(kind)}">
+        <label class="diting-history-query">
+          <span>关键词</span>
+          <input type="search" value="${escapeHtml(searchState.query)}" placeholder="输入关键词，搜索全部历史${escapeHtml(config.label)}…" data-dt-history-input="${escapeHtml(kind)}" />
+        </label>
+        <label class="diting-history-range">
+          <span>时间范围</span>
+          <select data-dt-history-range="${escapeHtml(kind)}">
+            ${DITING_HISTORY_RANGES.map(([value, label]) => `<option value="${value}"${searchState.range === value ? " selected" : ""}>${escapeHtml(label)}</option>`).join("")}
+          </select>
+        </label>
+        <label class="diting-history-facet">
+          <span>${escapeHtml(facetLabel)}</span>
+          <select data-dt-history-facet="${escapeHtml(kind)}">
+            <option value="all">全部${escapeHtml(facetLabel)}</option>
+            ${ditingHistoryFacetOptions(kind, searchState).map((value) => `<option value="${escapeHtml(value)}"${searchState.facet === value ? " selected" : ""}>${escapeHtml(value)}</option>`).join("")}
+          </select>
+        </label>
+        <button class="text-button primary" type="submit">搜索</button>
+      </form>
+      <div class="diting-history-results" data-dt-history-results="${escapeHtml(kind)}">
+        ${ditingHistoryResultsHtml(kind)}
+      </div>
+    </section>
+  `;
+}
+
+function ditingHistoryResultsHtml(kind) {
+  const searchState = state.dtHistorySearch[kind];
+  const terms = ditingHistorySearchTerms(searchState.query);
+  if (!terms.length) {
+    return `<div class="diting-history-hint">输入关键词后，会从最近一周的搜索分片开始，按日期从新到旧逐步检索；多个关键词用空格分隔。</div>`;
+  }
+  const statusParts = [];
+  if (searchState.loading) {
+    statusParts.push(searchState.totalShards ? `已检索 ${searchState.searchedShards}/${searchState.totalShards} 个分片` : "正在加载搜索索引");
+    if (searchState.coverageLabel) statusParts.push(`覆盖至 ${formatDateShort(searchState.coverageLabel)}`);
+    statusParts.push(`已命中 ${searchState.results.length} 条`);
+  } else if (searchState.complete) {
+    statusParts.push(`共 ${searchState.results.length} 条`);
+    statusParts.push(`${ditingHistoryRangeLabel(searchState.range)} · 已检索 ${searchState.searchedShards}/${searchState.totalShards} 个分片`);
+  }
+  const statusHtml = statusParts.length ? `<div class="diting-history-status">${escapeHtml(statusParts.join(" · "))}</div>` : "";
+  const errorHtml = searchState.error
+    ? `<div class="diting-history-error" role="alert"><span>${escapeHtml(searchState.error)}</span><button class="text-button" type="button" data-dt-history-retry="${escapeHtml(kind)}">重试</button></div>`
+    : "";
+  if (!searchState.results.length) {
+    if (searchState.loading) {
+      return `${errorHtml}${statusHtml}<div class="diting-history-hint">${searchState.totalShards ? "正在加载最近的历史搜索分片…" : "正在准备全历史搜索…"}</div>`;
+    }
+    if (searchState.complete) return `${errorHtml}${statusHtml}<div class="diting-history-hint">没有找到匹配内容。</div>`;
+    return `${errorHtml}${statusHtml}`;
+  }
+  const visibleResults = searchState.results.slice(0, searchState.visibleLimit);
+  const moreButton = searchState.results.length > visibleResults.length
+    ? `<button class="text-button diting-history-more" type="button" data-dt-history-more="${escapeHtml(kind)}">加载更多（剩余 ${searchState.results.length - visibleResults.length} 条）</button>`
+    : "";
+  return `${errorHtml}${statusHtml}<div class="diting-history-result-list">${visibleResults.map((record) => ditingHistoryResultHtml(kind, record, terms)).join("")}</div>${moreButton}`;
+}
+
+function ditingHistoryResultHtml(kind, record, terms) {
+  const title = compactDisplayText(record.title || record.summary || "未命名条目");
+  const snippet = ditingHistorySnippet(record, terms);
+  const meta = [record.date, record.section, record.source, record.time].filter(Boolean);
+  return `
+    <article class="diting-history-result">
+      <div class="diting-history-result-meta">
+        ${meta.map((value) => `<span>${escapeHtml(value)}</span>`).join("")}
+      </div>
+      <button
+        class="diting-history-result-button"
+        type="button"
+        data-dt-history-jump="${escapeHtml(record.ref || "")}"
+        data-dt-history-kind="${escapeHtml(kind)}"
+        data-dt-history-date="${escapeHtml(record.date || "")}"
+      >
+        <strong>${ditingHistoryHighlightHtml(title, terms)}</strong>
+        ${snippet ? `<span>${ditingHistoryHighlightHtml(snippet, terms)}</span>` : ""}
+      </button>
+    </article>
+  `;
+}
+
+function updateDitingHistoryResults(kind) {
+  const node = document.querySelector(`[data-dt-history-results="${cssAttributeValue(kind)}"]`);
+  if (!node) return;
+  node.innerHTML = ditingHistoryResultsHtml(kind);
+  bindDitingHistoryResultEvents(kind);
+}
+
+async function ensureDitingHistoryManifest(kind) {
+  if (state.dtHistorySearchManifests[kind]) return state.dtHistorySearchManifests[kind];
+  if (state.dtHistorySearchManifestLoads.has(kind)) return state.dtHistorySearchManifestLoads.get(kind);
+  const promise = loadJson(`./dashboard-data/dt-digests/search/${kind}/manifest.json`)
+    .then((manifest) => {
+      state.dtHistorySearchManifests[kind] = manifest;
+      return manifest;
+    })
+    .finally(() => state.dtHistorySearchManifestLoads.delete(kind));
+  state.dtHistorySearchManifestLoads.set(kind, promise);
+  return promise;
+}
+
+function loadDitingHistoryShard(kind, shard) {
+  const cache = state.dtHistorySearchShardCache[kind];
+  const path = String(shard.path || "");
+  if (cache.has(path)) return cache.get(path);
+  const promise = loadJson(`./${path}`).catch((error) => {
+    cache.delete(path);
+    throw error;
+  });
+  cache.set(path, promise);
+  return promise;
+}
+
+async function runDitingHistorySearch(kind) {
+  const searchState = state.dtHistorySearch[kind];
+  if (!searchState) return;
+  searchState.requestId += 1;
+  const requestId = searchState.requestId;
+  window.clearTimeout(searchState.debounceTimer);
+  searchState.debounceTimer = 0;
+  const terms = ditingHistorySearchTerms(searchState.query);
+  searchState.error = "";
+  searchState.complete = false;
+  searchState.results = [];
+  searchState.searchedShards = 0;
+  searchState.totalShards = 0;
+  searchState.coverageLabel = "";
+  searchState.visibleLimit = DITING_HISTORY_RESULT_PAGE_SIZE;
+  searchState.loading = Boolean(terms.length);
+  updateDitingHistoryResults(kind);
+  if (!terms.length) return;
+
+  let manifest;
+  try {
+    manifest = await ensureDitingHistoryManifest(kind);
+  } catch (error) {
+    if (requestId !== searchState.requestId) return;
+    searchState.loading = false;
+    searchState.error = error?.message || "全历史搜索索引加载失败";
+    updateDitingHistoryResults(kind);
+    return;
+  }
+  if (requestId !== searchState.requestId || !searchState.open) return;
+  updateDitingHistoryFacetOptions(kind);
+  const cutoff = ditingHistoryCutoff(searchState.range, manifest.latest_date || dashboardTodayDate());
+  const shards = (manifest.shards || []).filter((shard) => !cutoff || String(shard.end_date || "") >= cutoff);
+  searchState.totalShards = shards.length;
+  updateDitingHistoryResults(kind);
+  if (!shards.length) {
+    searchState.loading = false;
+    searchState.complete = true;
+    updateDitingHistoryResults(kind);
+    return;
+  }
+
+  let failedShards = 0;
+  let lastError = "";
+  for (const shard of shards) {
+    if (requestId !== searchState.requestId || !searchState.open) return;
+    try {
+      const payload = await loadDitingHistoryShard(kind, shard);
+      if (requestId !== searchState.requestId || !searchState.open) return;
+      const matches = (payload.items || []).filter((record) => {
+        if (cutoff && String(record.date || "") < cutoff) return false;
+        if (searchState.facet !== "all") {
+          const facetValue = kind === "tg" ? record.source : record.section;
+          if (facetValue !== searchState.facet) return false;
+        }
+        return ditingHistoryRecordMatches(record, terms);
+      });
+      if (matches.length) searchState.results.push(...matches);
+      searchState.searchedShards += 1;
+      searchState.coverageLabel = String(shard.start_date || shard.end_date || "");
+    } catch (error) {
+      if (requestId !== searchState.requestId) return;
+      failedShards += 1;
+      lastError = error?.message || "分片加载失败";
+      searchState.searchedShards += 1;
+    }
+    updateDitingHistoryResults(kind);
+  }
+  if (requestId !== searchState.requestId || !searchState.open) return;
+  searchState.loading = false;
+  searchState.complete = true;
+  if (failedShards) {
+    searchState.error = `有 ${failedShards} 个历史分片加载失败，结果可能不完整${lastError ? `（${lastError}）` : ""}`;
+  }
+  updateDitingHistoryResults(kind);
+}
+
+function bindDitingHistoryResultEvents(kind) {
+  document.querySelectorAll(`[data-dt-history-jump][data-dt-history-kind="${cssAttributeValue(kind)}"]`).forEach((button) => {
+    button.addEventListener("click", () => {
+      const date = button.dataset.dtHistoryDate || "";
+      const ref = button.dataset.dtHistoryJump || "";
+      jumpToDitingHistoryResult(kind, date, ref);
+    });
+  });
+}
+
+async function jumpToDitingHistoryResult(kind, date, ref) {
+  if (!date || !state.dtDigestFilters[kind]) return;
+  const searchState = state.dtHistorySearch[kind];
+  if (searchState) {
+    searchState.open = false;
+    searchState.loading = false;
+    searchState.requestId += 1;
+    window.clearTimeout(searchState.debounceTimer);
+    searchState.debounceTimer = 0;
+  }
+  state.dtDigestFilters[kind].date = date;
+  state.dtDigestFilters[kind].section = "all";
+  state.dtDigestFilters[kind].source = "all";
+  state.dtDigestFilters[kind].query = "";
+  state.dtDateRailScroll[kind] = 0;
+  state.pendingDitingResult = { kind, date, ref };
+  const loadPromise = ensureDitingDigestDetail(kind, date);
+  render();
+  await loadPromise;
+  const routeName = kind === "tg" ? "tgDaily" : "aiDaily";
+  if (route().name !== routeName) {
+    state.pendingDitingResult = null;
+    return;
+  }
+  render();
+  applyPendingDitingResultHighlight();
+}
+
+function applyPendingDitingResultHighlight() {
+  const pending = state.pendingDitingResult;
+  if (!pending) return;
+  state.pendingDitingResult = null;
+  window.requestAnimationFrame(() => {
+    const target = document.querySelector(`[data-diting-ref="${cssAttributeValue(pending.ref)}"]`);
+    if (!target) return;
+    target.classList.add("search-target");
+    target.scrollIntoView({ behavior: "smooth", block: "center" });
+    window.setTimeout(() => target.classList.remove("search-target"), 3000);
+  });
+}
+
+function syncDitingHistorySearchVisibility(activeKind) {
+  ["ai", "tg"].forEach((kind) => {
+    if (kind === activeKind) return;
+    const searchState = state.dtHistorySearch[kind];
+    if (!searchState?.open) return;
+    searchState.open = false;
+    searchState.requestId += 1;
+    searchState.loading = false;
+    window.clearTimeout(searchState.debounceTimer);
+    searchState.debounceTimer = 0;
+  });
 }
 
 function ditingDateRail(kind, entries, selectedDate, loadedDetails = []) {
@@ -1426,6 +1854,7 @@ function ditingSectionBlock(section, config) {
 
 function ditingDigestCard(item, config) {
   const source = ditingItemSource(item, config);
+  const searchRef = String(item._search_ref || "");
   const tgChannelName = config.routeName === "tgDaily" ? compactDisplayText(item.channel_name || item.channelName || "") : "";
   const title = compactDisplayText(item.title || item.summary || "未命名条目");
   const url = safeExternalUrl(item.url || "");
@@ -1441,7 +1870,7 @@ function ditingDigestCard(item, config) {
   const showSectionMeta = config.routeName !== "tgDaily";
   const showSourceMeta = config.routeName !== "tgDaily";
   return `
-    <article class="diting-card${config.routeName === "tgDaily" ? " tg-digest-card" : ""}">
+    <article class="diting-card${config.routeName === "tgDaily" ? " tg-digest-card" : ""}"${searchRef ? ` data-diting-ref="${escapeHtml(searchRef)}"` : ""}>
       <div class="diting-card-meta">
         ${showSectionMeta && item.section_title ? `<span>${escapeHtml(item.section_title)}</span>` : ""}
         ${showSourceMeta && source ? `<span>${escapeHtml(source)}</span>` : ""}
@@ -5161,6 +5590,114 @@ function bindPageEvents(detail = null) {
       render();
     });
   });
+
+  document.querySelectorAll("[data-dt-history-toggle]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const kind = button.dataset.dtHistoryToggle;
+      const searchState = state.dtHistorySearch[kind];
+      if (!searchState) return;
+      if (searchState.open) {
+        searchState.open = false;
+        searchState.requestId += 1;
+        searchState.loading = false;
+        window.clearTimeout(searchState.debounceTimer);
+        searchState.debounceTimer = 0;
+        render();
+        return;
+      }
+      searchState.open = true;
+      render();
+      const input = document.querySelector(`[data-dt-history-input="${cssAttributeValue(kind)}"]`);
+      if (input) input.focus();
+      if (String(searchState.query || "").trim()) runDitingHistorySearch(kind);
+    });
+  });
+
+  document.querySelectorAll("[data-dt-history-close]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const kind = button.dataset.dtHistoryClose;
+      const searchState = state.dtHistorySearch[kind];
+      if (!searchState) return;
+      searchState.open = false;
+      searchState.requestId += 1;
+      searchState.loading = false;
+      window.clearTimeout(searchState.debounceTimer);
+      searchState.debounceTimer = 0;
+      render();
+    });
+  });
+
+  document.querySelectorAll("[data-dt-history-form]").forEach((form) => {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const kind = form.dataset.dtHistoryForm;
+      const searchState = state.dtHistorySearch[kind];
+      if (!searchState) return;
+      const input = document.querySelector(`[data-dt-history-input="${cssAttributeValue(kind)}"]`);
+      searchState.query = input?.value || "";
+      runDitingHistorySearch(kind);
+    });
+  });
+
+  document.querySelectorAll("[data-dt-history-input]").forEach((input) => {
+    input.addEventListener("input", () => {
+      const kind = input.dataset.dtHistoryInput;
+      const searchState = state.dtHistorySearch[kind];
+      if (!searchState) return;
+      searchState.query = input.value || "";
+      searchState.visibleLimit = DITING_HISTORY_RESULT_PAGE_SIZE;
+      window.clearTimeout(searchState.debounceTimer);
+      searchState.debounceTimer = 0;
+      if (!String(searchState.query).trim()) {
+        runDitingHistorySearch(kind);
+        return;
+      }
+      searchState.debounceTimer = window.setTimeout(() => {
+        searchState.debounceTimer = 0;
+        if (searchState.open) runDitingHistorySearch(kind);
+      }, DITING_HISTORY_SEARCH_DEBOUNCE_MS);
+    });
+  });
+
+  document.querySelectorAll("[data-dt-history-range]").forEach((select) => {
+    select.addEventListener("change", () => {
+      const kind = select.dataset.dtHistoryRange;
+      const searchState = state.dtHistorySearch[kind];
+      if (!searchState) return;
+      searchState.range = select.value || "all";
+      runDitingHistorySearch(kind);
+    });
+  });
+
+  document.querySelectorAll("[data-dt-history-facet]").forEach((select) => {
+    select.addEventListener("change", () => {
+      const kind = select.dataset.dtHistoryFacet;
+      const searchState = state.dtHistorySearch[kind];
+      if (!searchState) return;
+      searchState.facet = select.value || "all";
+      runDitingHistorySearch(kind);
+    });
+  });
+
+  document.querySelectorAll("[data-dt-history-retry]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const kind = button.dataset.dtHistoryRetry;
+      if (state.dtHistorySearch[kind]) runDitingHistorySearch(kind);
+    });
+  });
+
+  document.querySelectorAll("[data-dt-history-more]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const kind = button.dataset.dtHistoryMore;
+      const searchState = state.dtHistorySearch[kind];
+      if (!searchState) return;
+      searchState.visibleLimit += DITING_HISTORY_RESULT_PAGE_SIZE;
+      updateDitingHistoryResults(kind);
+    });
+  });
+
+  bindDitingHistoryResultEvents("ai");
+  bindDitingHistoryResultEvents("tg");
 
   document.querySelectorAll("[data-dt-clear-filter]").forEach((button) => {
     button.addEventListener("click", () => {

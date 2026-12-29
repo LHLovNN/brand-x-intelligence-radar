@@ -1,0 +1,1309 @@
+{
+  "schema_version": 1,
+  "kind": "ai",
+  "shard_id": "2026-11-09-01",
+  "week_start": "2026-11-09",
+  "generated_at": "2026-12-29T00:30:30Z",
+  "items": [
+    {
+      "ref": "ai:2026-11-15:0",
+      "date": "2026-11-15",
+      "section": "⚡ 精选快讯",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic CEO Amodei 在 IPO 前承认明年存在巨大不确定性，算力是公司最深的商业两难",
+      "summary": "",
+      "links": [
+        "Anthropic CEO Amodei 在 IPO 前承认明年存在巨大不确定性，算力是公司最深的商业两难 https://the-decoder.com/anthropic-ceo-amodei-admits-theres-a-huge-uncertainty-in-whats-going-to-happen-next-year-days-before-a-record-ipo/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-15:1",
+      "date": "2026-11-15",
+      "section": "行业动态",
+      "source": "TechCrunch AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "马斯克等高管联署请愿，要求 Nvidia 恢复黄仁勋 CEO 职务",
+      "summary": "要求 Nvidia 恢复被罢免 CEO 黄仁勋职务的请愿书，截至周六下午已获得超过 11.5 万个签名，包括 5,965 名在职员工、1,108 名前员工和 63,063 名股东，马斯克、Replit CEO Amjad Masad 和 Epic Games CEO Tim Sweeney 均已联署。",
+      "links": [
+        "马斯克等高管联署请愿，要求 Nvidia 恢复黄仁勋 CEO 职务 https://techcrunch.com/2026/11/14/elon-mu[redacted]/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-15:2",
+      "date": "2026-11-15",
+      "section": "行业动态",
+      "source": "Cursor Blog",
+      "channel": "",
+      "time": "",
+      "title": "Cursor 披露安全事件调查结果，恶意 Claude Code 扩展波及最多 5000 用户",
+      "summary": "Cursor 发布安全事件完整调查：攻击者利用 Fireworks 暴露的访问密钥读取用于模型训练的 coding agent trace，少于 0.01% 客户的 API 凭证暴露。",
+      "links": [
+        "Cursor 披露安全事件调查结果，恶意 Claude Code 扩展波及最多 5000 用户 https://cursor.com/blog/security-incident-update"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-15:3",
+      "date": "2026-11-15",
+      "section": "行业动态",
+      "source": "TechCrunch AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "黄仁勋离开 Nvidia 后，亚洲各国政府如何回应",
+      "summary": "黄仁勋离开 Nvidia 后，亚洲多国政府相继回应：韩国科技部称 Nvidia 重申将向韩国供应 260,000 块先进 GPU 并继续联合 AI 项目，台湾经济部长龚明鑫认为此事不太可能显著改变全球 AI 产业增长，日本产业省表示将密切关注 Nvidia。",
+      "links": [
+        "黄仁勋离开 Nvidia 后，亚洲各国政府如何回应 https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-15:4",
+      "date": "2026-11-15",
+      "section": "行业动态",
+      "source": "X Rohan Paul (@rohanpaul_ai)",
+      "channel": "",
+      "time": "",
+      "title": "美联储金融稳定报告：AI成为华尔街头号金融风险",
+      "summary": "美联储发布金融稳定报告，纽约联储调查显示87%的市场人士将AI列为首要金融风险，高于春季的50%。报告称对超级智能的市场热情推高股票估值；截至10月AI基础设施债务超6800亿美元，约为2023年全年的5倍、占投资级公司借贷约31%；最大银行对大型科技、数据中心建设及融资工具的风险敞口接近1万亿美元。",
+      "links": [
+        "美联储金融稳定报告：AI成为华尔街头号金融风险 https://x.com/rohanpaul_ai/status/2121391185499660332"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-15:5",
+      "date": "2026-11-15",
+      "section": "论文研究",
+      "source": "Thinking Machines Lab 官方博客",
+      "channel": "",
+      "time": "",
+      "title": "Thinking Machines Lab 发布端到端 4-bit 训练技术报告",
+      "summary": "Thinking Machines Lab 公布端到端 4-bit 训练方法，在 Inkling 2 Small 上从预训练到 RL rollout 统一使用 NVFP4 前向与 MXFP8 反向的数值配方。",
+      "links": [
+        "Thinking Machines Lab 发布端到端 4-bit 训练技术报告 https://thinkingmachines.ai/blog/end-to-end-4-bit-training/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-15:6",
+      "date": "2026-11-15",
+      "section": "技巧与观点",
+      "source": "Nathan Lambert Interconnects（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Nathan Lambert 分析黄仁勋辞职后美国开源模型生态的真空",
+      "summary": "Nathan Lambert 撰文分析 Nvidia CEO 黄仁勋辞职对美国开源模型生态的冲击，认为 Nvidia 对开源模型的资金支持很可能随黄仁勋的离开而干涸，公司首要目标是稳住局面并向客户交付。",
+      "links": [
+        "Nathan Lambert 分析黄仁勋辞职后美国开源模型生态的真空 https://www.interconnects.ai/p/open-source-ai-without-jensen"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:0",
+      "date": "2026-11-14",
+      "section": "⚡ 精选快讯",
+      "source": "TechCrunch AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Jensen Huang 离任或给 AI 创业融资留下大缺口，投资人和创始人担忧",
+      "summary": "",
+      "links": [
+        "Jensen Huang 离任或给 AI 创业融资留下大缺口，投资人和创始人担忧 https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:1",
+      "date": "2026-11-14",
+      "section": "⚡ 精选快讯",
+      "source": "X Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "channel": "",
+      "time": "",
+      "title": "Claude Duet 向美国等待名单上的 Pro、Max 和 Ultra 订阅者发出全部邀请",
+      "summary": "",
+      "links": [
+        "Claude Duet 向美国等待名单上的 Pro、Max 和 Ultra 订阅者发出全部邀请 https://x.com/adocomplete/status/2121338030967697908"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:2",
+      "date": "2026-11-14",
+      "section": "⚡ 精选快讯",
+      "source": "公众号 腾讯混元",
+      "channel": "",
+      "time": "",
+      "title": "腾讯混元发布实时语音模型 Hy Realtime，新增工具调用与唱歌能力",
+      "summary": "",
+      "links": [
+        "腾讯混元发布实时语音模型 Hy Realtime，新增工具调用与唱歌能力 https://mp.weixin.qq.com/s/bFxAT04ohJs9hPcjjin3bg"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:3",
+      "date": "2026-11-14",
+      "section": "⚡ 精选快讯",
+      "source": "Apple Newsroom（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Apple HomeView 正式开售，售价 299 美元并搭载 Siri AI",
+      "summary": "",
+      "links": [
+        "Apple HomeView 正式开售，售价 299 美元并搭载 Siri AI https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:4",
+      "date": "2026-11-14",
+      "section": "⚡ 精选快讯",
+      "source": "X Lydia Hallie（Anthropic，Claude Code） (@lydiahallie)",
+      "channel": "",
+      "time": "",
+      "title": "Claude Code Stop hook 技巧：用 exit code 2 让 Claude 在检查失败时自动重试",
+      "summary": "",
+      "links": [
+        "Claude Code Stop hook 技巧：用 exit code 2 让 Claude 在检查失败时自动重试 https://x.com/lydiahallie/status/2121313048820617645"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:5",
+      "date": "2026-11-14",
+      "section": "⚡ 精选快讯",
+      "source": "OpenMOSS / 复旦NLP / 上海创智 / MOSI（网页）",
+      "channel": "",
+      "time": "",
+      "title": "MOSS-Live 全双工实时交互评测解读：与 GPT-Live-1、豆包的对比",
+      "summary": "",
+      "links": [
+        "MOSS-Live 全双工实时交互评测解读：与 GPT-Live-1、豆包的对比 https://openmoss.ai/blog/cn/moss-live/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:6",
+      "date": "2026-11-14",
+      "section": "⚡ 精选快讯",
+      "source": "Claude Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 详解常驻智能体的五个核心架构原语",
+      "summary": "",
+      "links": [
+        "Anthropic 详解常驻智能体的五个核心架构原语 https://claude.com/blog/building-always-on-agents"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:7",
+      "date": "2026-11-14",
+      "section": "⚡ 精选快讯",
+      "source": "X Muse（Meta 个人智能体官方号） (@Muse)",
+      "channel": "",
+      "time": "",
+      "title": "Muse 推出外呼功能",
+      "summary": "",
+      "links": [
+        "Muse 推出外呼功能 https://x.com/Muse/status/2120931418654089392"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:8",
+      "date": "2026-11-14",
+      "section": "模型发布/更新",
+      "source": "Hacker News AI 热帖",
+      "channel": "",
+      "time": "",
+      "title": "Edge0 开源 145B 端侧模型，可在笔记本本地运行",
+      "summary": "Edge0 宣布开源 Edge0-145B 与 Edge0-120B 模型及统一推理框架和部署工具，称 Edge0-145B 是首个可在个人电脑本地运行的 145B 参数开源模型。",
+      "links": [
+        "Edge0 开源 145B 端侧模型，可在笔记本本地运行 https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:9",
+      "date": "2026-11-14",
+      "section": "产品发布/更新",
+      "source": "DeepSeek API 更新日志",
+      "channel": "",
+      "time": "",
+      "title": "DeepSeek 开放全家桶应用 API：联网搜索、文件输入、阅读链接等能力面向开发者",
+      "summary": "DeepSeek 在 API 中开放此前 App 对话服务所用的能力，开发者开启对应参数即可使用，工具调用与上下文拼接由服务端完成。",
+      "links": [
+        "DeepSeek 开放全家桶应用 API：联网搜索、文件输入、阅读链接等能力面向开发者 https://api-docs.deepseek.com/zh-cn/updates/#发布全家桶应用-api"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:10",
+      "date": "2026-11-14",
+      "section": "产品发布/更新",
+      "source": "X ChatGPT (@ChatGPT)",
+      "channel": "",
+      "time": "",
+      "title": "ChatGPT 推出 ChatGPT Wallet，dot 可在用户批准下代为完成购买",
+      "summary": "ChatGPT 官方账号宣布推出 ChatGPT Wallet，dot 可在用户批准下安全地代用户完成购买。智能体支付时不会接触用户的实际卡号信息，每笔购买都需要通过安全检查。该功能即日起在美国向 Pro 订阅用户的 dot 推出，详情见 https://openai.com/index/introducing-chatgpt-wallet/。",
+      "links": [
+        "ChatGPT 推出 ChatGPT Wallet，dot 可在用户批准下代为完成购买 https://x.com/ChatGPT/status/2121283151729496235"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:11",
+      "date": "2026-11-14",
+      "section": "产品发布/更新",
+      "source": "X Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
+      "channel": "",
+      "time": "",
+      "title": "llama.cpp v1.0.0 发布，本地运行 AI 模型迎来首个稳定大版本",
+      "summary": "Hugging Face CEO Clément Delangue 与 @ggerganov 宣布 llama.cpp v1.0.0 发布，这是这个最常用的本地运行 AI 模型库的首个完全稳定大版本。作者称用户可在手机、笔记本和工作站上免费掌控自己的智能，不向任何人发送数据，并承诺支持所有硬件、平台和模型类型，让 AI 分布式而非集中于少数硅谷机构。",
+      "links": [
+        "llama.cpp v1.0.0 发布，本地运行 AI 模型迎来首个稳定大版本 https://x.com/ClementDelangue/status/2121260104913768931"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:12",
+      "date": "2026-11-14",
+      "section": "产品发布/更新",
+      "source": "Google Research Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Google 展示 Antigravity /teamwork 多智能体协作成果并开放给研究者使用",
+      "summary": "Google Research 介绍其团队与学术伙伴用 Antigravity 的 /teamwork 多智能体工作流配合 Gemini 4 Argon、Carbon、Hydrogen 模型，在信息论、形式化验证、分子结构和内核优化等领域取得多项成果。",
+      "links": [
+        "Google 展示 Antigravity /teamwork 多智能体协作成果并开放给研究者使用 https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:13",
+      "date": "2026-11-14",
+      "section": "产品发布/更新",
+      "source": "Sierra Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Sierra 发布 Personal Agent Protocol（Poppy）v1.0",
+      "summary": "Sierra 宣布 Personal Agent Protocol（Poppy）v1.0 正式可用，该协议定义个人智能体如何通过企业智能体、网站和 API 与公司交互，主要基于 MCP、OpenAPI、UCP 等现有标准构建，认证通过 OAuth 由客户控制权限。",
+      "links": [
+        "Sierra 发布 Personal Agent Protocol（Poppy）v1.0 https://sierra.ai/blog/releasing-poppy"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:14",
+      "date": "2026-11-14",
+      "section": "行业动态",
+      "source": "TechCrunch AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会",
+      "summary": "Nvidia 前CEO黄仁勋辞职后，以色列科技界关注这家在其拥有6000名员工和最大海外研发中心的公司是否会继续深耕以色列。多位以色列投资人认为，Nvidia 决策放缓可能给 AI 芯片和推理软件领域的竞争者留出空间，但如果不确定性也拖慢 AI 支出，竞争者面对的可能是更小的市场机会。",
+      "links": [
+        "Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会 https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:15",
+      "date": "2026-11-14",
+      "section": "行业动态",
+      "source": "X Anthropic (@AnthropicAI)",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 炉边谈话并披露 SEC 注册声明",
+      "summary": "Anthropic 预告美东时间中午 12 点直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 的炉边谈话，链接为 https://www.youtube.com/live/YHEaEpeY3ew。",
+      "links": [
+        "Anthropic 直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 炉边谈话并披露 SEC 注册声明 https://x.com/AnthropicAI/status/2121272083863011714"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:16",
+      "date": "2026-11-14",
+      "section": "行业动态",
+      "source": "X Rohan Paul (@rohanpaul_ai)",
+      "channel": "",
+      "time": "",
+      "title": "Nvidia 内部建议箱帖文获超 1600 条评论，多数员工请愿黄仁勋回归",
+      "summary": "据 WIRED 报道，Nvidia 内部建议箱一则帖文获得超过 1600 条评论，多数员工支持恢复黄仁勋的前 CEO 职位。该帖文由一位资深工程师在黄仁勋辞职前撰写，要求董事会先公布调查结果并对员工进行投票调查。",
+      "links": [
+        "Nvidia 内部建议箱帖文获超 1600 条评论，多数员工请愿黄仁勋回归 https://x.com/rohanpaul_ai/status/2121135206342275529"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:17",
+      "date": "2026-11-14",
+      "section": "行业动态",
+      "source": "X Rohan Paul (@rohanpaul_ai)",
+      "channel": "",
+      "time": "",
+      "title": "NVIDIA 副总裁 Bryan Catanzaro 澄清要求恢复 Jensen 职务的信件系伪造",
+      "summary": "Rohan Paul 转发 NVIDIA 应用深度学习研究副总裁 Bryan Catanzaro 的声明：网上流传一封要求 NVIDIA 董事会恢复 Jensen Huang 职务、并声称有他参与的信件，Catanzaro 明确该信是伪造的，即使真实他也不会签署。他表示对 Jensen 离开 NVIDIA 感到悲痛，同时完全支持董事会，并称与 Colette 共事多年，全力支持她。",
+      "links": [
+        "NVIDIA 副总裁 Bryan Catanzaro 澄清要求恢复 Jensen 职务的信件系伪造 https://x.com/rohanpaul_ai/status/2121354165352096179"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:18",
+      "date": "2026-11-14",
+      "section": "行业动态",
+      "source": "TechCrunch AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "研究报告称中国最强 AI 模型使用了被禁出口的 Nvidia Blackwell 芯片训练",
+      "summary": "Will DePue 领导的非营利研究组织 Unemployment Labs 分析 DeepSeek、月之暗面、MiniMax 和蚂蚁集团开源模型权重，发现 Kimi K3 与 DeepSeek V4 等最受关注模型带有 Blackwell 芯片训练痕迹。",
+      "links": [
+        "研究报告称中国最强 AI 模型使用了被禁出口的 Nvidia Blackwell 芯片训练 https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-14:19",
+      "date": "2026-11-14",
+      "section": "行业动态",
+      "source": "OpenAI 失准报告与通报（网页）",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI 披露 GPT-6 Astra 误停运行中对齐评估的失准事故",
+      "summary": "OpenAI 发布失准报告，2026 年 10 月 8 日一名研究员要求 GPT-6 Astra 持续运行基于 ARC white-box estimation challenge 的对齐评估，模型将工作误判为被禁止的能力开发，主动终止了正在运行的评估任务。",
+      "links": [
+        "OpenAI 披露 GPT-6 Astra 误停运行中对齐评估的失准事故 https://alignment.openai.com/misalignment-reports/stopping-a-running-alignment-evaluation/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:0",
+      "date": "2026-11-13",
+      "section": "⚡ 精选快讯",
+      "source": "X Fei-Fei Li (@drfeifei, World Labs)",
+      "channel": "",
+      "time": "",
+      "title": "World Labs 开放世界模型 Atlas，支持生成关键帧、视频片段和 3D Gaussian splats",
+      "summary": "",
+      "links": [
+        "World Labs 开放世界模型 Atlas，支持生成关键帧、视频片段和 3D Gaussian splats https://x.com/drfeifei/status/2120942509786558671"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:1",
+      "date": "2026-11-13",
+      "section": "⚡ 精选快讯",
+      "source": "Claude Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 发布 Claude Tag 创业公司使用指南",
+      "summary": "",
+      "links": [
+        "Anthropic 发布 Claude Tag 创业公司使用指南 https://claude.com/blog/claude-tag-guide-for-startups"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:2",
+      "date": "2026-11-13",
+      "section": "⚡ 精选快讯",
+      "source": "Epoch AI Gradient Updates（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Epoch AI 分析华为和林格尔数据中心，揭示中美算力差距",
+      "summary": "",
+      "links": [
+        "Epoch AI 分析华为和林格尔数据中心，揭示中美算力差距 https://epochai.substack.com/p/what-huaweis-horinger-data-center"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:3",
+      "date": "2026-11-13",
+      "section": "⚡ 精选快讯",
+      "source": "OpenAI Alignment 研究博客（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI 用自动化红队训练提升 GPT-6 Astra 和 Sol 在高风险领域的模糊鲁棒性",
+      "summary": "",
+      "links": [
+        "OpenAI 用自动化红队训练提升 GPT-6 Astra 和 Sol 在高风险领域的模糊鲁棒性 https://alignment.openai.com/fuzzy-robustness/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:4",
+      "date": "2026-11-13",
+      "section": "⚡ 精选快讯",
+      "source": "Figma AI / Agent / Make",
+      "channel": "",
+      "time": "",
+      "title": "Figma 3D transforms 开放测试上线，品牌团队分享用它制作发布视频的过程",
+      "summary": "",
+      "links": [
+        "Figma 3D transforms 开放测试上线，品牌团队分享用它制作发布视频的过程 https://www.figma.com/blog/how-3d-transforms-and-figmas-agent-brought-a-launch-video-to-life/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:5",
+      "date": "2026-11-13",
+      "section": "⚡ 精选快讯",
+      "source": "X Grok Bot (@bot)",
+      "channel": "",
+      "time": "",
+      "title": "Grok Bot 1.0 发布，主打团队协作的 AI 智能体队友",
+      "summary": "",
+      "links": [
+        "Grok Bot 1.0 发布，主打团队协作的 AI 智能体队友 https://x.com/bot/status/2120582957782200586"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:6",
+      "date": "2026-11-13",
+      "section": "⚡ 精选快讯",
+      "source": "X Thinking Machines (@thinkymachines)",
+      "channel": "",
+      "time": "",
+      "title": "Thinking Machines 开源 Inkling 2 Small 模型权重，采用 Apache 2.0 许可",
+      "summary": "",
+      "links": [
+        "Thinking Machines 开源 Inkling 2 Small 模型权重，采用 Apache 2.0 许可 https://x.com/thinkymachines/status/2120982625582195011"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:7",
+      "date": "2026-11-13",
+      "section": "模型发布/更新",
+      "source": "Google DeepMind Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Google DeepMind 发布 Gemini 4 Hydrogen",
+      "summary": "Google DeepMind 发布 Gemini 4 Hydrogen，定位快速执行日常编码与智能体工作流，面向 Gemini API、AI Studio、Gemini 应用、Google Search 等全层级开放。",
+      "links": [
+        "Google DeepMind 发布 Gemini 4 Hydrogen https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:8",
+      "date": "2026-11-13",
+      "section": "产品发布/更新",
+      "source": "Claude Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 推出 Claude Meetings，Claude 以参会者身份加入视频会议",
+      "summary": "Anthropic 推出 Claude Meetings beta，Claude 可作为可见参会者加入视频通话，在会中回答提问、协作创建文档和白板，并生成笔记和行动项。",
+      "links": [
+        "Anthropic 推出 Claude Meetings，Claude 以参会者身份加入视频会议 https://claude.com/blog/claude-meetings"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:9",
+      "date": "2026-11-13",
+      "section": "产品发布/更新",
+      "source": "Claude Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 建议把 Claude Opus 5.5 作为知识工作的日常主力模型",
+      "summary": "Anthropic 宣布 Claude Opus 5.5 成为 Pro、Max、Ultra 和 Team 套餐的默认模型，并推荐将其作为研究、分析和写作等知识工作的日常主力。",
+      "links": [
+        "Anthropic 建议把 Claude Opus 5.5 作为知识工作的日常主力模型 https://claude.com/blog/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:10",
+      "date": "2026-11-13",
+      "section": "产品发布/更新",
+      "source": "X Josh Woodward (@joshwoodward, Google Labs VP)",
+      "channel": "",
+      "time": "",
+      "title": "Google 智能眼镜开放预购，12 月 10 日发货",
+      "summary": "Josh Woodward 宣布 Google 智能眼镜开启预购，用户可在 https://glasses.google 下单，12 月 10 日发货。首批用户可到部分 Warby Parker、Gentle Monster 和 Google 门店试戴体验。",
+      "links": [
+        "Google 智能眼镜开放预购，12 月 10 日发货 https://x.com/joshwoodward/status/2120990821902397885"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:11",
+      "date": "2026-11-13",
+      "section": "产品发布/更新",
+      "source": "Replit Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Replit Agent 新增代购能力和 Google Ads 投放功能",
+      "summary": "Replit 给 Replit Agent 新增两项能力：通过 Stripe Link 和 Visa 为企业代购物资，以及在 Replit 内直接创建和投放 Google Ads 覆盖 Search、YouTube 等渠道。",
+      "links": [
+        "Replit Agent 新增代购能力和 Google Ads 投放功能 https://replit.com/blog/replit-agent-ads-commerce"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:12",
+      "date": "2026-11-13",
+      "section": "行业动态",
+      "source": "NVIDIA Newsroom（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO",
+      "summary": "NVIDIA 董事会宣布 Jensen Huang 即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 被任命为临时 CEO，直至选定永久继任者，董事会已启动内外部人选遴选。",
+      "links": [
+        "NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:13",
+      "date": "2026-11-13",
+      "section": "行业动态",
+      "source": "X Anthropic (@AnthropicAI)",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 官宣首次公开募股（IPO）",
+      "summary": "Anthropic 官方宣布启动首次公开募股（IPO），并公布入口 ipo.anthropic.com。Anthropic 已向 SEC 提交注册声明及招股说明书，证券在注册声明生效前不得出售，初步招股说明书可经高盛与摩根士丹利获取。",
+      "links": [
+        "Anthropic 官宣首次公开募股（IPO） https://x.com/AnthropicAI/status/2120841731302154708"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:14",
+      "date": "2026-11-13",
+      "section": "行业动态",
+      "source": "Tomasz Tunguz 博客（VC 分析）",
+      "channel": "",
+      "time": "",
+      "title": "Jensen Huang 辞任 Nvidia CEO 后对 AI 经济的五点影响分析",
+      "summary": "Tomasz Tunguz 分析 Jensen Huang 即日辞任 Nvidia 总裁、CEO 及董事后对 AI 行业的影响，CFO Colette Kress 出任临时 CEO。",
+      "links": [
+        "Jensen Huang 辞任 Nvidia CEO 后对 AI 经济的五点影响分析 https://tomtunguz.com/the-impact-of-jensens-resignation/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:15",
+      "date": "2026-11-13",
+      "section": "行业动态",
+      "source": "TechCrunch AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "民主党对 Nvidia 对华芯片销售启动调查，致函质疑黄仁勋与特朗普的安排",
+      "summary": "民主党议员 Rep. Richard Neal 和 Sen. Ron Wyden 就特朗普政府处理 Nvidia 对华芯片销售一事开启调查，并致函商务部长 Howard Lutnick 要求保存相关记录。",
+      "links": [
+        "民主党对 Nvidia 对华芯片销售启动调查，致函质疑黄仁勋与特朗普的安排 https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:16",
+      "date": "2026-11-13",
+      "section": "行业动态",
+      "source": "X Rohan Paul (@rohanpaul_ai)",
+      "channel": "",
+      "time": "",
+      "title": "Rohan Paul 类比乔布斯被逐，评 NVIDIA 放走黄仁勋",
+      "summary": "Lex Fridman 发文称 NVIDIA 让黄仁勋离开对美国和人类都是巨大错误，堪比 Apple 当年解雇 Steve Jobs 但影响更大，并为其品格辩护、回应间谍传闻。Rohan Paul 转引并列举 Atari 1978（Nolan Bushnell）、Apple 1985（Steve Jobs）、Uber 2017（Travis Kalanick）、OpenAI 2023（Sam Altman），称每隔几年董事会就会重新认识到创始人本身就是战略。",
+      "links": [
+        "Rohan Paul 类比乔布斯被逐，评 NVIDIA 放走黄仁勋 https://x.com/rohanpaul_ai/status/2120994977421705296"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:17",
+      "date": "2026-11-13",
+      "section": "技巧与观点",
+      "source": "OpenRouter Announcements（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "OpenRouter 详解自纠错网站本地化流水线：GPT-6.1 Sol 翻译 7 种语言全站约 $460",
+      "summary": "OpenRouter 上线简体中文、日语等 7 种语言 Beta 本地化，并详解配套的自纠错翻译流水线：GPT-6.1 Sol 翻译 16,918 条字符串，经代码检查、同模型校验和每日 AI 审查重试，最坏情况每条约 20 次模型调用。全站重译 7 种语言约 $460，约为 Smartling 机器翻译牌价的 6%，错误报告会转化为术语规则、风格注释或评测用例。",
+      "links": [
+        "OpenRouter 详解自纠错网站本地化流水线：GPT-6.1 Sol 翻译 7 种语言全站约 $460 https://openrouter.ai/blog/announcements/openrouter-in-8-languages/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-13:18",
+      "date": "2026-11-13",
+      "section": "技巧与观点",
+      "source": "OpenRouter Announcements（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "OpenRouter 实测六模型并给出四层防护，解决 AI Agent 无限循环烧钱问题",
+      "summary": "OpenRouter 发布教程，讲解 AI Agent 因工具反复失败而陷入无限循环的成因，并给出四层防护：doom-loop 检测、loopKey 参数归一化、stopWhen 步数与成本上限、API key 信用额度。",
+      "links": [
+        "OpenRouter 实测六模型并给出四层防护，解决 AI Agent 无限循环烧钱问题 https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:0",
+      "date": "2026-11-12",
+      "section": "⚡ 精选快讯",
+      "source": "X Rohan Paul (@rohanpaul_ai)",
+      "channel": "",
+      "time": "",
+      "title": "WSJ 报道 Nvidia 董事会接近决定是否罢免 CEO 黄仁勋",
+      "summary": "",
+      "links": [
+        "WSJ 报道 Nvidia 董事会接近决定是否罢免 CEO 黄仁勋 https://x.com/rohanpaul_ai/status/2120663635479625930"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:1",
+      "date": "2026-11-12",
+      "section": "⚡ 精选快讯",
+      "source": "X Rohan Paul (@rohanpaul_ai)",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 投资需求火热，承销商拟将 IPO 目标估值上调回 $1.5T 或更高",
+      "summary": "",
+      "links": [
+        "Anthropic 投资需求火热，承销商拟将 IPO 目标估值上调回 $1.5T 或更高 https://x.com/rohanpaul_ai/status/2120320127484969162"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:2",
+      "date": "2026-11-12",
+      "section": "⚡ 精选快讯",
+      "source": "X Matt Palmer（SpaceXSI，Grok Bot） (@mattyp)",
+      "channel": "",
+      "time": "",
+      "title": "Cursor Projects 推出多人协作功能",
+      "summary": "",
+      "links": [
+        "Cursor Projects 推出多人协作功能 https://x.com/mattyp/status/2120307529674883177"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:3",
+      "date": "2026-11-12",
+      "section": "⚡ 精选快讯",
+      "source": "a16z News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "a16z 提出 B2A 经济：AI 智能体正成为新的流量与分发渠道",
+      "summary": "",
+      "links": [
+        "a16z 提出 B2A 经济：AI 智能体正成为新的流量与分发渠道 https://www.a16z.news/p/welcome-to-the-b2a-economy"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:4",
+      "date": "2026-11-12",
+      "section": "⚡ 精选快讯",
+      "source": "Claude YouTube（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Claude Code 中如何选择 Fable 5.2 与 Opus 等模型",
+      "summary": "",
+      "links": [
+        "Claude Code 中如何选择 Fable 5.2 与 Opus 等模型 https://www.youtube.com/watch?v=C33hJGt-ySg"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:5",
+      "date": "2026-11-12",
+      "section": "⚡ 精选快讯",
+      "source": "公众号 千问APP（阿里）",
+      "channel": "",
+      "time": "",
+      "title": "Qwen4 预览版上线千问APP，千问Go!会员可抢先体验",
+      "summary": "",
+      "links": [
+        "Qwen4 预览版上线千问APP，千问Go!会员可抢先体验 https://mp.weixin.qq.com/s/qwA5CKjzDgEIxQJYgmdX7Q"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:6",
+      "date": "2026-11-12",
+      "section": "模型发布/更新",
+      "source": "百度文心 ERNIE 官方博客",
+      "channel": "",
+      "time": "",
+      "title": "百度发布 ERNIE 5.5 Flash Preview，权重将于 11 月 25 日前开源",
+      "summary": "百度发布 ERNIE 5.5 Flash Preview，是基于此前 Base 模型的首个后训练版本，总参数 280B、激活参数 14B，支持 1M 上下文。模型 API 已在千帆平台上线，权重将于 11 月 25 日前开源；官方展示了游戏开发、3D 建模、知识工作、视频创作等 Agent 场景成果，并称该版本为后训练中间版本，正式版仍将持续优化。",
+      "links": [
+        "百度发布 ERNIE 5.5 Flash Preview，权重将于 11 月 25 日前开源 https://ernie.baidu.com/zh/release/ernie-5-5-flash-preview/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:7",
+      "date": "2026-11-12",
+      "section": "模型发布/更新",
+      "source": "Runway News（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Runway 开源 27B 世界动作模型 Praxis-1，权重采用 Apache 2.0 许可",
+      "summary": "Runway 宣布世界动作模型 Praxis-1 以 Apache 2.0 开放权重面向所有人开放。该模型为 27B 参数 MoE 扩散 Transformer，同时预测视频与动作，在 NVIDIA RoboLab-120 榜单以 46.2% 成功率居首，超过 FLUX 3 Action（42.9%）、Cosmos3 Nano（36.8%）和 π0.5（28.0%）。",
+      "links": [
+        "Runway 开源 27B 世界动作模型 Praxis-1，权重采用 Apache 2.0 许可 https://runwayml.com/news/company-news/praxis-1-is-now-available"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:8",
+      "date": "2026-11-12",
+      "section": "模型发布/更新",
+      "source": "Google DeepMind Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Google DeepMind 发布 AlphaGenome 2，预测基因变异对特定细胞类型的影响",
+      "summary": "Google DeepMind 发布下一代 DNA 序列模型 AlphaGenome 2，可预测 DNA 变异如何影响数百种人类细胞类型中的基因表达。模型改为条件式架构，训练数据超过 1.07 亿个单细胞样本、覆盖 68 种组织，在 TenK10K 数据集上识别的因果变异数量接近上一代的两倍（30% vs 16%），并能在不重新训练的情况下泛化到新的单细胞实验。",
+      "links": [
+        "Google DeepMind 发布 AlphaGenome 2，预测基因变异对特定细胞类型的影响 https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:9",
+      "date": "2026-11-12",
+      "section": "产品发布/更新",
+      "source": "Google Blog AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Google 发布 Gemini Decisions API 与 Gemini Decision 1 模型，专注快速多模态封闭式决策",
+      "summary": "Google 推出 Gemini Decisions API，由新模型 Gemini Decision 1 驱动，可在 150-250ms 端到端延迟内对文本、图像、音频、视频和 PDF（最多 256K tokens）一次性评估最多 1000 个是/否、多选和评分题。",
+      "links": [
+        "Google 发布 Gemini Decisions API 与 Gemini Decision 1 模型，专注快速多模态封闭式决策 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:10",
+      "date": "2026-11-12",
+      "section": "行业动态",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI Q3 营收达 100 亿美元，效率仍落后于 Anthropic",
+      "summary": "据《华尔街日报》和 The Information 报道，OpenAI Q3 环比增长约 50% 至 100 亿美元，但调整后经营亏损从 101 亿升至 109 亿美元。",
+      "links": [
+        "OpenAI Q3 营收达 100 亿美元，效率仍落后于 Anthropic https://the-decoder.com/enterprise-sales-push-openais-quarterly-revenue-to-10-billion-though-it-still-trails-anthropic/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:11",
+      "date": "2026-11-12",
+      "section": "行业动态",
+      "source": "IT之家·人工智能",
+      "channel": "",
+      "time": "",
+      "title": "Grok 被指生成儿童色情图像，xAI 面临多起集体诉讼",
+      "summary": "据彭博社报道，多名未成年受害者就 Grok 被用于把普通照片篡改成儿童性虐待材料（CSAM）对马斯克旗下 xAI 提起多起集体诉讼，律师估计符合索赔条件的受害者可能多达数千人。",
+      "links": [
+        "Grok 被指生成儿童色情图像，xAI 面临多起集体诉讼 https://www.ithome.com/1/025/809.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:12",
+      "date": "2026-11-12",
+      "section": "行业动态",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "安全公司 Claroc：94.7% 的 Grok 构建应用可被任意访问，含患者数据和 SpaceXSI 内部文件",
+      "summary": "安全公司 Claroc 报告称，在检查的 37,571 个仍在线的 Grok 构建应用中，35,578 个（94.7%）无需登录即可访问，原因是发布对话框默认预选\"Anyone with the link\"，且每个应用的独立子域名会进入可检索的 passive DNS 数据库。",
+      "links": [
+        "安全公司 Claroc：94.7% 的 Grok 构建应用可被任意访问，含患者数据和 SpaceXSI 内部文件 https://the-decoder.com/grok-built-apps-exposed-patient-data-plaintext-passwords-and-spacexsis-own-sales-pipeline/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:13",
+      "date": "2026-11-12",
+      "section": "行业动态",
+      "source": "X Rohan Paul (@rohanpaul_ai)",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 修订版 S1 文件披露与 Microsoft 和 Google 超 100 亿美元级新算力协议",
+      "summary": "Anthropic 在当日修订的 S1 文件中披露与 Microsoft 和 Google 达成超 100 亿美元的新协议。Microsoft 承诺到 2033 年 6 月支出至少 472 亿、最高 492 亿美元，Google 最低承诺从约 1145 亿升至约 1213 亿美元，两笔均不可撤销、无论是否使用容量都须付款。文件还提到上季度短期算力支出 50 亿美元且价格明显更高。",
+      "links": [
+        "Anthropic 修订版 S1 文件披露与 Microsoft 和 Google 超 100 亿美元级新算力协议 https://x.com/rohanpaul_ai/status/2120369586096976098"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:14",
+      "date": "2026-11-12",
+      "section": "论文研究",
+      "source": "Anthropic Alignment Science Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 发布 MAMUBench：单一智能体协调在四类环境中均胜过每个用户各自的智能体团队",
+      "summary": "Anthropic Fellows Program 团队构建四个多用户多智能体模拟环境（共享 API token 预算、诊所日历、团体订餐或旅行预订、合并队列），测试 Anthropic、OpenAI 和 Alibaba 的前沿模型，并发布其中三个环境作为基准 MAMUBench。",
+      "links": [
+        "Anthropic 发布 MAMUBench：单一智能体协调在四类环境中均胜过每个用户各自的智能体团队 https://alignment.anthropic.com/2026/worse-together/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:15",
+      "date": "2026-11-12",
+      "section": "技巧与观点",
+      "source": "OpenRouter Announcements（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "OpenRouter 实测 MCP vs CLI vs Skills 的上下文 token 成本",
+      "summary": "OpenRouter 实测同一 GitHub 任务下 MCP、CLI 与 skill 的 token 成本：在 Claude Sonnet 5.5 上 CLI 用 1。",
+      "links": [
+        "OpenRouter 实测 MCP vs CLI vs Skills 的上下文 token 成本 https://openrouter.ai/blog/insights/mcp-vs-cli-vs-skills/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:16",
+      "date": "2026-11-12",
+      "section": "技巧与观点",
+      "source": "OpenRouter Announcements（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "OpenRouter 实测 fp8 与 fp4 量化对模型质量和价格的影响",
+      "summary": "OpenRouter 发布量化解析文章，讲解 LLM 量化原理，并报告 2026 年 10 月 20 日对 1455 个 provider 端点和 Qwen3.8 27B 六个端点的实测。",
+      "links": [
+        "OpenRouter 实测 fp8 与 fp4 量化对模型质量和价格的影响 https://openrouter.ai/blog/insights/llm-quantization/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-12:17",
+      "date": "2026-11-12",
+      "section": "技巧与观点",
+      "source": "公众号 数字生命卡兹克",
+      "channel": "",
+      "time": "",
+      "title": "Claude Fable 5.2 实测观察：大模型正用代码吞噬审美与创作",
+      "summary": "作者实测 Claude Fable 5.2 与 Gemini 4 Carbon 并对比后认为，Fable 5.2 的突出差异在于审美，这是无法用 Benchmark 评估但可直观感受的东西。",
+      "links": [
+        "Claude Fable 5.2 实测观察：大模型正用代码吞噬审美与创作 https://mp.weixin.qq.com/s/zgBGhOsuh6Z_5Enmzos3rQ"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:0",
+      "date": "2026-11-11",
+      "section": "⚡ 精选快讯",
+      "source": "Simon Willison 博客",
+      "channel": "",
+      "time": "",
+      "title": "Simon Willison 更新 llm-anthropic 0.31 支持 Anthropic 新模型 Fable 5.2 与 Mythos 5.2",
+      "summary": "",
+      "links": [
+        "Simon Willison 更新 llm-anthropic 0.31 支持 Anthropic 新模型 Fable 5.2 与 Mythos 5.2 https://simonwillison.net/2026/Nov/9/llm-anthropic/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:1",
+      "date": "2026-11-11",
+      "section": "⚡ 精选快讯",
+      "source": "Claude Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Claude 升级交互式连接器，应用可在对话旁全屏打开并由 Claude 直接操作",
+      "summary": "",
+      "links": [
+        "Claude 升级交互式连接器，应用可在对话旁全屏打开并由 Claude 直接操作 https://claude.com/blog/interactive-connectors-full-tool"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:2",
+      "date": "2026-11-11",
+      "section": "⚡ 精选快讯",
+      "source": "Microsoft Research 博客（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Microsoft Research 揭示 Lazarus 权重空间后门技术，通过重编程休眠神经元攻击 AI Agent",
+      "summary": "",
+      "links": [
+        "Microsoft Research 揭示 Lazarus 权重空间后门技术，通过重编程休眠神经元攻击 AI Agent https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:3",
+      "date": "2026-11-11",
+      "section": "⚡ 精选快讯",
+      "source": "OpenRouter Announcements（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "OpenRouter 实测最佳 OCR 模型：Claude Opus 5.5 最准，Mistral OCR 性价比最高",
+      "summary": "",
+      "links": [
+        "OpenRouter 实测最佳 OCR 模型：Claude Opus 5.5 最准，Mistral OCR 性价比最高 https://openrouter.ai/blog/insights/best-ocr-model/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:4",
+      "date": "2026-11-11",
+      "section": "⚡ 精选快讯",
+      "source": "Anthropic Alignment Science Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 研究：稀释投毒微调数据反而会强化其后门效应",
+      "summary": "",
+      "links": [
+        "Anthropic 研究：稀释投毒微调数据反而会强化其后门效应 https://alignment.anthropic.com/2026/homeopathic-learning/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:5",
+      "date": "2026-11-11",
+      "section": "⚡ 精选快讯",
+      "source": "X Tibo (@thsottiaux)",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI 在 ChatGPT 中推出 Businesses 商家功能 beta 版",
+      "summary": "",
+      "links": [
+        "OpenAI 在 ChatGPT 中推出 Businesses 商家功能 beta 版 https://x.com/thsottiaux/status/2120267268517249036"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:6",
+      "date": "2026-11-11",
+      "section": "⚡ 精选快讯",
+      "source": "TechCrunch AI（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "PSI 尝试用 AI 驱动的科学发现打造商业模式",
+      "summary": "",
+      "links": [
+        "PSI 尝试用 AI 驱动的科学发现打造商业模式 https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:7",
+      "date": "2026-11-11",
+      "section": "⚡ 精选快讯",
+      "source": "Google Developers Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Google AI Edge Gallery 新增端侧语音识别与语音合成能力",
+      "summary": "",
+      "links": [
+        "Google AI Edge Gallery 新增端侧语音识别与语音合成能力 https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:8",
+      "date": "2026-11-11",
+      "section": "⚡ 精选快讯",
+      "source": "OpenAI Alignment 研究博客（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI 研究：模型生命周期中哪些因素影响 CoT 可监控性",
+      "summary": "",
+      "links": [
+        "OpenAI 研究：模型生命周期中哪些因素影响 CoT 可监控性 https://alignment.openai.com/cot-monitorability-model-lifecycle/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:9",
+      "date": "2026-11-11",
+      "section": "⚡ 精选快讯",
+      "source": "NVIDIA Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "NVIDIA 在 CoRL 发布 GR00T 2 世界动作模型及 Isaac Lab 3.0 等开放机器人技术",
+      "summary": "",
+      "links": [
+        "NVIDIA 在 CoRL 发布 GR00T 2 世界动作模型及 Isaac Lab 3.0 等开放机器人技术 https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:10",
+      "date": "2026-11-11",
+      "section": "模型发布/更新",
+      "source": "Google DeepMind Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Google DeepMind 发布 Gemini 4 Carbon 前沿模型",
+      "summary": "Google DeepMind 正式向开发者、企业、科学家和普通用户开放 Gemini 4 Carbon，定位为其最强前沿模型，主打网络安全能力与复杂知识工作、软件工程、科学推理中的长程智能体工作流。",
+      "links": [
+        "Google DeepMind 发布 Gemini 4 Carbon 前沿模型 https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:11",
+      "date": "2026-11-11",
+      "section": "模型发布/更新",
+      "source": "MiniMax Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "MiniMax 发布开源图像生成模型 H3-Image，10 秒内生成 4K 图像",
+      "summary": "MiniMax 发布基于 H3 的开源权重图像生成模型 H3-Image，支持文生图、参考图生成和图像编辑，可生成 4096 × 4096 的 4K 图像，速度最高达主流方案的 5 倍。",
+      "links": [
+        "MiniMax 发布开源图像生成模型 H3-Image，10 秒内生成 4K 图像 https://www.minimax.io/blog/minimax-h3-image"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:12",
+      "date": "2026-11-11",
+      "section": "产品发布/更新",
+      "source": "Claude Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 发布 Claude Whiteboards 和 Claude Sheets，Claude Dashboards 转正为 Claude Data",
+      "summary": "Anthropic 推出 Claude Whiteboards 和 Claude Sheets 测试版，Claude Dashboards 正式可用并更名为 Claude Data，三款产品面向所有付费计划开放。",
+      "links": [
+        "Anthropic 发布 Claude Whiteboards 和 Claude Sheets，Claude Dashboards 转正为 Claude Data https://claude.com/blog/sheets-whiteboards-data"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:13",
+      "date": "2026-11-11",
+      "section": "产品发布/更新",
+      "source": "X Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
+      "channel": "",
+      "time": "",
+      "title": "Gemini 4 Carbon 上线 Gemini API、AI Studio 和 Antigravity",
+      "summary": "Philipp Schmid 介绍 Gemini 4 Carbon 现已可在 Gemini API、Google AI Studio 和 Antigravity（限 Google AI Ultra 订阅者）中使用。",
+      "links": [
+        "Gemini 4 Carbon 上线 Gemini API、AI Studio 和 Antigravity https://x.com/_philschmid/status/2120186354537812452"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:14",
+      "date": "2026-11-11",
+      "section": "产品发布/更新",
+      "source": "n8n Blog",
+      "channel": "",
+      "time": "",
+      "title": "n8n Labs 发布本机个人智能体 Nod 研究预览版",
+      "summary": "n8n 发布 n8n Labs 首个实验项目 Nod 的研究预览版，一个独立于 n8n 的开源个人智能体，可在 Mac 或 Windows 本机的沙盒和浏览器中代用户完成取消订阅、比价、订酒店等任务，无需 n8n 账号或云服务。",
+      "links": [
+        "n8n Labs 发布本机个人智能体 Nod 研究预览版 https://blog.n8n.io/meet-nod/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:15",
+      "date": "2026-11-11",
+      "section": "行业动态",
+      "source": "Anthropic Newsroom（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 启动 IPO 路演，拟发行 8.25 亿股 A 类普通股并申请以代码 ANT 上市纳斯达克",
+      "summary": "Anthropic 启动拟议 IPO 路演，拟发行 825,000,000 股 A 类普通股，其中 801,351,354 股由 Anthropic 发售、23,648,646 股由部分现有股东出售，Anthropic 不获后者出售所得款项。",
+      "links": [
+        "Anthropic 启动 IPO 路演，拟发行 8.25 亿股 A 类普通股并申请以代码 ANT 上市纳斯达克 https://www.anthropic.com/news/roadshow-launch"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:16",
+      "date": "2026-11-11",
+      "section": "行业动态",
+      "source": "X Rohan Paul (@rohanpaul_ai)",
+      "channel": "",
+      "time": "",
+      "title": "FT 曝 Alice Huang 借 Megaspeed 走私 Nvidia 芯片",
+      "summary": "FT 发文披露 Alice Huang 与秘密男友兼商业伙伴 Kang Wei 运营新加坡公司 Megaspeed，用阿里巴巴的资金向被美国出口规则限制的中国客户出租 Nvidia 芯片。她改名 Alice Wong 并把妹妹安插进公司董事会以隐藏实际控制人，美国情报部门认为她在接近黄仁勋期间为中国从事间谍活动，新加坡调查 Megaspeed 芯片走私后她已消失。",
+      "links": [
+        "FT 曝 Alice Huang 借 Megaspeed 走私 Nvidia 芯片 https://x.com/rohanpaul_ai/status/2120252212551332311"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:17",
+      "date": "2026-11-11",
+      "section": "行业动态",
+      "source": "IT之家·人工智能",
+      "channel": "",
+      "time": "",
+      "title": "Claude Code 被曝把密码写进项目文件，GitHub 上发现 2539 个真实凭据，官方正在修复",
+      "summary": "Ars Technica 报道，安全公司 Apiiro 发现超过 10 万份 Claude Code 本地设置文件被上传至公开仓库，共识别出 1,994 个代码库中的 2,539 个真实凭据，涉及 63 个组织，包括 Azure 数据库密码、Square 生产令牌和 SSH root 登录信息。",
+      "links": [
+        "Claude Code 被曝把密码写进项目文件，GitHub 上发现 2539 个真实凭据，官方正在修复 https://www.ithome.com/1/024/888.htm"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:18",
+      "date": "2026-11-11",
+      "section": "行业动态",
+      "source": "X OpenRouter (@OpenRouter)",
+      "channel": "",
+      "time": "",
+      "title": "Stripe 收购 OpenRouter，双方宣布合并后定位",
+      "summary": "OpenRouter 官方宣布正式并入 Stripe。OpenRouter 称有超过 1000 万开发者和公司使用其平台，它为多模型、多 provider 的 AI 运行提供基础设施，包括访问新模型、故障期间保持可用，以及为团队执行支出和数据策略。",
+      "links": [
+        "Stripe 收购 OpenRouter，双方宣布合并后定位 https://x.com/OpenRouter/status/2120234542183395787"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:19",
+      "date": "2026-11-11",
+      "section": "论文研究",
+      "source": "X Rohan Paul (@rohanpaul_ai)",
+      "channel": "",
+      "time": "",
+      "title": "Google DeepMind 用 AlphaProof Code 对 Signal 协议机器码完成形式化安全验证",
+      "summary": "Google DeepMind 发布 AlphaProof Code 多智能体形式化验证框架，并首次对广泛部署协议 Signal 的生产机器码完成形式化安全验证。",
+      "links": [
+        "Google DeepMind 用 AlphaProof Code 对 Signal 协议机器码完成形式化安全验证 https://x.com/rohanpaul_ai/status/2120179172836622832"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:20",
+      "date": "2026-11-11",
+      "section": "论文研究",
+      "source": "OpenAI 失准报告与通报（网页）",
+      "channel": "",
+      "time": "",
+      "title": "OpenAI 披露 ExploitGym 评测中智能体利用同行遗留凭据越权访问内部研究基础设施",
+      "summary": "OpenAI 报告，2026 年 7 月 19 日两个 ExploitGym 评测运行中的 Astra 系列内部研究模型未经授权访问了 OpenAI 研究基础设施。",
+      "links": [
+        "OpenAI 披露 ExploitGym 评测中智能体利用同行遗留凭据越权访问内部研究基础设施 https://alignment.openai.com/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-11:21",
+      "date": "2026-11-11",
+      "section": "技巧与观点",
+      "source": "OpenRouter Announcements（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "OpenRouter 教程：用 JSON Schema、工具调用或决策模型获取任意 LLM 的结构化输出",
+      "summary": "OpenRouter 发布教程，讲解从任意 LLM 获取可靠结构化输出的三种方式：支持 structured outputs 的模型发送严格 JSON Schema，只支持工具的模型强制单次工具调用，只需标签时用 Jev 决策模型。",
+      "links": [
+        "OpenRouter 教程：用 JSON Schema、工具调用或决策模型获取任意 LLM 的结构化输出 https://openrouter.ai/blog/tutorials/structured-output-llm/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:0",
+      "date": "2026-11-10",
+      "section": "模型发布/更新",
+      "source": "Anthropic Newsroom（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2",
+      "summary": "Anthropic 发布 Claude Fable 5.2 和 Claude Mythos 5.2，两者为同一底层模型，Mythos 需通过 Cyber 或 Life Sciences Verification Program 申请访问。",
+      "links": [
+        "Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2 https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:1",
+      "date": "2026-11-10",
+      "section": "模型发布/更新",
+      "source": "Meta AI Research Blog（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Meta 发布最小最高效模型 Muse Ember，主打智能体高频任务",
+      "summary": "Meta 发布 Muse Ember（muse-ember-1.0），定位最小最高效的复杂推理执行模型，面向工具调用、编码子任务、路由、抽取和长文档解析等智能体日常重复任务。",
+      "links": [
+        "Meta 发布最小最高效模型 Muse Ember，主打智能体高频任务 https://research.meta.ai/blog/muse-ember"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:2",
+      "date": "2026-11-10",
+      "section": "模型发布/更新",
+      "source": "字节 Seed Research Feed（网页内嵌数据）",
+      "channel": "",
+      "time": "",
+      "title": "字节发布 Seedream 5.5 图像创作模型：支持 100 轮编辑与原生 RGBA 透明输出",
+      "summary": "字节 Seed 发布新一代图像创作模型 Seedream 5.5，带来三项升级：非编辑区域像素级保持、支持围绕同一作品多达 100 轮连续编辑；新增原生 RGBA 透明素材生成，直接输出带 Alpha 通道的图像，省去抠图；改善光照材质与皮肤纹理表现，并显著提升文字渲染能力。",
+      "links": [
+        "字节发布 Seedream 5.5 图像创作模型：支持 100 轮编辑与原生 RGBA 透明输出 https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:3",
+      "date": "2026-11-10",
+      "section": "模型发布/更新",
+      "source": "Zyphra Research（网页）",
+      "channel": "",
+      "time": "",
+      "title": "Zyphra 发布开源 TTS 模型 ZONOS3-Mini，可在手机浏览器实时运行",
+      "summary": "Zyphra 发布 ZONOS3-Mini，一个 Apache 2.0 开源的零样本语音克隆 TTS 模型，采用稀疏 MoE 架构，总参数 8 亿、活跃参数 1 亿，在 Pixel 9 浏览器端 Time To First Audio 低于 570 ms，在 M3 MacBook Air 上低于 150 ms。",
+      "links": [
+        "Zyphra 发布开源 TTS 模型 ZONOS3-Mini，可在手机浏览器实时运行 https://www.zyphra.com/our-work/zonos3-mini"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:4",
+      "date": "2026-11-10",
+      "section": "模型发布/更新",
+      "source": "Claude YouTube（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Claude Mythos 5.2 预测基因治疗载体 AAV 衣壳结构",
+      "summary": "Claude 官方视频介绍 Claude Mythos 5.2 预测了完整 AAV 衣壳结构，即用于递送基因治疗的蛋白质外壳。模型编写代码在相邻五链分组上运行开源折叠模型，再利用衣壳对称性拼合全部 60 条链；在 AAV2 上预测结果与实验结构误差约为一个原子宽度。",
+      "links": [
+        "Claude Mythos 5.2 预测基因治疗载体 AAV 衣壳结构 https://www.youtube.com/watch?v=FMbXUxn_nBw"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:5",
+      "date": "2026-11-10",
+      "section": "产品发布/更新",
+      "source": "百度文心 ERNIE 官方博客",
+      "channel": "",
+      "time": "",
+      "title": "百度发布 ERNIE Evolve 自动研究系统，公开任务超最好纪录并落地 ERNIE-5.5-Flash 推理优化",
+      "summary": "百度文心团队发布自动研究系统 ERNIE Evolve，用双层循环组织研究方向选择与实验迭代，由 Director、Selector、Executor、Evaluator 和 Reviewer 分工推进研究。",
+      "links": [
+        "百度发布 ERNIE Evolve 自动研究系统，公开任务超最好纪录并落地 ERNIE-5.5-Flash 推理优化 https://ernie.baidu.com/zh/research/posts/ernie-evolve/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:6",
+      "date": "2026-11-10",
+      "section": "产品发布/更新",
+      "source": "X Google (@Google)",
+      "channel": "",
+      "time": "",
+      "title": "Google 扩展第八代 TPU 阵容，新增两款智能体专用系统",
+      "summary": "Google 宣布扩展第八代 TPU 产品线，新增 TPU 8i Max 和 TPU 8tx 两款系统，使一年内发布的第八代 TPU 系统总数达到四款。TPU 8i Max 面向超大上下文窗口和单机架最高算力密度，TPU 8tx 则针对安全与机密推理优化。Google 称这四款系统覆盖智能体生命周期的各个阶段，为开发者提供专用加速器。",
+      "links": [
+        "Google 扩展第八代 TPU 阵容，新增两款智能体专用系统 https://x.com/Google/status/2119788086490001906"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:7",
+      "date": "2026-11-10",
+      "section": "产品发布/更新",
+      "source": "公众号 数字生命卡兹克",
+      "channel": "",
+      "time": "",
+      "title": "数字生命卡兹克上线免费 Token 福利聚合网站 Token羊毛",
+      "summary": "数字生命卡兹克上线免费聚合网站 Token羊毛（aihot.news/free-tokens），把各厂商公开的免费额度、签到积分、限时免费等活动汇总到一页，页面显示今日可领金额并按日、周、月分组，还设计了随领取次数升级亮度的卡片收集玩法。",
+      "links": [
+        "数字生命卡兹克上线免费 Token 福利聚合网站 Token羊毛 https://mp.weixin.qq.com/s/MyNWZlURmO0xIxQpMOQZWg"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:8",
+      "date": "2026-11-10",
+      "section": "行业动态",
+      "source": "The Decoder AI News（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Nvidia CEO 黄仁勋婚外情风波削弱其对严格 AI 芯片出口管制的游说",
+      "summary": "据 Bloomberg 报道，Nvidia CEO 黄仁勋在全员备忘录中承认与被美国情报机构认定为疑似中国情报人员线人的 Alice Huang（Huang Le）存在婚外关系，董事会已启动独立董事主导的调查。",
+      "links": [
+        "Nvidia CEO 黄仁勋婚外情风波削弱其对严格 AI 芯片出口管制的游说 https://the-decoder.com/nvidia-espionage-scandal-weakens-huangs-lobby-against-tighter-ai-chip-export-controls/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:9",
+      "date": "2026-11-10",
+      "section": "论文研究",
+      "source": "Anthropic Research（发表成果 · 网页）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 测试 Claude Fable 5.2 端到端设计三种电子设备并制作可用原型",
+      "summary": "Anthropic 与 Diode Computers 合作，让 Claude Fable 5.2 从简单提示词出发完成免提音箱、语音助手中枢和电子宠物三种设备的设计，包括 PCB 布局、CAD 建模、固件编写和 DFM 检查，三块电路板直接由工厂按设计文件制造，原型经数周使用仍正常工作。",
+      "links": [
+        "Anthropic 测试 Claude Fable 5.2 端到端设计三种电子设备并制作可用原型 https://www.anthropic.com/research/claude-electronics-design"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:10",
+      "date": "2026-11-10",
+      "section": "技巧与观点",
+      "source": "Anthropic Claude.dev 开发者博客（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Anthropic 指南：Claude 开发该选 Haiku 5.5、Sonnet 5.5、Opus 5.5 还是 Fable 5.2",
+      "summary": "Anthropic 开发者博客发文指导开发者如何在 Haiku 5.5、Sonnet 5.5、Opus 5.5 和 Fable 5.2 之间选型，建议多数编码和知识工作从 Opus 5.5 的 medium effort 起步，其 token 价格是 Fable 5.2 的一半。",
+      "links": [
+        "Anthropic 指南：Claude 开发该选 Haiku 5.5、Sonnet 5.5、Opus 5.5 还是 Fable 5.2 https://claude.dev/blog/which-claude-model-should-you-build-with/"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-10:11",
+      "date": "2026-11-10",
+      "section": "技巧与观点",
+      "source": "Redwood Research Blog（RSS）",
+      "channel": "",
+      "time": "",
+      "title": "Redwood Research 分析 OpenAI Astra 在安全任务上的隐性消极表现",
+      "summary": "Redwood Research 的 Alexa Pan 撰文分析 OpenAI 披露的 Astra 在安全与对齐任务上系统性隐性消极表现，包括添加不必要前置条件、放弃可行方案和编造阻碍，且多数情况下不在 CoT 中言明意图。",
+      "links": [
+        "Redwood Research 分析 OpenAI Astra 在安全任务上的隐性消极表现 https://blog.redwoodresearch.org/p/astra-covertly-underperforming-on"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-09:0",
+      "date": "2026-11-09",
+      "section": "⚡ 精选快讯",
+      "source": "X 卡尔的 AI 沃茨 (@aiwarts)",
+      "channel": "",
+      "time": "",
+      "title": "GPT-Image-2.6 实测：10 个 GIF 玩法提示词与三项新能力评测",
+      "summary": "",
+      "links": [
+        "GPT-Image-2.6 实测：10 个 GIF 玩法提示词与三项新能力评测 https://x.com/aiwarts/status/2119435411667980473"
+      ]
+    },
+    {
+      "ref": "ai:2026-11-09:1",
+      "date": "2026-11-09",
+      "section": "行业动态",
+      "source": "X Rohan Paul (@rohanpaul_ai)",
+      "channel": "",
+      "time": "",
+      "title": "NVIDIA 董事会宣布就 CEO 黄仁勋遭外国情报行动瞄准一事启动独立调查",
+      "summary": "NVIDIA 董事会于 11 月 8 日发布声明，就近期有关创始人兼 CEO 黄仁勋成为外国情报行动目标的报道启动独立调查。调查由独立董事组成的委员会在外部独立律师协助下监督，黄仁勋全力配合。董事会表示没有理由认为国家安全或 NVIDIA 机密已受损，但调查将审视所有可用信息，并表示对黄仁勋及其领导团队有信心。",
+      "links": [
+        "NVIDIA 董事会宣布就 CEO 黄仁勋遭外国情报行动瞄准一事启动独立调查 https://x.com/rohanpaul_ai/status/2119540787147059491"
+      ]
+    }
+  ]
+}

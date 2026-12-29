@@ -3423,6 +3423,22 @@ body.lightbox-open {
   min-width: 0;
 }
 
+.diting-toolbar-head > .diting-toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+}
+
+.diting-toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
 .diting-toolbar-head strong {
   font-size: 15px;
 }
@@ -3523,6 +3539,168 @@ body.lightbox-open {
   justify-content: space-between;
   border-top: 1px solid var(--line-soft);
   padding-top: 9px;
+}
+
+.diting-history-panel {
+  display: grid;
+  gap: 12px;
+  border: 1px solid rgba(46, 109, 246, 0.2);
+  border-radius: 10px;
+  background: #f8faff;
+  padding: 14px;
+}
+
+.diting-history-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.diting-history-head > div {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.diting-history-head strong {
+  font-size: 15px;
+}
+
+.diting-history-head span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.diting-history-form {
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) minmax(130px, 160px) minmax(130px, 180px) auto;
+  gap: 10px;
+  align-items: end;
+}
+
+.diting-history-form label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.diting-history-form input,
+.diting-history-form select {
+  min-width: 0;
+  min-height: 32px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  padding: 6px 10px;
+  font: inherit;
+}
+
+.diting-history-results {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.diting-history-status {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.diting-history-hint {
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--muted);
+  padding: 12px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.diting-history-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid rgba(201, 61, 67, 0.22);
+  border-radius: 8px;
+  background: #fff5f5;
+  color: var(--red);
+  padding: 8px 10px;
+  font-size: 13px;
+}
+
+.diting-history-result-list {
+  display: grid;
+  gap: 8px;
+}
+
+.diting-history-result {
+  display: grid;
+  gap: 6px;
+  border: 1px solid var(--line-soft);
+  border-radius: 8px;
+  background: var(--panel);
+  padding: 10px 12px;
+}
+
+.diting-history-result-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.diting-history-result-button {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.diting-history-result-button strong {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.diting-history-result-button:hover strong {
+  color: var(--blue);
+}
+
+.diting-history-result-button span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.diting-history-result mark {
+  border-radius: 2px;
+  background: #fff1a8;
+  color: inherit;
+  padding: 0 1px;
+}
+
+.diting-history-more {
+  justify-self: start;
+}
+
+.diting-card.search-target {
+  border-color: rgba(46, 109, 246, 0.42);
+  box-shadow: 0 0 0 3px rgba(46, 109, 246, 0.14);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .diting-digest-feed {
@@ -4183,7 +4361,8 @@ body.lightbox-open {
   }
 
   .diting-filter-row,
-  .diting-search-form {
+  .diting-search-form,
+  .diting-history-form {
     grid-template-columns: 1fr;
   }
 
@@ -4282,6 +4461,14 @@ body.lightbox-open {
   }
 
   .diting-toolbar-head {
+    display: grid;
+  }
+
+  .diting-toolbar-actions {
+    justify-content: flex-start;
+  }
+
+  .diting-history-head {
     display: grid;
   }
 
