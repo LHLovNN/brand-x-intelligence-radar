@@ -1038,6 +1038,18 @@ def build_digest_index(entries: list[dict[str, Any]], generated_at: str, base_ur
         kind: next((entry["date"] for entry in entries if entry["kind"] == kind), "")
         for kind in KIND_LABELS
     }
+    latest_date = max([date for date in latest.values() if date] or [""])
+    return {
+        "generated_at": generated_at,
+        "generated_at_label": beijing_label_from_iso(generated_at),
+        "source": "codew1028/dt",
+        "source_base_url": base_url,
+        "detail_days": detail_days,
+        "latest": latest,
+        "latest_date": latest_date,
+        "counts": counts,
+        "items": [compact_digest_index_entry(entry) for entry in entries],
+    }
 
 
 def build_diting_search_indexes(target: Path, entries: list[dict[str, Any]], generated_at: str) -> None:

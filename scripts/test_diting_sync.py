@@ -9,6 +9,7 @@ sys.path.insert(0, str(ROOT))
 
 from scripts import sync_dt_digests as sync_module
 from scripts.sync_dt_digests import (
+    build_digest_index,
     build_diting_search_indexes,
     clean_tg_markdown_links,
     details_to_sync,
@@ -26,6 +27,20 @@ from src.pipeline.content_policy import tg_reply_policy_reason
 
 def main() -> None:
     assert parse_date_filters(["2026-08-30,2026-08-29", "2026-08-30"]) == ["2026-08-30", "2026-08-29"]
+
+    digest_index = build_digest_index(
+        [
+            {"kind": "tg", "date": "2026-08-31", "item_count": 2, "detail_available": True},
+            {"kind": "ai", "date": "2026-08-30", "item_count": 1, "detail_available": True},
+        ],
+        "2026-08-31T00:30:00Z",
+        "https://example.test/dt",
+        60,
+    )
+    assert digest_index["counts"] == {"ai": 1, "tg": 1}
+    assert digest_index["latest"] == {"ai": "2026-08-30", "tg": "2026-08-31"}
+    assert digest_index["latest_date"] == "2026-08-31"
+    assert len(digest_index["items"]) == 2
 
     digest_entries = [
         {"kind": "tg", "date": "2026-08-31", "item_count": 38},
