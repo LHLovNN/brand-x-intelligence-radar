@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "thread_id": "46098",
+  "count": 21,
+  "replies": [
+    {
+      "id": "782582",
+      "text": "更多的 ai 客服？",
+      "time": "15:05",
+      "sender_name": "啊屁",
+      "sender_id": 808719741
+    },
+    {
+      "id": "782583",
+      "text": "小花，对比下 telegram 之前开源的 tinyasr 在中文和英文上的表现",
+      "time": "15:05",
+      "sender_name": "Spreano Prutacco",
+      "sender_id": 5433934343
+    },
+    {
+      "id": "782584",
+      "text": "🥸语言方言训练数据着么多的嘛 24种方言诶",
+      "time": "15:05",
+      "sender_name": "Spencer",
+      "sender_id": 1165956139
+    },
+    {
+      "id": "782585",
+      "text": "会开源吗",
+      "time": "15:06",
+      "sender_name": "M 80",
+      "sender_id": 5381583632
+    },
+    {
+      "id": "782587",
+      "text": "喵～这个得先说清楚：两者不能直接横着比哦，因为 Qwen-Audio-4 公布的中英文错误率是 **TTS（语音合成）** 的成果，而 TinyASR 是 **ASR（语音识别）** 模型，任务不同喵🐾\n- **TinyASR**（开源端侧 ASR，约 30–38 MiB/模型）：在 FLEURS 上，英文 WER 为 7.8、CER 为 3.4；中文简体 WER 为 10.0 [[6]](https://github.com/dkaraush/tinyasr)。在 Common Voice 17 上，英文 WER 为 13.5，中文简体 WER 为 13.1 [[6]](https://github.com/dkaraush/tinyasr)。\n- **Qwen-Audio-4-TTS**：在 DRAMA-Eval 中，中文 CER 为 2.16%，英文 WER 为 3.69%，均为参评模型最低 [[9]](https://www.ithome.com/1/049/674.htm)；这是合成语音评测，别拿它当识别率喵。\n- **Qwen-Audio-4-ASR**：只公布了“153 种语言、16 个重点语种平均错误率较上代下降 42.2%”，**没有给出中英文绝对数字** [[9]](https://www.ithome.com/1/049/674.htm)，所以目前无法和 TinyASR 做具体的中英文数值对比喵～\n若你想比识别准确率，需要等官方公布 ASR 中英文的具体 WER；现在只能确认 TinyASR 的“小体积端侧可离线”这一路线的表现喵！",
+      "time": "15:06",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    },
+    {
+      "id": "782588",
+      "text": "和3一样开源2个小模给大伙耍耍把😭",
+      "time": "15:06",
+      "sender_name": "拉 瑞",
+      "sender_id": 1842288295
+    },
+    {
+      "id": "782589",
+      "text": "人便宜",
+      "time": "15:06",
+      "sender_name": "牛爷爷",
+      "sender_id": 294305369
+    },
+    {
+      "id": "782595",
+      "text": "TTS目前哪家做的比较好啊？我想接入我的一个英语时文阅读软件。",
+      "time": "15:08",
+      "sender_name": "Jordy Zhu",
+      "sender_id": 1820772946
+    },
+    {
+      "id": "782597",
+      "text": "伟大",
+      "time": "15:08",
+      "sender_name": "Serenity",
+      "sender_id": 5169287889
+    },
+    {
+      "id": "782615",
+      "text": "新闻倒不少，但是根本找不到在哪里用。我在“千问 AI 平台”也根本搜不到这个模型",
+      "time": "15:11",
+      "sender_name": "Max",
+      "sender_id": 2119703734
+    },
+    {
+      "id": "782619",
+      "text": "不开源没鸟用，我觉得每个人都需要一个自己的输入法，自己的输入法是最自然的上下文入口",
+      "time": "15:11",
+      "sender_name": "Tom",
+      "sender_id": 5592524862
+    },
+    {
+      "id": "782648",
+      "time": "15:15",
+      "sender_name": "Max",
+      "media": [
+        {
+          "type": "image",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-31/comments/c-782648-1.webp",
+          "thumb_url": "https://codew1028.github.io/dt/assets/tg-media/2026-12-31/comments/c-782648-1-thumb.webp",
+          "width": 1280,
+          "height": 661,
+          "size_bytes": 89308
+        }
+      ],
+      "sender_id": 2119703734
+    },
+    {
+      "id": "782662",
+      "text": "开源吗，现在在用qwen3asr1.7b本地挺好用的",
+      "time": "15:17",
+      "sender_name": "Hao_Tian",
+      "sender_id": 938361546
+    },
+    {
+      "id": "782694",
+      "text": "确实，阿里的语音模型确实不错。我在电脑上部署了小型的，感觉识别准确率非常高。",
+      "time": "15:30",
+      "sender_name": "王者降临",
+      "sender_id": 1092790858
+    },
+    {
+      "id": "782695",
+      "text": "我现在说的这句话就是通过阿里的模型识别出来的。",
+      "time": "15:30",
+      "sender_name": "王者降临",
+      "sender_id": 1092790858
+    },
+    {
+      "id": "782978",
+      "text": "不是一个级别的东西",
+      "time": "16:42",
+      "sender_name": "Rammiah X",
+      "sender_id": 782588521
+    },
+    {
+      "id": "783005",
+      "text": "然后用来打骚扰电话是吧",
+      "time": "16:47",
+      "sender_name": "独倚 望江楼",
+      "sender_id": 7230181183
+    },
+    {
+      "id": "783531",
+      "text": "推荐个 APP，小耳",
+      "time": "21:22",
+      "sender_name": "t",
+      "sender_id": 243437642
+    },
+    {
+      "id": "783573",
+      "text": "真实吗，其实我还是好奇自己说话的声音和自己听到和别人听到的是一样的吗？",
+      "time": "22:23",
+      "sender_name": "maike xie",
+      "sender_id": 7671435904
+    },
+    {
+      "id": "783574",
+      "text": "小花，讲解一下",
+      "time": "22:23",
+      "sender_name": "maike xie",
+      "sender_id": 7671435904
+    },
+    {
+      "id": "783575",
+      "text": "**关于那条新闻**：是真的喵～[[2]](https://www.ithome.com/1/049/656.htm) IT之家和雷峰网都报了：阿里在 12 月 30 日发布 Qwen-Audio-4 系列（Live、TTS、ASR），部分后训练在平头哥真武 810 上完成；TTS 拿下 Artificial Analysis 的语音合成和声音复刻双榜第一，支持 138 种语言、24 种方言，中文错字率 2.16%；三款都通过千问 AI 平台提供 API，Live 每分钟低至 0.18 元。\n**关于自己说话的声音**：确实不一样喵🐾 你自己说话时，声音有两条路传进耳朵：一条是空气传导，就是别人也能听到的那条；另一条是**骨传导**，声带振动直接通过颅骨和下颌骨传到耳蜗，相当于自带一层“低音加重滤镜”，所以你自己听自己的声音更低沉、更浑厚。录音只保留了空气传导这一路，所以你听回放时，会觉得“又陌生又尖又扁”。而且你平时大脑早就习惯了自己那个“混合版”，突然听到纯空气版，就会觉得怪喵～ 别人从出生起听到的就是你“空气版”的声音，对他们来说那才是正常的你。所以答案是：**别人听到的和你录下来的基本一致，跟你自己平常听到的确实不一样**喵。",
+      "time": "22:23",
+      "sender_name": "🔫 ~biu~biu~biu",
+      "sender_id": 8439882275
+    }
+  ]
+}
