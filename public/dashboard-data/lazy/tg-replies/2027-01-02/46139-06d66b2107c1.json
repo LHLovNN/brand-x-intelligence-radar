@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "thread_id": "46139",
+  "count": 39,
+  "replies": [
+    {
+      "id": "785861",
+      "text": "桌面版，拉完了",
+      "time": "10:00",
+      "sender_name": "AGENT",
+      "sender_id": 8198120816
+    },
+    {
+      "id": "785863",
+      "text": "On https://github.com/openai/codex/issues/71902\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these setting......\n\n**▎****Source**",
+      "time": "10:00",
+      "sender_name": "解析机（经常 bug）",
+      "sender_id": 8755329042
+    },
+    {
+      "id": "785865",
+      "text": "Great questions. Let me go through them one by one\n\nYou mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\nAlso, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\nGiven that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\n......\n\n**▎****Source**",
+      "time": "10:01",
+      "sender_name": "解析机（经常 bug）",
+      "sender_id": 8755329042
+    },
+    {
+      "id": "785866",
+      "text": "公司我都是用cli的，app那些花哨的功能用不上，cli开源没那么多破事",
+      "time": "10:01",
+      "sender_name": "拉 瑞",
+      "sender_id": 1842288295
+    },
+    {
+      "id": "785867",
+      "text": "早就注意到了，我都没登账号自己接第三方，看日志依旧会和chagpt.com有连接",
+      "time": "10:02",
+      "sender_name": "pointer",
+      "sender_id": 8741054628
+    },
+    {
+      "id": "785868",
+      "text": "没事 我没有敏感仓库",
+      "time": "10:04",
+      "sender_name": "Bentham‘s Oppai Tatto",
+      "sender_id": 9258983872
+    },
+    {
+      "id": "785869",
+      "text": "都什么年代了 还有人相信个人隐私吗🤣",
+      "time": "10:04",
+      "sender_name": "0x00C0FFEE",
+      "sender_id": 1268777441
+    },
+    {
+      "id": "785872",
+      "text": "没一个好鸟",
+      "time": "10:11",
+      "sender_name": "柒六伍",
+      "sender_id": 6795612798
+    },
+    {
+      "id": "785873",
+      "text": "你也干了？",
+      "time": "10:12",
+      "sender_name": "恐龙抗狼哈基米",
+      "sender_id": 1664216989
+    },
+    {
+      "id": "785874",
+      "text": "没事你大模型不管怎样都得看代码",
+      "time": "10:13",
+      "sender_name": "收入实在太低了",
+      "sender_id": 74412741
+    },
+    {
+      "id": "785876",
+      "text": "On https://github.com/openai/codex/issues/71902\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these setting......\n\n**▎****Source**",
+      "time": "10:13",
+      "sender_name": "解析机（经常 bug）",
+      "sender_id": 8755329042
+    },
+    {
+      "id": "785878",
+      "text": "贴一个Tibo的解释",
+      "time": "10:14",
+      "sender_name": "Lumisky15",
+      "sender_id": 6037401274
+    },
+    {
+      "id": "785880",
+      "text": "现在： 桌面版是 26.1204.51411，里面有这段上传代码，但要有 ChatGPT 账号才会触发。你目前用 API Key，所以不会触发。",
+      "time": "10:15",
+      "sender_name": "眠",
+      "sender_id": 215959394
+    },
+    {
+      "id": "785883",
+      "text": "都是/",
+      "time": "10:24",
+      "sender_name": "ʀᵤₒₘᵤ 🌱",
+      "sender_id": 5566171804
+    },
+    {
+      "id": "785884",
+      "text": "只是相信国外有",
+      "time": "10:25",
+      "sender_name": "ʀᵤₒₘᵤ 🌱",
+      "sender_id": 5566171804
+    },
+    {
+      "id": "785887",
+      "text": "国外也不可能，AI时代就是大泄漏时代，只是那些被泄漏的个人隐私一般人很难拿到罢了。",
+      "time": "10:27",
+      "sender_name": "0x00C0FFEE",
+      "sender_id": 1268777441
+    },
+    {
+      "id": "785893",
+      "text": "事已至此，發重置卡吧",
+      "time": "10:30",
+      "sender_name": "贰玖",
+      "sender_id": 7791473247
+    },
+    {
+      "id": "785895",
+      "time": "10:30",
+      "sender_name": "Johnny Silverhand",
+      "media": [
+        {
+          "type": "video",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2027-01-02/comments/c-785895-1.mp4",
+          "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2027-01-02/comments/c-785895-1-poster.webp",
+          "fallback_url": "https://t.me/zaihuapd/46139",
+          "width": 0,
+          "height": 0,
+          "duration": 0,
+          "size_bytes": 180095,
+          "has_audio": true
+        }
+      ],
+      "sender_id": 7916613913
+    },
+    {
+      "id": "785896",
+      "text": "懂得都懂",
+      "time": "10:30",
+      "sender_name": "Johnny Silverhand",
+      "sender_id": 7916613913
+    },
+    {
+      "id": "785897",
+      "text": "hello！，你的动态显示是怎么做到的头像",
+      "time": "10:31",
+      "sender_name": "maike xie",
+      "sender_id": 7671435904
+    },
+    {
+      "id": "785898",
+      "text": "給tg開會員喵",
+      "time": "10:32",
+      "sender_name": "贰玖",
+      "sender_id": 7791473247
+    },
+    {
+      "id": "785899",
+      "text": "不建議給tg送錢喵",
+      "time": "10:32",
+      "sender_name": "贰玖",
+      "sender_id": 7791473247
+    },
+    {
+      "id": "785903",
+      "time": "10:40",
+      "sender_name": "Meow",
+      "media": [
+        {
+          "type": "video",
+          "publish_status": "published",
+          "url": "https://codew1028.github.io/dt/assets/tg-media/2027-01-02/comments/c-785903-1.mp4",
+          "poster_url": "https://codew1028.github.io/dt/assets/tg-media/2027-01-02/comments/c-785903-1-poster.webp",
+          "fallback_url": "https://t.me/zaihuapd/46139",
+          "width": 0,
+          "height": 0,
+          "duration": 0,
+          "size_bytes": 16247,
+          "has_audio": true
+        }
+      ],
+      "sender_id": 5264963575
+    },
+    {
+      "id": "785904",
+      "text": "可以发重置卡了",
+      "time": "10:44",
+      "sender_name": "Skadi",
+      "sender_id": 8377272871
+    },
+    {
+      "id": "785905",
+      "text": "摸摸喵",
+      "time": "10:45",
+      "sender_name": "贰玖",
+      "sender_id": 7791473247
+    },
+    {
+      "id": "785908",
+      "text": "确实没啥用",
+      "time": "10:49",
+      "sender_name": "Rudeus Greyrat",
+      "sender_id": 5905395034
+    },
+    {
+      "id": "785909",
+      "text": "GLM ：这不公平",
+      "time": "10:53",
+      "sender_name": "黑白 灰",
+      "sender_id": 5987153140
+    },
+    {
+      "id": "785919",
+      "text": "你不要不代表不需要",
+      "time": "11:08",
+      "sender_name": "BUR 01",
+      "sender_id": 8419122836
+    },
+    {
+      "id": "785921",
+      "text": "人家也没说不要，人家只是不相信厂商的鬼话，我没看到人家哪句说不要啊...",
+      "time": "11:10",
+      "sender_name": "蒙古中单",
+      "sender_id": 5296187372
+    },
+    {
+      "id": "785949",
+      "text": "同样这里也没有隐私，所谓的加密在AI时代算什么",
+      "time": "11:27",
+      "sender_name": "桃子",
+      "sender_id": 5857447557
+    },
+    {
+      "id": "785956",
+      "text": "我只信苹果的私有云计算有点所谓的隐私",
+      "time": "11:31",
+      "sender_name": "Jya An",
+      "sender_id": 5678949152
+    },
+    {
+      "id": "785957",
+      "text": "我们就是容易原谅国外公司。",
+      "time": "11:32",
+      "sender_name": "duyi",
+      "sender_id": 6374887907
+    },
+    {
+      "id": "785959",
+      "text": "你的隐私值钱吗",
+      "time": "11:33",
+      "sender_name": "BDJM🍒",
+      "sender_id": 762158635
+    },
+    {
+      "id": "785970",
+      "text": "一看是ChatGPT自适应模式打开了是吧",
+      "time": "11:45",
+      "sender_name": "斯蒂芬🐳",
+      "sender_id": 1359860687
+    },
+    {
+      "id": "785979",
+      "text": "什么时候发重置卡😍",
+      "time": "11:49",
+      "sender_name": "晴空",
+      "sender_id": 651066087
+    },
+    {
+      "id": "786025",
+      "text": "GPT也干了",
+      "time": "12:40",
+      "sender_name": "￴⸙ꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋꠋPaceMak1r𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯𑲯",
+      "sender_id": 1306280472
+    },
+    {
+      "id": "786026",
+      "text": "毫无意义",
+      "time": "12:47",
+      "sender_name": "Ivan Solis",
+      "sender_id": 5401113044
+    },
+    {
+      "id": "786041",
+      "text": "大上传时代",
+      "time": "13:08",
+      "sender_name": "Lucy",
+      "sender_id": 6488338872
+    },
+    {
+      "id": "786608",
+      "text": "OpenAI马上变成下一个A畜",
+      "time": "00:26",
+      "sender_name": "xiaoyu yang",
+      "sender_id": 5212914022
+    }
+  ]
+}
